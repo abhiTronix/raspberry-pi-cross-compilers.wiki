@@ -15,8 +15,9 @@
       echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-8.3.0-1>/bin:$PATH' >> .bashrc  
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
-
    ```
+
+---
 
 # Testing: (Post Linking) 
 
