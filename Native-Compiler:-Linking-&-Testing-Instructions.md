@@ -12,8 +12,8 @@
 
 4. Properly configure paths **Permanently** as below (_by adding it to your`.bashrc`_): 
    ```
-      echo 'export PATH=/opt/<extracted folder-name e.g gcc-8.2.0>/bin:$PATH' >> .bashrc  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g gcc-8.2.0>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-8.3.0-1>/bin:$PATH' >> .bashrc  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
 
    ```
