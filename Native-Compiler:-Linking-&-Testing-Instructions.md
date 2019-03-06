@@ -8,7 +8,7 @@
 
 3. Move extracted file to its correct location (ie `/opt`) using cmd: `sudo mv <extracted folder-name e.g native-pi-gcc-8.3.0-1> /opt`
 
-### DO NOT CHANGE FOLDER NAME FOR BEST COMPATIBILITY. 
+### DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY! 
 
 4. Properly configure paths **Permanently** as below (_by adding it to your`.bashrc`_): 
    ```
