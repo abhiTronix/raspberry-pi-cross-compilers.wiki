@@ -1,0 +1,27 @@
+# Extracting & Linking (Read and Execute Carefully)
+
+1. Prerequisites(_Copy-Paste on your device terminal_):
+   * Update your environment: `sudo apt-get update && dist-upgrade`
+   *    Install Important Packages(_including default gcc_): `sudo apt install build-essential gawk gcc g++ gfortran git texinfo bison`
+
+2. Extract downloaded file: `tar xf <filename e.g native-gcc-8.3.0-pi_0-1.tar.gz>`
+
+3. Move extracted file to its correct location (ie `/opt`) using cmd: `sudo mv <extracted folder-name e.g native-pi-gcc-8.3.0-1> /opt`
+
+### DO NOT CHANGE FOLDER NAME FOR BEST COMPATIBILITY. 
+
+4. Properly configure paths **Permanently** as below (_by adding it to your`.bashrc`_): 
+   ```
+      echo 'export PATH=/opt/<extracted folder-name e.g gcc-8.2.0>/bin:$PATH' >> .bashrc  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g gcc-8.2.0>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      source .bashrc
+
+   ```
+
+## Testing: (Post Linking) 
+
+   `gcc-8.3.0 --version`
+   
+   `g++-8.3.0 --version`
+   
+   `gfortran-8.3.0 --version`
