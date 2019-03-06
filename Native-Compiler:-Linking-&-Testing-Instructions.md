@@ -1,6 +1,6 @@
 # Extracting & Linking (Read and Execute Carefully)
 
-1. Prerequisites(_Copy-Paste on your device terminal_):
+1. Pre-requisites:
    * Update your environment: `sudo apt-get update && dist-upgrade`
    *    Install Important Packages(_including default gcc_): `sudo apt install build-essential gawk gcc g++ gfortran git texinfo bison`
 
@@ -16,7 +16,17 @@
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
    ```
+5. Manage Important Links as below:
+   ```
+   sudo ln -s /usr/include/arm-linux-gnueabihf/sys /usr/include/sys   
+   sudo ln -s /usr/include/arm-linux-gnueabihf/bits /usr/include/bits   
+   sudo ln -s /usr/include/arm-linux-gnueabihf/gnu /usr/include/gnu   
+   sudo ln -s /usr/include/arm-linux-gnueabihf/asm /usr/include/asm   
+   sudo ln -s /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o   
+   sudo ln -s /usr/lib/arm-linux-gnueabihf/crt1.o /usr/lib/crt1.o   
+   sudo ln -s /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o 
 
+   ```
 ---
 
 # Testing: (Post Linking) 
