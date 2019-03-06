@@ -1,6 +1,6 @@
 # Extracting & Linking (Read and Execute Carefully)
 
-1. Prerequisites(_Copy-Paste on your device terminal_):
+1. Install Prerequisites:
    * Update your environment: `sudo apt-get update && dist-upgrade`
    *  Install Important Packages(_including default gcc_): `sudo apt install build-essential gawk gcc g++ gfortran git texinfo bison`
 
