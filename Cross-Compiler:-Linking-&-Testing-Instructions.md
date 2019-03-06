@@ -2,7 +2,7 @@
 
 1. Install Prerequisites:
    * Update your environment: `sudo apt-get update && dist-upgrade`
-   *  Install Important Packages(_including default gcc_): `sudo apt install build-essential gawk gcc g++ gfortran git texinfo bison`
+   * Install Important Packages: `sudo apt install build-essential gawk gcc g++ gfortran git texinfo bison`
 
 2. Extract downloaded file: `tar xf <filename e.g cross-gcc-8.3.0-pi_0-1.tar.gz>`
 
