@@ -1,12 +1,12 @@
 # Extracting & Linking (Read and Execute Carefully)
 
-1. Pre-requisites:
+1. Install Prerequisites:
    * Update your environment: `sudo apt-get update && dist-upgrade`
    *    Install Important Packages(_including default gcc_): `sudo apt install build-essential gawk gcc g++ gfortran git texinfo bison`
 
 2. Extract downloaded file: `tar xf <filename e.g native-gcc-8.3.0-pi_0-1.tar.gz>`
 
-3. Move extracted file to its correct location (ie `/opt`) using cmd: `sudo mv <extracted folder-name e.g native-pi-gcc-8.3.0-1> /opt`
+3. Move extracted folder to its correct location (ie `/opt`) using cmd: `sudo mv <extracted folder-name e.g native-pi-gcc-8.3.0-1> /opt`
 
 ### DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY! 
 
