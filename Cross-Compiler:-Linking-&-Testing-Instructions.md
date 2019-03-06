@@ -6,7 +6,7 @@
 
 2. Extract downloaded file: `tar xf <filename e.g cross-gcc-8.3.0-pi_0-1.tar.gz>`
 
-3. Move extracted file to its correct location (ie `/opt`) using cmd: `sudo mv <extracted folder-name e.g cross-pi-gcc-8.3.0-1> /opt`
+3. Move extracted folder to its correct location (ie `/opt`) using cmd: `sudo mv <extracted folder-name e.g cross-pi-gcc-8.3.0-1> /opt`
 
 ### DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY! 
 
