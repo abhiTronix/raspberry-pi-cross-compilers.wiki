@@ -10,6 +10,7 @@
 **2.** Extract downloaded file: `tar xf <filename e.g native-gcc-8.3.0-pi_0-1.tar.gz>`
 
 **3.** Move extracted folder to its correct location (ie `/opt`) using cmd: `sudo mv <extracted folder-name e.g native-pi-gcc-8.3.0-1> /opt`
+
 <h3>
 <p align="center">
 <b>DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY!</b> 
