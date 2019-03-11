@@ -20,9 +20,7 @@
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
    ```
-5. Extra step to use Cross-Compiler Binaries with Cmake:
-
-   Enable CMake's implicit directory feature by injecting the following lines into toolchain file: (Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354)) 
+5. **Extra step to use Cross-Compiler Binaries with Cmake:** Enable CMake's implicit directory feature by injecting the following lines into toolchain file: (Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354)) 
 
      ```
      unset(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES)
