@@ -8,7 +8,11 @@
 
 3. Move extracted folder to its correct location (ie `/opt`) using cmd: `sudo mv <extracted folder-name e.g cross-pi-gcc-8.3.0-1> /opt`
 
-### DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY! 
+<h3>
+<p align="center">
+<b>DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY!</b> 
+</p>
+<h3>
 
 4. Properly configure paths **Permanently** as below (_by adding it to your`.profile`_): 
    ```
