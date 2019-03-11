@@ -1,6 +1,6 @@
 # Extracting & Linking (Read and Execute Carefully)
 
-### These instructions are exculsively for Native GCC version 8.3.0 but will work with all versions available with this repository. Just change the version to your downloaded version (e.g 8.2.0 | 7.4.0)
+### These instructions are exculsively for Native GCC version 8.3.0 but will work with all versions available with this repository. Just change the version to your downloaded binary version (e.g 8.2.0 | 7.4.0)
     
 
 **1.** Install Prerequisites:
