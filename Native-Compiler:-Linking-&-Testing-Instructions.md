@@ -50,7 +50,7 @@
    export RANLIB="gcc-ranlib-8.3.0"
    export LD="$CXX"
    ```
-   **To enable Link-time-optimization (LTO):**
+   * **To enable Link-time-optimization (LTO):**
    ```
    GCCPATH="/opt/<extracted folder-name e.g native-pi-gcc-8.3.0-1>/libexec/gcc/arm-linux-gnueabihf/8.3.0"
    export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
