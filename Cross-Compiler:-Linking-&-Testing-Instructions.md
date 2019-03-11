@@ -10,11 +10,11 @@
 
 ### DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY! 
 
-4. Properly configure paths **Permanently** as below (_by adding it to your`.bashrc`_): 
+4. Properly configure paths **Permanently** as below (_by adding it to your`.profile`_): 
    ```
-      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/bin:$PATH' >> .bashrc  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
-      source .bashrc
+      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
+      source .profile
    ```
 5. Extra step to use Cross-Compiler Binaries with Cmake:
 
