@@ -40,7 +40,7 @@
    sudo ln -s /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o 
 
    ```
-**6.** Extra Step to use these binaries temporarily(_will get deleted after Pi shutdown/restarted_) as your default native GCC Compiler(_instead of 6.3.0_) at the time of compilation: Refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16) and thanks @krcroft
+**6.** Extra Step to use these binaries temporarily(_will get deleted after Pi shutdown/restarted_) as your default native GCC Compiler(_instead of 6.3.0_) at the time of compilation: 
 
    ```
    export AR="gcc-ar-8.3.0"
@@ -57,8 +57,9 @@
    export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    ```
-   **NOTE:** _LTO also needs g++ to be the linker (so export LD="$CXX" per above), and it can be enabled at compile-time by setting `-flto=$(nproc)` and `-fno-fat-lto-objects` flags in CFLAGS, CXXFLAGS, and LDFLAGS respectively._
+   **NOTE:** _LTO also needs g++ to be the linker, and it can be enabled at compile-time by setting `-flto=$(nproc)` and `-fno-fat-lto-objects` flags in CFLAGS, CXXFLAGS, and LDFLAGS respectively._
 
+For more info. refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16), thanks @krcroft
 ---
 
 # Testing: (Post Linking) 
