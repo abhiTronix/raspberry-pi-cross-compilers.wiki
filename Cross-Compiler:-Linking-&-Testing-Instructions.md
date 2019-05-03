@@ -10,23 +10,34 @@
 
 
 <p align="center">
-<b>DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY!</b> 
+<b> :warning: DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY! </b> 
 </p>
 
 
-**4. Properly configure paths **Permanently** as below (_by adding it to your`.profile`_):**
+**4. Properly configure path variables **Permanently** as below (_by adding it to your`.profile`_):**
    ```shell
       echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/bin:$PATH' >> .profile  
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
    ```
-**5. Extra step to use Cross-Compiler Binaries with Cmake:** Enable CMake's implicit directory feature by injecting the following lines into toolchain file: (Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354)) 
+   ----
+   ####  Note :bulb: : Some linux users reported some trouble with configuring path variables(`PATH` and `LD_LIBRARY_PATH`) at `.profile` location that doesn't seems to work for them!
+   ***  If you encounter the same problem, try setting/configure by adding paths to your `.bashrc` instead as follows:***
+   ```shell
+ echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/bin:$PATH' >> .bashrc
+ echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
+ source .bashrc
+  ```
+  ----
+
+**5. An extra step to use Cross-Compiler Binaries with Cmake:** Enable CMake's implicit directory feature by injecting the following lines into toolchain file: (Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354)) 
 
 ```shell
      unset(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES)
      unset(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES)
 ```
----
+
+&nbsp; 
 
 # Testing: (Post Linking) 
 
