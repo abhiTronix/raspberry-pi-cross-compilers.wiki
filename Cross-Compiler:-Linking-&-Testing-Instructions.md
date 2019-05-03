@@ -22,7 +22,7 @@
    ```
    ----
    ####  Note :bulb: : Some linux users reported some trouble with configuring path variables(`PATH` and `LD_LIBRARY_PATH`) at `.profile` location that doesn't seems to work for them!
-   ***  If you encounter the same problem, try setting/configure by adding paths to your `.bashrc` instead as follows:***
+   ***If you encounter the same problem, try setting/configure by adding paths to your `.bashrc` instead as follows:***
    ```shell
  echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/bin:$PATH' >> .bashrc
  echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
