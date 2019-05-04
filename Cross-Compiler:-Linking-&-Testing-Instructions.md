@@ -54,7 +54,7 @@ Some linux users reported some trouble with configuring path variables(`PATH` an
 
 ## Testing: (Post Linking) 
 
-### Paste these command after installation, to verify your binaries:
+### Try these command in your terminal, to verify your binaries:
 
    `arm-linux-gnueabihf-gcc --version`
    
