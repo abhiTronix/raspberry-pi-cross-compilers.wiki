@@ -42,7 +42,7 @@ Some linux users reported some trouble with configuring path variables(`PATH` an
 ```
 ----
 
-## 5. An extra step to use Cross-Compiler Binaries with Cmake:
+### 5. An extra step to use Cross-Compiler Binaries with Cmake:
 * Enable CMake's implicit directory feature by injecting the following lines into toolchain file: (Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354)) 
 
 ```cmake
