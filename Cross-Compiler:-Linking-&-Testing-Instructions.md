@@ -2,23 +2,23 @@
 
 ### 1. Install Prerequisites:
 * **Update your environment:** 
-```sh
-sudo apt-get update && dist-upgrade
-```
+  ```sh
+  sudo apt-get update && dist-upgrade
+  ```
 * **Install Important Packages:**
-```shell
-sudo apt install build-essential gawk gcc g++ gfortran git texinfo bison
-```
+  ```shell
+  sudo apt install build-essential gawk gcc g++ gfortran git texinfo bison
+  ```
 
 ### 2. Extract & downloaded file:
 * **Extract using command:** 
-```bash
-tar xf <filename e.g cross-gcc-8.3.0-pi_0-1.tar.gz>
-```
+  ```bash
+  tar xf <filename e.g cross-gcc-8.3.0-pi_0-1.tar.gz>
+  ```
 * **then Move extracted folder to its correct location (**i.e. `/opt`**) using command**: 
-```bash
-sudo mv <extracted folder-name e.g cross-pi-gcc-8.3.0-1> /opt
-```
+  ```bash
+  sudo mv <extracted folder-name e.g cross-pi-gcc-8.3.0-1> /opt
+  ```
 
 <p align="center">
 <b> :warning: DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY! </b> 
