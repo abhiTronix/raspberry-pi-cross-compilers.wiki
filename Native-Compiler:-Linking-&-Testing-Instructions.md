@@ -3,21 +3,28 @@
 ### These instructions are exclusively for Native GCC version 8.3.0 but will work with all versions available with this repository. Just change the version to your downloaded binary version (e.g 8.2.0 | 7.4.0)
     
 
-**1. Install Prerequisites:**
+### 1. Install Prerequisites:
+
    * Update your environment: `sudo apt-get update && dist-upgrade`
    * Install Important Packages(_including default gcc_): `sudo apt install build-essential gawk gcc g++ gfortran git texinfo bison`
 
-**2. Extract downloaded file:** `tar xf <filename e.g native-gcc-8.3.0-pi_0-1.tar.gz>`
+### 2. Extract downloaded file:
 
-**3. Move extracted folder to its correct location (ie `/opt`) using cmd:** `sudo mv <extracted folder-name e.g native-pi-gcc-8.3.0-1> /opt`
+```bash
+tar xf <filename e.g native-gcc-8.3.0-pi_0-1.tar.gz>
+```
+
+### 3. Move extracted folder:
+
+**Move to its correct location (ie `/opt`) using cmd:** `sudo mv <extracted folder-name e.g native-pi-gcc-8.3.0-1> /opt`
 
 <h3>
 <p align="center">
-<b>DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY!</b> 
+<b>:warning: DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY! :warning:</b> 
 </p>
 <h3>
 
-**4. Properly configure paths:**
+### 4. Properly configure paths:
   * **Permanently as below** (_by adding it to your`.profile`_): 
       ```shell
       echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-8.3.0-1>/bin:$PATH' >> .profile  
@@ -29,8 +36,8 @@
      export PATH=/opt/<extracted folder-name e.g native-pi-gcc-8.3.0-1>/bin:$PATH
      export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH
      ```
-**5. Manage Important Links as below:**
-   ```shell
+### 5. Manage Important Links as below:
+```shell
    sudo ln -s /usr/include/arm-linux-gnueabihf/sys /usr/include/sys   
    sudo ln -s /usr/include/arm-linux-gnueabihf/bits /usr/include/bits   
    sudo ln -s /usr/include/arm-linux-gnueabihf/gnu /usr/include/gnu   
@@ -39,7 +46,7 @@
    sudo ln -s /usr/lib/arm-linux-gnueabihf/crt1.o /usr/lib/crt1.o   
    sudo ln -s /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o 
 
-   ```
+```
 **6.** **Extra Step to use these binaries temporarily as your default native GCC Compiler at the time of compilation:** (_For more info. refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16), thanks [@krcroft](https://github.com/krcroft)_)
    ```shell
    export AR="gcc-ar-8.3.0"
@@ -56,11 +63,11 @@
    export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    ```
-   **NOTE:** _LTO also needs g++ to be the linker, and it can be enabled at compile-time by setting `-flto=$(nproc)` and `-fno-fat-lto-objects` flags in CFLAGS, CXXFLAGS, and LDFLAGS respectively._
+   **NOTE: :bulb:** _LTO also needs g++ to be the linker, and it can be enabled at compile-time by setting `-flto=$(nproc)` and `-fno-fat-lto-objects` flags in CFLAGS, CXXFLAGS, and LDFLAGS respectively._
 
 
+&nbsp; 
 
----
 
 # Testing: (Post Linking) 
 
