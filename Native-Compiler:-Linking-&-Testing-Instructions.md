@@ -72,6 +72,8 @@ tar xf <filename e.g native-gcc-8.3.0-pi_0-1.tar.gz>
 
 # Testing: (Post Linking) 
 
+### Try these command in your terminal, to verify your binaries:
+
    `gcc-8.3.0 --version`
    
    `g++-8.3.0 --version`
