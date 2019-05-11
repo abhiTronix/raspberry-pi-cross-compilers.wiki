@@ -47,8 +47,8 @@ tar xf <filename e.g native-gcc-8.3.0-pi_0-1.tar.gz>
    sudo ln -s /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o 
 
 ```
-### 6. Extra Step: 
-**To use these binaries temporarily as your default native GCC Compiler at the time of compilation:** (_For more info. refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16), thanks [@krcroft](https://github.com/krcroft)_)
+### 6. Extra Step: To use these binaries(temporarily) as your default native GCC Compiler at the time of compilation:
+*(_For more info. refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16), thanks [@krcroft](https://github.com/krcroft)_)*
    ```shell
    export AR="gcc-ar-8.3.0"
    export CC="gcc-8.3.0"
