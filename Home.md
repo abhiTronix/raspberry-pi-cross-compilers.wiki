@@ -28,6 +28,6 @@ _This project contains UpToDate PreBuilt Raspberry pi optimized GCC Cross & Nati
 * **Installation Instructions:**
   * [**For 64-Bit Native Compiler Toolchains**]()
   * [**For 64-Bit Cross Compiler Toolchains**]()
-* **Testing Instructions**
+* **Testing**
   * [**For 64-Bit Native Compiler Toolchains**]()
   * [**For 64-Bit Cross Compiler Toolchains**]()
