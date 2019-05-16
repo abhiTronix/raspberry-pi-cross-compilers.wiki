@@ -1,53 +1,64 @@
-## Extracting & Linking (Read and Execute Carefully)
+## Cross Compiler Toolchain Installation Instruction
 
-### 1. Install Prerequisites:
+### A. Prerequisites:
 * **Update your environment:** 
   ```sh
   sudo apt-get update && dist-upgrade
   ```
 * **Install Important Packages:**
+
   ```shell
-  sudo apt install build-essential gawk gcc g++ gfortran git texinfo bison
+  sudo apt install build-essential gawk gcc g++ gfortran git texinfo bison libncurses-dev
   ```
 
-### 2. Extract & downloaded file:
-* **Extract using command:** 
+### B. Download Binary:
+* **Visting download page on Browser:** You can easily visit downloading page and find suitable cross-binaries for your Machine. Click Link given below:
+<h3 align=center><a href="https://sourceforge.net/projects/raspberry-pi-cross-compilers/files">
+<img alt="Download Raspberry-pi-cross-compilers" src="https://a.fsdn.com/con/app/sf-download-button" height="40%"/></a></h3>
+
+* **Through Terminal:** You can also download files directly from your terminal with **`wget`** as follows:
+  ```bash
+  wget 'https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compilers/GCC%208.3.0/Raspberry%20Pi%203A%2B%2C%203B%2B/cross-gcc-8.3.0-pi_3%2B.tar.gz'
+  ```
+
+
+### C. Extracting and Configuring Binary:
+* **Extraction:** Extract using **`tar`** terminal command as follows:
+
   ```bash
   tar xf <filename e.g cross-gcc-8.3.0-pi_0-1.tar.gz>
   ```
-* **then Move extracted folder to its correct location (**i.e. `/opt`**) using command**: 
+* **Configuring:** Move extracted folder to its correct location (**i.e. `/opt`**) by using following command: 
+
   ```bash
   sudo mv <extracted folder-name e.g cross-pi-gcc-8.3.0-1> /opt
   ```
-
-<p align="center">
+<h3 align="center">
 <b> :warning: DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY! </b> 
-</p>
+</h3>
 
-### 4. Properly configure path variables:
-*  **Permanently as below (_by adding it to your`.profile`_):**
+### D. Linking:
+**Properly configure Path/Environment Variables:**
+*  **Permanently** as follows (_by adding it to your **`.profile`**_):
 
    ```shell
       echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/bin:$PATH' >> .profile  
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
    ```
-----
-###  Note :bulb:: 
-Some linux users reported some trouble with configuring path variables(`PATH` and `LD_LIBRARY_PATH`) at `.profile` file and doesn't seems to work for them. ***If you encounter the similar problem, try setting/configure by adding paths to your `.bashrc` file instead as follows:***
-```shell
- echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/bin:$PATH' >> .bashrc
- echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
- source .bashrc
-```
+* **Important Note :bulb::** Some linux users reported some trouble with configuring path variables at **`.profile`** that doesn't seems to work for them. *If you encounter the similar problem, try setting/configure by adding paths to your **`.bashrc`** file instead as follows:*
+
+  ```shell
+  echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/bin:$PATH' >> .bashrc
+  echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
+  source .bashrc
+  ```
 ----
 
-### 5. An extra step to use Cross-Compiler Binaries with Cmake:
-* Enable CMake's implicit directory feature by injecting the following lines into toolchain file: (Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354)) 
+### Bonus: Extra step to use Cross-Compiler Binaries with CMAKE
+Enable CMake's implicit directory feature by injecting the following lines into toolchain file: ***(Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354))*** 
 
 ```cmake
      unset(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES)
      unset(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES)
 ```
-
-&nbsp; 
