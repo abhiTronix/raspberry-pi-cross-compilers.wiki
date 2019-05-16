@@ -3,7 +3,7 @@ _This project contains UpToDate PreBuilt Raspberry pi optimized GCC Cross & Nati
 ## Toolchains Installation Instructions: 📑 
 **Available Raspberry Pi GCC compilers binaries are as follows:**
 - [**Native Compilers: Targets any Raspberry Pi OS flavors(32-bit/64-bit)**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Linking-&-Testing-Instructions) :wrench:
-- [**Cross Compilers: Targets any Linux Distributions(32-bit/64-bit) for cross-compiling programs**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Linking-&-Testing-Instructions) :hammer:
+- [**Cross Compilers: Targets any Linux Distributions(32-bit/64-bit) for cross-compiling programs for Raspberry Pi**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Linking-&-Testing-Instructions) :hammer:
 
 **:warning: To avoid Undesired errors & compatibility Issues, strictly follow the steps given above :warning:**
 
