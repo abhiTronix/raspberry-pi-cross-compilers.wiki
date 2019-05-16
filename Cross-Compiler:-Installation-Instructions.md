@@ -8,7 +8,7 @@
 * **Install Important Packages:**
 
   ```shell
-  sudo apt install build-essential gawk gcc g++ gfortran git texinfo bison libncurses-dev
+  sudo apt-get install build-essential gawk gcc g++ gfortran git texinfo bison libncurses-dev
   ```
 
 ### B. Download Binary:
