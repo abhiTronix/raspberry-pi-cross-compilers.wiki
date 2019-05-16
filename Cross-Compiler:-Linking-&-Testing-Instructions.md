@@ -38,27 +38,29 @@
 </h3>
 
 ### D. Linking:
-**Properly configure Path/Environment Variables:**
-*  **Permanently** as follows (_by adding it to your **`.profile`**_):
+**Properly configure Path/Environment Variables permanently with either of the following given methods:**
+
+* **Appending variables to your `.profile`**: (*Recommended*)
 
    ```shell
       echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/bin:$PATH' >> .profile  
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
    ```
-* **Important Note :bulb::** Some linux users reported some trouble with configuring path variables at **`.profile`** that doesn't seems to work for them. *If you encounter the similar problem, try setting/configure by adding paths to your **`.bashrc`** file instead as follows:*
+* **Appending variables to your `.bashrc`:**
+  
+  ⚠️ Some Linux users reported some trouble with configuring path variables at **`.profile`** that doesn't seem to work for them. ***If you encounter a similar problem, try setting/configure by adding paths to your **`.bashrc`** file instead of as follows:***
 
   ```shell
   echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/bin:$PATH' >> .bashrc
   echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
   source .bashrc
   ```
-----
+### E. Bonus: 
+* **Extra step to use Cross-Compiler Binaries with CMAKE:**
+  Enable CMAKES's implicit directory feature by injecting the following lines into toolchain file: ***(Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354))*** 
 
-### Bonus: Extra step to use Cross-Compiler Binaries with CMAKE
-Enable CMake's implicit directory feature by injecting the following lines into toolchain file: ***(Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354))*** 
-
-```cmake
-     unset(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES)
-     unset(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES)
-```
+  ```cmake
+  unset(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES)
+  unset(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES)
+  ```
