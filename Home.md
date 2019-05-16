@@ -17,11 +17,11 @@ _This project contains UpToDate PreBuilt Raspberry pi optimized GCC Cross & Nati
 
 ## Bonus: 64-Bit Toolchains Installation Instructions:
 
-**This project now also supports 64-bit (Aarch64) Raspberry Pi OS flavors(such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64))**
+**This project now also supports 64-bit (Aarch64-gnu-linux) Raspberry Pi Toolchains**
 
 ---
 
-**Important Note:warning:: These 64-Bit Toolchain Binaries will only work with Raspberry Pi Models/Versions with `ARMv8-a` CPU Architecture that supports [64-Bit mode](https://developer.arm.com/docs/den0024/latest/armv8-a-architecture-and-processors/armv8-a). (You can find Supported Raspberry Pi Models [here]()).**
+**These 64-Bit Toolchain Binaries will only work with Raspberry Pi Models/Versions with `ARMv8-a` CPU Architecture that supports [64-Bit mode](https://developer.arm.com/docs/den0024/latest/armv8-a-architecture-and-processors/armv8-a)(*You can find Supported Raspberry Pi Models [here]()*) and with Raspberry Pi 64-Bit OS flavors(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.**
 
 ---
 
