@@ -17,7 +17,7 @@ _This project contains UpToDate PreBuilt Raspberry pi optimized GCC Cross & Nati
 
 ## Bonus: 64-Bit Toolchains Installation Instructions:
 
-**This project now also supports 64-bit (Aarch64-gnu-linux) Raspberry Pi Toolchains**
+**This project now also provides 64-bit(`Aarch64-gnu-linux`) Raspberry Pi Toolchains**
 
 ---
 
