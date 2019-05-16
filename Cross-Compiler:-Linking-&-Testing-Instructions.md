@@ -29,16 +29,14 @@
   tar xf <filename e.g cross-gcc-8.3.0-pi_0-1.tar.gz>
   ```
 * **Configuring:** Move extracted folder to its correct location (**i.e. `/opt`**) by using following command: 
+  <h3 align="center">:warning: DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY!</h3>
 
   ```bash
   sudo mv <extracted folder-name e.g cross-pi-gcc-8.3.0-1> /opt
   ```
-<h3 align="center">
-<b> :warning: DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY! </b> 
-</h3>
 
 ### D. Linking:
-**Properly configure Path/Environment Variables permanently with either of the following given methods:**
+**Properly link Path/Environment Variables permanently with either of the following given methods:**
 
 * **Appending variables to your `.profile`**: (*Recommended*)
 
