@@ -68,7 +68,7 @@
 
   ```  
 ### E. Bonus: 
-* **Extra Step to use these binaries(temporarily) as your default native GCC Compiler at the time of compilation:** *(_For more info. refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16), thanks [@krcroft](https://github.com/krcroft)_)*
+* **Extra Step to use these binaries(temporarily) as your default native GCC Compiler(*instead of default GCC `6.3.0`*) at the time of compilation:** *(_For more info. refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16), thanks [@krcroft](https://github.com/krcroft)_)*
    ```shell
    export AR="gcc-ar-9.1.0"
    export CC="gcc-9.1.0"
