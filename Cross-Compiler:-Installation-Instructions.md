@@ -1,5 +1,11 @@
 # Raspberry Pi Cross Compiler Toolchain Installation Instruction 📑 
 
+----
+
+**Note:**:bulb: These instructions are exclusively for Native GCC version 9.1.0 but will work with all versions available with this project.
+
+----
+
 ### A. Prerequisites:
 * **Update your environment:** 
   ```sh
@@ -32,7 +38,7 @@
   <h3 align="center">:warning: DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY!</h3>
 
   ```bash
-  sudo mv <extracted folder-name e.g cross-pi-gcc-8.3.0-1> /opt
+  sudo mv <extracted folder-name e.g cross-pi-gcc-9.1.0-1> /opt
   ```
 
 ### D. Linking:
@@ -41,8 +47,8 @@
 * **Appending variables to your `.profile`**: (*Recommended*)
 
    ```shell
-      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/bin:$PATH' >> .profile  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
+      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-1>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
    ```
 * **Appending variables to your `.bashrc`:**
@@ -50,8 +56,8 @@
   ⚠️ Some Linux users reported some trouble with configuring path variables at **`.profile`** that doesn't seem to work for them. ***If you encounter a similar problem, try setting/configure by adding paths to your **`.bashrc`** file instead of as follows:***
 
   ```shell
-  echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/bin:$PATH' >> .bashrc
-  echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-8.3.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
+  echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-1>/bin:$PATH' >> .bashrc
+  echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
   source .bashrc
   ```
 ### E. Bonus: 
