@@ -2,7 +2,7 @@
 
 ----
 
-**Note:**:bulb: These instructions are exclusively for Native GCC version 9.1.0 but will work with all versions available with this project.
+**Note:**:bulb: These instructions are exclusively for Native GCC version 9.1.0 but will work with all cross-compiler versions available with this project.
 
 ----
 
