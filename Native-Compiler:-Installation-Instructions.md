@@ -19,12 +19,12 @@
 
 ### B. Download Binary:
 * **Visting download page on Browser:** You can easily visit downloading page and find suitable cross-binaries for your Machine. Click Link given below:
-<h3 align=center><a href="https://sourceforge.net/projects/raspberry-pi-cross-compilers/files">
+<h3 align=center><a href="https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/">
 <img alt="Download Raspberry-pi-cross-compilers" src="https://a.fsdn.com/con/app/sf-download-button" height="40%"/></a></h3>
 
 * **Through Terminal:** You can also download files directly from your terminal with **`wget`** as follows:
   ```bash
-  wget 'https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compilers/GCC%209.1.0/Raspberry%20Pi%203A%2B%2C%203B%2B/cross-gcc-9.1.0-pi_3%2B.tar.gz'
+  wget 'https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/GCC%209.1.0/Raspberry%20Pi%202%2C%203/native-gcc-9.1.0-pi_2-3.tar.gz'
   ```
 
 
@@ -32,7 +32,7 @@
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```bash
-  tar xf <filename e.g native-gcc-9.1.0-pi_0-1.tar.gz>
+  tar xf <filename e.g native-gcc-9.1.0-pi_2-3.tar.gz>
   ```
 * **Configuring:** Move extracted folder to its correct location (**i.e. `/opt`**) by using following command: 
   <h3 align="center">:warning: DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY!</h3>
