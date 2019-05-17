@@ -1,4 +1,4 @@
-# Raspberry Pi 64-Bit Cross Compiler Toolchain Installation Instructions 📑 
+# Raspberry Pi 64-Bit ARM64 Cross Compiler Toolchain Installation Instructions 📑 
 
 ----
 
