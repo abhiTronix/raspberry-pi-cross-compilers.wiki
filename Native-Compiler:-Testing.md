@@ -1,6 +1,6 @@
 ## Raspberry Pi Native Compiler Toolchain Testing 🔬 
 
-After successful [Native Toolchain Binary installation](), you can easily test/cross-check/verify them as follows:
+After successful [Native Toolchain Binary installation](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Testing#raspberry-pi-native-compiler-toolchain-testing-), you can easily test/cross-check/verify those binaries as follows:
 
 ### Try following commands in your terminal:
 
