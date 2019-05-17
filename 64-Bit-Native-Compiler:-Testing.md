@@ -4,8 +4,8 @@ After successful [Native 64-Bit Toolchain Binary installation](https://github.co
 
 ----
 
-**:warning: Important Note:**
-* **These 64-Bit Toolchain Binaries will only work with Raspberry Pi Models/Versions with `ARMv8-a` CPU Architecture that supports [64-Bit mode](https://developer.arm.com/docs/den0024/latest/armv8-a-architecture-and-processors/armv8-a)(*You can find Supported Raspberry Pi Models [here]()*) and with Raspberry Pi 64-Bit OS flavors(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.**
+#### :warning:Important Note:
+* **These 64-Bit Compiler Toolchain Binaries will work with [Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode) that supports 64-Bit execution state(*You can find all supported Raspberry Pi Models [here](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#the-supported-raspberry-pi-models-are-as-follows)*) and with Raspberry Pi 64-Bit OS flavors(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.**
 
 * **You can verify your system is aarch64 with `uname -a` command, check if the output is similar as follows(*Tested on Pi64*):**
 
