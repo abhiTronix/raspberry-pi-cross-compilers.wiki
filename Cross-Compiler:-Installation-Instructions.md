@@ -2,7 +2,7 @@
 
 ----
 
-**Note:**:bulb: These instructions are exclusively for GCC Cross Compiler version 9.1.0 but will work with all compiler versions available with this project.
+**Note:**:bulb: These instructions are exclusively for GCC Cross Compiler version 9.1.0 but will work with all compiler versions available with this project.**
 
 ----
 
