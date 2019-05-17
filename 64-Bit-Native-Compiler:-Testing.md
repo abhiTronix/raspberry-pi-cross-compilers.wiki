@@ -17,12 +17,12 @@ After successful [Native 64-Bit Toolchain Binary installation](https://github.co
 
 **Tip:bulb:: `'Right-Click'` select `'Open image in new tab'` to see the full-size image.**
 
-* **Test GCC Support** with `gcc-9.1.0 --version` command, check if the output is similar as follows:
+* **Test GCC Support** with `gcc-9.1.0 -v` command, check if the output is similar as follows:
 
 ![native 64 gcc](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/native_64_gcc.png)
-* **Test G++ Support** with `g++-9.1.0 --version` command, check if the output is similar as follows:
+* **Test G++ Support** with `g++-9.1.0 -v` command, check if the output is similar as follows:
 
 ![native 64 g++](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/native_64_g++.png)
-* **Test GFORTRAN Support** with `gfortran- --version` command, check if the output is similar as follows:
+* **Test GFORTRAN Support** with `gfortran-9.1.0 -v` command, check if the output is similar as follows:
 
 ![native 64 gfortran](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/native_64_gfortran.png)
