@@ -1,9 +1,20 @@
-## Testing: (Post Linking) 
+## Raspberry Pi Cross Compiler Toolchain Testing 🔬 
 
-### Try these command in your terminal, to verify your binaries:
+After successful [Cross Toolchain Binary installation](), you can easily test/cross-check/verify those binaries as follows:
 
-   `arm-linux-gnueabihf-gcc --version`
-   
-   `arm-linux-gnueabihf-g++ --version`
-   
-   `arm-linux-gnueabihf-gfortran --version`
+### Try following commands in your terminal:
+
+**Tip:bulb:: `'Right-Click'` select `'Open image in new tab'` to see the full-size image.**
+
+* **Test GCC Support** with `arm-linux-gnueabihf-gcc -v` command, check if the output is similar as follows:
+
+![cross gcc](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/cross_gcc.png)
+* **Test G++ Support** with `arm-linux-gnueabihf-g++ -v` command, check if the output is similar as follows:
+
+![cross g++](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/cross_g++.png)
+* **Test GFORTRAN Support** with `arm-linux-gnueabihf-gfortran -v` command, check if the output is similar as follows:
+
+![cross gfortran](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/cross_gfortran.png)
+* **Test GDB Debugger Support** with `arm-linux-gnueabihf-gdb -v` command, check if the output is similar as follows:
+
+![cross gfortran](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/cross_gdb.png)
