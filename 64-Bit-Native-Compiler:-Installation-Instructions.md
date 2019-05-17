@@ -1,4 +1,4 @@
-# Raspberry Pi 64-Bit Native Compiler Toolchain Installation Instructions 📑 
+# Raspberry Pi 64-Bit ARM64 Native Compiler Toolchain Installation Instructions 📑 
 
 ----
 
