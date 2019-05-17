@@ -14,4 +14,4 @@ After successful [Native Toolchain Binary installation](), you can easily test/c
 ![native g++](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/native_g++.png)
 * **Test GFORTRAN Support** with `gfortran- --version` command, check if the output is similar as follows:
 
-![native gfortran](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/native_gcc.png)
+![native gfortran](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/native_gfortran.png)
