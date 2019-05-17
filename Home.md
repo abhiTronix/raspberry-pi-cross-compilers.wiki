@@ -19,7 +19,7 @@ _This project contains UpToDate PreBuilt Raspberry pi optimized GCC Cross & Nati
 
 ## Bonus: 64-Bit Toolchains Installation Instructions:
 
-**This project now provides exclusive 64-bit(`AArch64-gnu-linux`) Raspberry Pi GCC Toolchains:**
+**ARM64 (aka AArch64) is a popular platform that is currently experiencing growth in developer mind-share. This project now provides exclusive 64-bit(`ARM64/AArch64`) Raspberry Pi GCC Toolchains:**
 
 ---
 
