@@ -1,4 +1,4 @@
-### [Raspberry Pi Toolchains](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki)
+### [Raspberry Pi GCC Compiler Toolchains](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki)
 * **Toolchains Binaries Installation Instructions**
   * [**Native Toolchains Installation**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
   * [**Cross Toolchains Installation**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
@@ -6,7 +6,7 @@
   * [**Native Toolchains Testing**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Testing)
   * [**Cross Toolchains Testing**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Testing)
 
-### [Bonus: 64-Bit Toolchains Compilers](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki#bonus-64-bit-toolchains-installation-instructions)
+### [Bonus: 64-Bit GCC Compilers Toolchains](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki#bonus-64-bit-toolchains-installation-instructions)
 * **Installation Instructions**
   * [**Native 64-Bit Toolchains Installation**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
   * [**Cross 64-Bit Toolchains Installation**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
