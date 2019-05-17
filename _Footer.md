@@ -1,8 +1,8 @@
-### Support Me :heart: 
+## Support This Project :smiley:
+* *If this project help you reduce time to develop, could you please donate me a cup of coffee? [**Donate me with Paypal**](https://paypal.me/AbhiTronix?locale.x=en_GB)*
+* *Or just [**say thanks**](https://saythanks.io/to/abhiTronix)!*
+* *Also, don't forget to share a [**Review**](https://sourceforge.net/projects/raspberry-pi-cross-compilers/reviews) & drop a :star:*
 
-**If you appreciate this up-to-date build of Raspberry Pi GCC Compilers and my time that goes into to maintaining it, please consider making a donation. Thank you.:blush:**
-
-### [PayPal](https://paypal.me/AbhiTronix?locale.x=en_GB)
 
 
 
