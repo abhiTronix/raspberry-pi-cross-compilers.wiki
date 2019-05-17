@@ -4,10 +4,11 @@ After successful [Native 64-Bit Toolchain Binary installation](), you can easily
 
 ----
 
-**Important Note:warning::**
+**:warning: Important Note:**
 * **These 64-Bit Toolchain Binaries will only work with Raspberry Pi Models/Versions with `ARMv8-a` CPU Architecture that supports [64-Bit mode](https://developer.arm.com/docs/den0024/latest/armv8-a-architecture-and-processors/armv8-a)(*You can find Supported Raspberry Pi Models [here]()*) and with Raspberry Pi 64-Bit OS flavors(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.**
 
-You can verify your system is aarch64 with `uname -a` command, check if the output is similar as follows:
+* **You can verify your system is aarch64 with `uname -a` command, check if the output is similar as follows(*Tested on Pi64*):**
+
 ![uname 64](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/native_64_uname.png)
 
 ----
