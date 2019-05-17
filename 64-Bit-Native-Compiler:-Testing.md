@@ -1,4 +1,4 @@
-## Raspberry Pi Native Compiler Toolchain Testing 🔬 
+## Raspberry Pi Native 64-Bit Compiler Toolchain Testing 🔬 
 
 After successful [Native 64-Bit Toolchain Binary installation](), you can easily test/cross-check/verify those binaries as follows:
 
