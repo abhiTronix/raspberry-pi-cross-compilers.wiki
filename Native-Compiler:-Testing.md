@@ -2,7 +2,7 @@
 
 After successful [Native Toolchain Binary installation](), you can easily test/cross-check/verify them as follows:
 
-Try these command in your terminal:
+### Try following commands in your terminal:
 
 **Tip:bulb:: `'Right-Click'` select `'Open image in new tab'` to see the full-size image.**
 
