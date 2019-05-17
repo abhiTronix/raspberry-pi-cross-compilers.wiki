@@ -16,13 +16,13 @@ After successful [Cross 64-Bit Toolchain Binary installation](https://github.com
 
 * **Test GCC Support** with `aarch64-linux-gnu-gcc-9.1.0 -v` command, check if the output is similar as follows:
 
-![native 64 gcc](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/cross_64_gcc.png)
+![cross 64 gcc](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/cross_64_gcc.png)
 * **Test G++ Support** with `aarch64-linux-gnu-g++-9.1.0 -v` command, check if the output is similar as follows:
 
-![native 64 g++](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/cross_64_g++.png)
+![cross 64 g++](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/cross_64_g++.png)
 * **Test GFORTRAN Support** with `aarch64-linux-gnu-gfortran -v` command, check if the output is similar as follows:
 
-![native 64 gfortran](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/cross_64_gfortran.png)
+![cross 64 gfortran](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/cross_64_gfortran.png)
 * **Test GDB Debugger Support** with `aarch64-linux-gnu-gdb -v` command, check if the output is similar as follows:
 
-![native 64 gfortran](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/cross_64_gdb.png)
+![cross 64 gfortran](https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/screenshot/gcc/cross_64_gdb.png)
