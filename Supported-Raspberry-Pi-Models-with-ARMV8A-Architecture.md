@@ -9,7 +9,7 @@ At a high level, ARMv8-A describes both a 32-bit and 64-bit architecture, respec
 
 * **AArch64:** is the _ARMv8-A 64-bit execution state_, that uses 64-bit general purpose registers, and a 64-bit program counter (PC), stack pointer (SP), and exception link registers (ELR). AArch64 execution state provides a single instruction set, A64.
 
-### The Supported Raspberry Pi Models are as follows:
+### The Supported Raspberry Pi Models with ARM8-A ARCHITECTURE are as follows:
 * Raspberry Pi 3 Model A+
 * Raspberry Pi 2 Model B v1.2
 * Raspberry Pi 3 Model B
