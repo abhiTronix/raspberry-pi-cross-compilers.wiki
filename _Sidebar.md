@@ -7,10 +7,10 @@
   * [**Cross Toolchains Testing**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Testing)
 
 ### [Bonus: 64-Bit ARM64 GCC Compilers Toolchains](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki#bonus-64-bit-toolchains-installation-instructions)
-* **Installation Instructions**
+* **64-Bit Toolchain Installation Instructions**
   * [**Native 64-Bit Toolchains Installation**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
   * [**Cross 64-Bit Toolchains Installation**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
-* **Testing**
+* **64-Bit Toolchain Testing**
   * [**Native 64-Bit Toolchains Testing**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Testing)
   * [**Cross 64-Bit Toolchains Testing**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Testing)
 
