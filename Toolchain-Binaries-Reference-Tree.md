@@ -1,6 +1,6 @@
 # Toolchain Binaries Reference Tree:
 
-**To get an idea of each Toolchain Compiler Binaries, you can check out following reference tree.**
+**To get an idea of each Binary, you can check out following reference tree.**
 
 ```bash
 Raspberry Pi GCC Cross & Native Compilers
@@ -49,7 +49,7 @@ Raspberry Pi GCC Cross & Native Compilers
 |           |   `-- native-gcc-8.2.0-pi_2-3.tar.gz
 |           `-- Raspberry Pi 3A+, 3B+
 |               `-- native-gcc-8.2.0-pi_3+.tar.gz
-|-- README.md
+|
 |-- Raspberry Pi GCC Cross-Compiler Toolchains
 |   |-- GCC 6.3.0
 |   |   |-- Raspberry Pi 1, Zero
