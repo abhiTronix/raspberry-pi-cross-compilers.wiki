@@ -30,7 +30,7 @@ _This project contains UpToDate PreBuilt Raspberry pi optimized GCC Cross & Nati
 * **Installation Instructions (64-Bit Only):** 📑 
   * [**For 64-Bit Native Compiler Toolchains**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
   * [**For 64-Bit Cross Compiler Toolchains**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
-* **Testing** (64-Bit Only):microscope:
+* **Testing (64-Bit Only):microscope:**
   * [**For 64-Bit Native Compiler Toolchains**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Testing)
   * [**For 64-Bit Cross Compiler Toolchains**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Testing)
 
