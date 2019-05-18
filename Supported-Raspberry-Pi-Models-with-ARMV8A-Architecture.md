@@ -1,6 +1,6 @@
 ## Supported Raspberry Pi Models with ARMV8-A architecture
 
-*ARM64 (aka AArch64) is a popular platform that is currently experiencing growth in developer mind-share. **This project now provides exclusive 64-bit(`ARM64/AArch64`) Raspberry Pi GCC Toolchains**. These 64-Bit Toolchain Binaries will only support [Raspberry Pi Models/Versions with `ARMv8-a` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#the-supported-raspberry-pi-models-are-as-follows) and with Raspberry Pi 64-Bit OS flavors(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.*
+*ARM64 (aka AArch64) is a popular platform that is currently experiencing growth in developer mind-share. **This project now provides exclusive 64-bit(`ARM64/AArch64`) Raspberry Pi GCC Toolchains**. These 64-Bit Toolchain Binaries will only support [Raspberry Pi Models/Versions with `ARMv8-a` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#the-supported-raspberry-pi-models-with-arm8-a-architecture-are-as-follows) and with Raspberry Pi 64-Bit OS flavors(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.*
 
 ### ARMV8-A 64-Bit Mode:
 At a high level, ARMv8-A describes both a 32-bit and 64-bit architecture, respectively called AArch32 and AArch64.
