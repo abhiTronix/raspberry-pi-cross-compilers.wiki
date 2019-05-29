@@ -57,8 +57,7 @@ This repository now provides **Free-Standing Cross-Compiler Toolchains** that gi
   ```bash
   tar xf <filename e.g cross-gcc-9.1.0-pi_2-3.tar.gz>
   ```
-* **Configuring:** Move extracted folder to its correct location (**i.e. `/opt`**) by using following command: 
-  <h3 align="center">:warning: DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY!</h3>
+* **Configuring:** Move extracted folder to any location (**for e.g. `/opt`**) by using following command: 
 
   ```bash
   sudo mv <extracted folder-name e.g cross-pi-gcc-9.1.0-1> /opt
