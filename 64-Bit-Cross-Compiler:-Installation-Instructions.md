@@ -86,7 +86,7 @@ This repository now provides **Free-Standing Cross-Compiler Toolchains** that gi
 
 &nbsp;
 
-## E. Bonus: 
+## D. Bonus: 
 * **Extra step to use Cross-Compiler Binaries with CMAKE:**
   Enable CMAKES's implicit directory feature by injecting the following lines into toolchain file: ***(Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354))*** 
 
