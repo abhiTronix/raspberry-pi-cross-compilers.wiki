@@ -31,7 +31,7 @@
 
 ### C. Extracting and Linking Binary:
 
-### 1. Temporarily: Just use these binaries directly (Recommended)
+### 1. Temporarily: Use these binaries directly (Recommended)
 
 This repository now provides **Free-Standing Cross-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers,therefore the same problems have the same solutions for everyone.
 
