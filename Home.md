@@ -1,5 +1,5 @@
 # Raspberry Pi Pre-Built GCC Toolchains Docs
-_This project contains UpToDate PreBuilt Raspberry pi optimized GCC Cross & Native Compilers Standalone Toolchains that can save you tons of time and energy(no compiling and error handling required whatsoever) & thereby helps you get quickly started with Pi development._
+_This Sourceforge project contains UpToDate PreBuilt Raspberry pi optimized GCC Cross & Native Compilers Standalone Toolchains that can save you tons of time and energy(no compiling and error handling required whatsoever) & thereby helps you get quickly started with Pi development. This repository now supports Free-Standing Cross-Compiler Toolchains that gives a common setup for everyone, the same standardized headers with no hardcoded paths, therefore same solutions for everyone._
 
 &nbsp;
 
@@ -8,7 +8,7 @@ _This project contains UpToDate PreBuilt Raspberry pi optimized GCC Cross & Nati
 - [**Native Compilers Toolchains: can be used with any 32-Bit Raspberry Pi OS flavors**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
 - [**Cross Compilers Toolchains: can be used on any Linux Distributions(32-bit/64-bit) for cross-compiling programs for Raspberry Pi 32-Bit OS flavors**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
 
-**:warning: To avoid Undesired errors & compatibility Issues, strictly follow the steps given above :warning:**
+**:warning: To avoid Undesired errors & compatibility Issues, strictly follow the steps given above**
 
 ## B. Testing (32-Bit Only):microscope:
 **After successful Toolchain Binary installation, you can easily test/cross-check them as follows:**
