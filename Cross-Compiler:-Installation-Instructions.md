@@ -33,7 +33,7 @@
 
 ### 1. Temporarily: Use these binaries directly (Recommended)
 
-This repository now provides **Free-Standing Cross-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers,therefore the same problems have the same solutions for everyone.
+This repository now provides **Free-Standing Cross-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers with **no hardcoded paths**, therefore same solutions for everyone.
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
