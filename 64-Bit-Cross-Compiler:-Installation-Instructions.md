@@ -8,7 +8,9 @@
 
 ----
 
-### A. Prerequisites:
+&nbsp;
+
+## A. Prerequisites:
 * **Update your environment:** 
   ```sh
   sudo apt-get update && dist-upgrade
@@ -18,8 +20,9 @@
   ```shell
   sudo apt-get install build-essential gawk gcc g++ gfortran git texinfo bison libncurses-dev
   ```
+&nbsp;
 
-### B. Download Binary:
+## B. Download Binary:
 * **Visting download page on Browser:** You can easily visit downloading page and find suitable cross-binaries for your Machine. Click Link given below:
 <h3 align=center><a href="https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/">
 <img alt="Download Raspberry-pi-cross-compilers" src="https://a.fsdn.com/con/app/sf-download-button" height="40%"/></a></h3>
@@ -29,40 +32,61 @@
   wget 'https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/GCC%209.1.0/cross-gcc-9.1.0-pi_64.tar.gz'
   ```
 
+&nbsp;
 
-### C. Extracting and Configuring Binary:
+## C. Extracting and Linking Binary:
+
+### 1. Temporarily: Use these binaries directly (Recommended)
+
+This repository now provides **Free-Standing Cross-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers with **no hardcoded paths**, therefore same solutions for everyone.
+
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```bash
   tar xf <filename e.g cross-gcc-9.1.0-pi_64.tar.gz>
   ```
-* **Configuring:** Move extracted folder to its correct location (**i.e. `/opt`**) by using following command: 
-  <h3 align="center">:warning: DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY!</h3>
+
+* **Linking:**
+   
+   ```bash
+   PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-64>/bin:$PATH
+   LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-64>/lib:$LD_LIBRARY_PATH
+   ```
+
+&nbsp;
+
+### 2. Parmanently:
+
+* **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```bash
-  sudo mv <extracted folder-name e.g cross-pi-gcc-9.1.0-2> /opt
+  tar xf <filename e.g cross-gcc-9.1.0-pi_64.tar.gz>
   ```
+* **Configuring:** Move extracted folder to any location (**for e.g. `/opt`**) by using following command: 
 
-### D. Linking:
-**Properly link Path/Environment Variables permanently with either of the following given methods:**
+  ```bash
+  sudo mv <extracted folder-name e.g cross-pi-gcc-9.1.0-64> /opt
+  ```
+* **Linking:** Properly link Path/Environment Variables permanently with either of the following given methods:
 
-* **Appending variables to your `.profile`**: (*Recommended*)
+   * **Appending variables to your `.profile`**: (*Recommended*)
 
-   ```shell
-      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-2>/bin:$PATH' >> .profile  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-2>/lib:$LD_LIBRARY_PATH' >> .profile
+     ```shell
+      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-64>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-64>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
-   ```
-* **Appending variables to your `.bashrc`:**
-  
-  ⚠️ Some Linux users reported some trouble with configuring path variables at **`.profile`** that doesn't seem to work for them. ***If you encounter a similar problem, try setting/configure by adding paths to your **`.bashrc`** file instead of as follows:***
+     ```
+   * **Appending variables to your `.bashrc`:** :warning: Some Linux users reported some trouble with configuring path variables at `.profile` that doesn't seem to work for them. If you encounter a similar problem, try setting/configure by adding paths to your `.bashrc` file instead of as follows:
 
-  ```shell
-  echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-2>/bin:$PATH' >> .bashrc
-  echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-2>/lib:$LD_LIBRARY_PATH' >> .bashrc
-  source .bashrc
-  ```
-### E. Bonus: 
+     ```shell
+      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-64>/bin:$PATH' >> .bashrc
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-64>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      source .bashrc
+     ```
+
+&nbsp;
+
+## E. Bonus: 
 * **Extra step to use Cross-Compiler Binaries with CMAKE:**
   Enable CMAKES's implicit directory feature by injecting the following lines into toolchain file: ***(Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354))*** 
 
