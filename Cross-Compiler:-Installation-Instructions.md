@@ -5,7 +5,7 @@
 
 &nbsp;
 
-### A. Prerequisites:
+## A. Prerequisites:
 * **Update your environment:** 
   ```sh
   sudo apt-get update && dist-upgrade
@@ -18,7 +18,7 @@
 
 &nbsp;
 
-### B. Download Binary:
+## B. Download Binary:
 * **Visting download page on Browser:** You can easily visit downloading page and find suitable cross-binaries for your Machine. Click Link given below:
 <h3 align=center><a href="https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/">
 <img alt="Download Raspberry-pi-cross-compilers" src="https://a.fsdn.com/con/app/sf-download-button" height="40%"/></a></h3>
@@ -29,7 +29,7 @@
   ```
 &nbsp;
 
-### C. Extracting and Linking Binary:
+## C. Extracting and Linking Binary:
 
 ### 1. Temporarily: Use these binaries directly (Recommended)
 
@@ -81,7 +81,7 @@ This repository now provides **Free-Standing Cross-Compiler Toolchains** that gi
 
 &nbsp;
 
-### E. Bonus: 
+## D. Bonus: 
 * **Extra step to use Cross-Compiler Binaries with CMAKE:**
   Enable CMAKES's implicit directory feature by injecting the following lines into toolchain file: ***(Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354))*** 
 
