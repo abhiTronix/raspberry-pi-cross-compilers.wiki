@@ -24,7 +24,7 @@ _This Sourceforge project contains UpToDate PreBuilt Raspberry pi optimized GCC 
 **ARM64 (aka AArch64) is a popular platform that is currently experiencing growth in developer mind-share. This project now provides exclusive 64-bit(`ARM64/AArch64`) Raspberry Pi GCC Toolchains:**
 
 
-**:warning: Important : These 64-Bit Toolchain Binaries only supports [Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode) that supports 64-Bit execution state(*You can find list of such currently supported Raspberry Pi Models/Versions [here](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#the-supported-raspberry-pi-models-with-arm8-a-architecture-are-as-follows)*) AND with any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.**
+**:warning: Important : These 64-Bit Toolchain Binaries only supports [Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode) that supports 64-Bit execution state AND with any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.**
 
 
 * **Installation Instructions (64-Bit Raspberry Pi OS Only):** 📑 
