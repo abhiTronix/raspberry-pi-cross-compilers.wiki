@@ -31,7 +31,7 @@
 
 ## C. Extracting and Linking Binary:
 
-### 1. Temporarily: Use these binaries directly (Recommended)
+### 1. Temporary Installation: Use these binaries directly (Recommended)
 
 This repository now provides **Free-Standing Cross-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers with **no hardcoded paths**, therefore same solutions for everyone.
 
@@ -44,13 +44,13 @@ This repository now provides **Free-Standing Cross-Compiler Toolchains** that gi
 * **Linking:**
    
    ```bash
-   PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/bin:$PATH
-   LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH
+   PATH=/<extracted folder-name e.g cross-pi-gcc-9.1.0-1>/bin:$PATH
+   LD_LIBRARY_PATH=/<extracted folder-name e.g cross-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH
    ```
 
 &nbsp;
 
-### 2. Parmanently:
+### 2. Permanent Installation:
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
