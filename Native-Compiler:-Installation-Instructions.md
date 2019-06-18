@@ -29,7 +29,7 @@
 
 ## C. Extracting and Linking Binary:
 
-### 1. Temporarily Installation: Use these binaries directly (Recommended)
+### 1. Temporary Installation: Use these binaries directly (Recommended)
 This repository now provides **Free-Standing Native-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers with **no hardcoded paths**, therefore same solutions for everyone.
 
 
@@ -62,7 +62,7 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
 
 &nbsp;
 
-### 2. Parmanent Installation:
+### 2. Permanent Installation:
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
