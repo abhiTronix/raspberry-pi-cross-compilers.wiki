@@ -1,12 +1,10 @@
 # Raspberry Pi Native Compiler Toolchain Installation Instruction 📑 
 
-----
+**Note::bulb:** These instructions are exclusively for GCC Native Compiler version 9.1.0 but will work with all compiler versions available with this project.
 
-**Note::bulb: These instructions are exclusively for GCC Native Compiler version 9.1.0 but will work with all compiler versions available with this project.**
+&nbsp;
 
-----
-
-### A. Prerequisites:
+## A. Prerequisites:
 * **Update your environment:** 
   ```sh
   sudo apt-get update && dist-upgrade
@@ -16,8 +14,9 @@
   ```shell
   sudo apt-get install build-essential gawk gcc g++ gfortran git texinfo bison libncurses-dev
   ```
+&nbsp;
 
-### B. Download Binary:
+## B. Download Binary:
 * **Visting download page on Browser:** You can easily visit downloading page and find suitable cross-binaries for your Machine. Click Link given below:
 <h3 align=center><a href="https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/">
 <img alt="Download Raspberry-pi-cross-compilers" src="https://a.fsdn.com/con/app/sf-download-button" height="40%"/></a></h3>
@@ -26,37 +25,30 @@
   ```bash
   wget 'https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/GCC%209.1.0/Raspberry%20Pi%202%2C%203/native-gcc-9.1.0-pi_2-3.tar.gz'
   ```
+&nbsp;
+
+## C. Extracting and Linking Binary:
+
+### 1. Temporarily Installation: Use these binaries directly (Recommended)
+This repository now provides **Free-Standing Native-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers with **no hardcoded paths**, therefore same solutions for everyone.
 
 
-### C. Extracting and Configuring Binary:
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```bash
   tar xf <filename e.g native-gcc-9.1.0-pi_2-3.tar.gz>
   ```
-* **Configuring:** Move extracted folder to its correct location (**i.e. `/opt`**) by using following command: 
-  <h3 align="center">:warning: DO NOT CHANGE EXTRACTED FOLDER NAME FOR BEST COMPATIBILITY!</h3>
 
-  ```bash
-  sudo mv <extracted folder-name e.g native-pi-gcc-9.1.0-1> /opt
-  ```
+* **Linking:**
 
-### D. Linking:
-
-* **Properly link Path/Environment Variables as follows:**
-
-   * **Permanently** (_by appending variables it to your`.profile`_): 
-      ```shell
-      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/bin:$PATH' >> .profile  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
-      source .profile
-      ```
-  * **Temporarily** (_will get deleted after Pi shutdown/restarted_):
-     ```shell
-     export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/bin:$PATH
-     export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH
-     ```
-* **Finally manage Important Links as follows:**
+   * **First setup paths as follows:**
+   
+   ```bash
+   PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/bin:$PATH
+   LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH
+   ```
+   
+   * **Important: Secondly make important symlinks as follows:**
   ```shell
    sudo ln -s /usr/include/arm-linux-gnueabihf/sys /usr/include/sys   
    sudo ln -s /usr/include/arm-linux-gnueabihf/bits /usr/include/bits   
@@ -67,7 +59,55 @@
    sudo ln -s /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o 
 
   ```  
-### E. Bonus: 
+
+&nbsp;
+
+### 2. Parmanent Installation:
+
+* **Extraction:** Extract using **`tar`** terminal command as follows:
+
+  ```bash
+  tar xf <filename e.g native-gcc-9.1.0-pi_2-3.tar.gz>
+  ```
+
+* **Configuring:** Move extracted folder to any location (**for e.g. `/opt`**) by using following command: 
+
+  ```bash
+  sudo mv <extracted folder-name e.g native-pi-gcc-9.1.0-1> /opt
+  ```
+
+* **Linking:** Properly link Path/Environment Variables permanently with either of the following given methods:
+
+   * **Appending variables to your `.profile`**: (*Recommended*)
+
+     ```shell
+      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
+      source .profile
+     ```
+   * **Appending variables to your `.bashrc`:** :warning: Some Linux users reported some trouble with configuring path variables at `.profile` that doesn't seem to work for them. If you encounter a similar problem, try setting/configure by adding paths to your `.bashrc` file instead of as follows:
+
+     ```shell
+      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/bin:$PATH' >> .bashrc
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      source .bashrc
+     ```
+
+* **Important: Finally manage Important symlinks as follows:**
+  ```shell
+     sudo ln -s /usr/include/arm-linux-gnueabihf/sys /usr/include/sys   
+     sudo ln -s /usr/include/arm-linux-gnueabihf/bits /usr/include/bits   
+     sudo ln -s /usr/include/arm-linux-gnueabihf/gnu /usr/include/gnu   
+     sudo ln -s /usr/include/arm-linux-gnueabihf/asm /usr/include/asm   
+     sudo ln -s /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o   
+     sudo ln -s /usr/lib/arm-linux-gnueabihf/crt1.o /usr/lib/crt1.o   
+     sudo ln -s /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o 
+
+  ```  
+
+&nbsp;
+
+## E. Bonus: 
 * **Extra Step to use these binaries(temporarily) as your default native GCC Compiler(*instead of default GCC `6.3.0`*) at the time of compilation:** *(_For more info. refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16), thanks [@krcroft](https://github.com/krcroft)_)*
    ```shell
    export AR="gcc-ar-9.1.0"
