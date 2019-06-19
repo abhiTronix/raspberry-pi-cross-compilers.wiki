@@ -47,18 +47,6 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
    PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/bin:$PATH
    LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH
    ```
-   
-   * **Important: Secondly make important symlinks as follows:**
-  ```shell
-   sudo ln -s /usr/include/arm-linux-gnueabihf/sys /usr/include/sys   
-   sudo ln -s /usr/include/arm-linux-gnueabihf/bits /usr/include/bits   
-   sudo ln -s /usr/include/arm-linux-gnueabihf/gnu /usr/include/gnu   
-   sudo ln -s /usr/include/arm-linux-gnueabihf/asm /usr/include/asm   
-   sudo ln -s /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o   
-   sudo ln -s /usr/lib/arm-linux-gnueabihf/crt1.o /usr/lib/crt1.o   
-   sudo ln -s /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o 
-
-  ```  
 
 &nbsp;
 
@@ -92,18 +80,6 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
      ```
-
-* **Important: Finally manage Important symlinks as follows:**
-  ```shell
-     sudo ln -s /usr/include/arm-linux-gnueabihf/sys /usr/include/sys   
-     sudo ln -s /usr/include/arm-linux-gnueabihf/bits /usr/include/bits   
-     sudo ln -s /usr/include/arm-linux-gnueabihf/gnu /usr/include/gnu   
-     sudo ln -s /usr/include/arm-linux-gnueabihf/asm /usr/include/asm   
-     sudo ln -s /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o   
-     sudo ln -s /usr/lib/arm-linux-gnueabihf/crt1.o /usr/lib/crt1.o   
-     sudo ln -s /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o 
-
-  ```  
 
 &nbsp;
 
