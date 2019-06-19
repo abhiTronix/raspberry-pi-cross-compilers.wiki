@@ -41,7 +41,7 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
 
 * **Linking:**
 
-   * **First setup paths as follows:**
+   * **Setup paths as follows:**
    
    ```bash
    PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/bin:$PATH
