@@ -96,7 +96,7 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
    ```
 * **Further, To enable Link-time-optimization (LTO):**
    ```shell
-   GCCPATH="/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/libexec/gcc/arm-linux-gnueabihf/9.1.0"
+   GCCPATH="/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/libexec/gcc/arm-linux-gnueabihf/9.1.0"
    export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    ```
