@@ -8,7 +8,7 @@ _This Sourceforge project contains UpToDate PreBuilt Raspberry pi optimized GCC 
 - [**Native Compilers Toolchains: can be used with any 32-Bit Raspberry Pi OS flavors**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
 - [**Cross Compilers Toolchains: can be used on any Linux Distributions(32-bit/64-bit) for cross-compiling programs for Raspberry Pi 32-Bit OS flavors**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
 
-**:warning: To avoid Undesired errors & compatibility Issues, strictly follow the steps given above**
+*:warning: To avoid Undesired errors & compatibility Issues, strictly follow the steps given above :warning:*
 
 ## B. Testing (32-Bit Raspberry Pi OS Only):microscope:
 **After successful Toolchain Binary installation, you can easily test/cross-check them as follows:**
@@ -17,20 +17,19 @@ _This Sourceforge project contains UpToDate PreBuilt Raspberry pi optimized GCC 
 
 &nbsp;
 
----
+----
+
+&nbsp;
 
 ## Bonus: 64-Bit ARM64 GCC Compilers Toolchains:
+*ARM64 (aka AArch64) is a popular platform that is currently experiencing growth in developer mind-share. This project now provides exclusive 64-bit(`ARM64/AArch64`) Raspberry Pi GCC Toolchains:*
 
-**ARM64 (aka AArch64) is a popular platform that is currently experiencing growth in developer mind-share. This project now provides exclusive 64-bit(`ARM64/AArch64`) Raspberry Pi GCC Toolchains:**
+**Warning :warning:: These 64-Bit Toolchain Binaries only supports [Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode) that supports 64-Bit execution state AND with any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.**
 
-
-**:warning: Important : These 64-Bit Toolchain Binaries only supports [Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode) that supports 64-Bit execution state AND with any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.**
-
-
-* **Installation Instructions (64-Bit Raspberry Pi OS Only):** 📑 
+### Installation Instructions (64-Bit Raspberry Pi OS Only): 📑 
   * [**For 64-Bit Native Compiler Toolchains**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
   * [**For 64-Bit Cross Compiler Toolchains**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
-* **Testing (64-Bit Raspberry Pi OS Only):microscope:**
+### Testing (64-Bit Raspberry Pi OS Only):microscope:
   * [**For 64-Bit Native Compiler Toolchains**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Testing)
   * [**For 64-Bit Cross Compiler Toolchains**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Testing)
 
