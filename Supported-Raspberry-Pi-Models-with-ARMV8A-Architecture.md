@@ -18,5 +18,5 @@ At a high level, ARMv8-A describes both a 32-bit and 64-bit architecture, respec
 * Raspberry Pi Compute Module 3
 * Raspberry Pi Compute Module 3 lite
 * Raspberry Pi Compute Module 3+
-* Raspberry Pi Compute Module 4
+* Raspberry Pi 4 (*any variant*)
 
