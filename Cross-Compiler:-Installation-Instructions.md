@@ -86,6 +86,7 @@ This repository now provides **Free-Standing Cross-Compiler Toolchains** that gi
 
   While using a seperate custom SYSROOT Folder for your builds (_for example in case of [QT](https://www.qt.io/) builds_), kindly **add `-no-gcc-sysroot` flag to your _configure_ command** to avoid undesired errors and failures. _**For more information refer issue [#27](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/27)**_
 
+
 * **Extra step to use Cross-Compiler Binaries with CMAKE:**
 
   Enable CMAKES's implicit directory feature by injecting the following lines into toolchain file: ***(Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354))*** 
