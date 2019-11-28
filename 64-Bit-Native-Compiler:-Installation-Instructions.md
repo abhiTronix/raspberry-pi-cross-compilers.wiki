@@ -11,7 +11,7 @@
 ## A. Prerequisites:
 * **Update your environment:** 
   ```sh
-  sudo apt-get update && dist-upgrade
+  sudo apt update && sudo apt dist-upgrade
   ```
 * **Install Important Packages(_including default gcc_):**
 
