@@ -1,4 +1,4 @@
-# 64-Bit Cross-Compiler ARM64 Toolchains Setup Guide
+# 64-Bit Native-Compiler ARM64 Toolchains Setup Guide
 
 ----
 
