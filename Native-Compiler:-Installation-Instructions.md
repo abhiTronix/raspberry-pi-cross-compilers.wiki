@@ -1,4 +1,4 @@
-# Native-Compiler ARM Toolchains Setup Guide 📑 
+# Native-Compiler ARM Toolchains Setup Guide 
 
 **Note::bulb:** These instructions are exclusively for GCC Native Compiler version 9.2.0 but will work with all compiler versions available with this project.
 
