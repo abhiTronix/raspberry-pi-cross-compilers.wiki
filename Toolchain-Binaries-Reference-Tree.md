@@ -23,6 +23,7 @@ Raspberry Pi GCC Cross & Native Compilers
 |       |   `-- native-gcc-9.1.0-pi_64.tar.gz
 |       `-- GCC\ 9.2.0
 |           `-- native-gcc-9.2.0-pi_64.tar.gz
+|
 |-- Exclusive\ \ Toolchains
 |   `-- Raspbian\ Buster\ Cross-Compiler\ Toolchains
 |       |-- GCC\ 8.3.0
@@ -33,7 +34,9 @@ Raspberry Pi GCC Cross & Native Compilers
 |       |   `-- Raspberry\ Pi\ 3A+,\ 3B+,\ 4
 |       |       `-- cross-gcc-8.3.0-pi_3+.tar.gz
 |       `-- README.md
+|
 |-- README.md
+|
 |-- Raspberry\ Pi\ GCC\ Cross-Compiler\ Toolchains
 |   |-- GCC\ 6.3.0
 |   |   |-- Raspberry\ Pi\ 1,\ Zero
@@ -64,6 +67,7 @@ Raspberry Pi GCC Cross & Native Compilers
 |   |   `-- Raspberry\ Pi\ 3A+,\ 3B+,\ 4
 |   |       `-- cross-gcc-9.2.0-pi_3+.tar.gz
 |   `-- README.md
+|
 |-- Raspberry\ Pi\ GCC\ Native-Compiler\ Toolchains
 |   |-- GCC\ 8.3.0
 |   |   |-- Raspberry\ Pi\ 1,\ Zero
@@ -87,6 +91,7 @@ Raspberry Pi GCC Cross & Native Compilers
 |   |   `-- Raspberry\ Pi\ 3A+,\ 3B+,\ 4
 |   |       `-- native-gcc-9.2.0-pi_3+.tar.gz
 |   `-- README.md
+|
 `-- Obslete\ Binaries
     |-- GCC\ 7.4.0
     |   |-- Obsolete\ Cross-Compiler\ Toolchains
