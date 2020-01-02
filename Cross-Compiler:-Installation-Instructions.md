@@ -26,7 +26,7 @@ You can easily visit downloading page and find suitable cross-binaries for your 
 
 ## C. Extracting and Linking Binary:
 
-### 1. Temporary Installation: Use these binaries directly (Recommended)
+### :point_right: Temporary Installation: Use these binaries directly (Recommended)
 
 This repository now provides **Free-Standing Cross-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers with **no hardcoded paths**, therefore the same solutions for everyone.
 
@@ -45,7 +45,7 @@ This repository now provides **Free-Standing Cross-Compiler Toolchains** that gi
 
 &nbsp;
 
-### 2. Permanent Installation:
+### :point_right: Permanent Installation:
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
