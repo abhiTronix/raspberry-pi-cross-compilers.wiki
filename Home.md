@@ -3,12 +3,12 @@
 </h1>
 
 
-## Raspberry Pi Pre-Built GCC Toolchains Docs
+# Raspberry Pi Pre-Built GCC Toolchains Docs
 _This project contains Up-To-Date PreBuilt Raspberry pi optimized GCC Cross & Native Compilers Standalone ARM/ARM64 Toolchains that can save you tons of time and energy(no compiling and error handling required whatsoever) & thereby helps you get quickly started with Raspberry Pi software development._
 
 &nbsp;
 
-## Toolchains Installation Instructions: 
+# Toolchains Installation Instructions: 
 
 To avoid Undesired errors & compatibility Issues, strictly follow the steps given below :
 
@@ -47,7 +47,7 @@ To avoid Undesired errors & compatibility Issues, strictly follow the steps give
 
 &nbsp;
 
-## Toolchains description table:
+# Toolchains description table:
 
 Here's a reference table for various available Toolchains in this project targeting specific OS only:
 
@@ -66,7 +66,7 @@ Here's a reference table for various available Toolchains in this project target
 | **Obsolete Compiler Toolchains** | Not supported | Not supported | No longer supported | 7.4.0, 8.2.0 |
 
 
-## Binary description:
+# Binary description:
 
 You can easily identify each binary by its name as follows:
 
