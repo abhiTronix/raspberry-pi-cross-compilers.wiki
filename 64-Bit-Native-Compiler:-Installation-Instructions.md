@@ -1,10 +1,10 @@
-# Raspberry Pi 64-Bit ARM64 Native Compiler Toolchain Installation Instructions 📑 
+# 64-Bit Cross-Compiler ARM64 Toolchains Setup Guide
 
 ----
 
-#### :warning:Important Note:
+#### :warning: Important Note:
 * **These 64-Bit Compiler Toolchain Binaries will work with [Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode) that supports 64-Bit execution state(*You can find all supported Raspberry Pi Models [here](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#the-supported-raspberry-pi-models-are-as-follows)*) and with Raspberry Pi 64-Bit OS flavors(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.**
-* **These instructions are exclusively for GCC 64-Bit Cross Compiler version 9.1.0 but will work with all 64-bit compiler versions available with this project.**
+* **Note::bulb: These instructions are exclusively for GCC Cross Compiler version 9.2.0 but will work with any compiler version available with this project.**
 
 ----
 
@@ -21,20 +21,16 @@
 &nbsp;
 
 ## B. Download Binary:
-* **Visting download page on Browser:** You can easily visit downloading page and find suitable cross-binaries for your Machine. Click Link given below:
+You can easily visit downloading page and find suitable cross-binaries for your Machine. Click Link given below:
 <h3 align=center><a href="https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/">
 <img alt="Download Raspberry-pi-cross-compilers" src="https://a.fsdn.com/con/app/sf-download-button" height="40%"/></a></h3>
 
-* **Through Terminal:** You can also download files directly from your terminal with **`wget`** as follows:
-  ```bash
-  wget 'https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/GCC%209.1.0/native-gcc-9.1.0-pi_64.tar.gz'
-  ```
 &nbsp;
 
 ## C. Extracting and Linking Binary:
 
 ### 1. Temporary Installation: Use these binaries directly (Recommended)
-This repository now provides **Free-Standing Native-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers with **no hardcoded paths**, therefore same solutions for everyone.
+This repository now provides **Free-Standing Native-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers with **no hardcoded paths**, therefore the same solutions for everyone.
 
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
