@@ -1,4 +1,4 @@
-# Cross-Compiler ARM Toolchains Setup Guide 📑 
+# Cross-Compiler ARM Toolchains Setup Guide 
 
 **Note::bulb: These instructions are exclusively for GCC Cross Compiler version 9.2.0 but will work with all compiler versions available with this project.**
 
