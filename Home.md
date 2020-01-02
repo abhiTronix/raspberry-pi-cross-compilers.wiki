@@ -3,39 +3,73 @@
 </h1>
 
 
-# Raspberry Pi Pre-Built GCC Toolchains Docs
+## Raspberry Pi Pre-Built GCC Toolchains Docs
 _This project contains Up-To-Date PreBuilt Raspberry pi optimized GCC Cross & Native Compilers Standalone ARM/ARM64 Toolchains that can save you tons of time and energy(no compiling and error handling required whatsoever) & thereby helps you get quickly started with Raspberry Pi software development._
 
 &nbsp;
 
-## A. Toolchains Installation Instructions(32-Bit Raspberry Pi OS only): 📑 
-**Available Raspberry Pi GCC compilers binaries installation instructions are as follows:**
-- [**Native Compilers Toolchains: can be used with any 32-Bit Raspberry Pi OS flavors**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
-- [**Cross Compilers Toolchains: can be used on any Linux Distributions(32-bit/64-bit) for cross-compiling programs for Raspberry Pi 32-Bit OS flavors**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
+## Toolchains Installation Instructions: 
 
-*:warning: To avoid Undesired errors & compatibility Issues, strictly follow the steps given above :warning:*
+To avoid Undesired errors & compatibility Issues, strictly follow the steps given below :
 
-## B. Testing (32-Bit Raspberry Pi OS Only):microscope:
-**After successful Toolchain Binary installation, you can easily test/cross-check them as follows:**
-- [**Native Compiler Toolchains Testing**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Testing)
-- [**Cross Compiler Toolchains Testing**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Testing)
+### A. Native-Compiler ARM  Toolchains:
+* These toolchains can be used on **Raspbian Stretch OS (Debian Version 9)** and equivalent OS only.
+* [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
+
+### B. Cross-Compiler ARM Toolchains: 
+
+* These toolchains can be used on any Linux Distributions(32-bit/64-bit) for cross-compiling programs for **Raspbian Stretch OS (Debian Version 9)** and equivalent OS only.
+* [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
+
+### C. 64-Bit GCC ARM64 Toolchains:
+
+* This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These toolchains can be used with any [ARM64 (*aka AArch64*) supported Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode) that supports 64-Bit execution state AND with any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.
+ 
+* [**Native-Compiler ARM64 Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
+
+* [**Cross-Compiler ARM64 Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
+
+### D. Exclusive  Toolchains:
+* These toolchains are Beta/Experimental Toolchains which are built exclusively for testing new experimental features/enhancements for this project.
+* **Current Status:** currently this project provides exclusive **Raspbian Buster OS (Debian Version 10) Cross-Compiler Toolchains with following settings:** 
+  * GCC - 8.3.0
+  * Binutils - 2.31.1
+  * Glibc - 2.28
+  * GDB - 8.3
+  * Target OS - Raspbian Buster OS
+  * Host OS - any Linux x64/x86 machine
+  * Target Machine - Raspberry Pi Zero/W/WH and Raspberry Pi 1,2,3,4 Model A/B/A+/B+
+* [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
+
+### E. Obsolete  Toolchains:
+* These toolchains are no longer supported, but you can them in your project at your own risk.
+
 
 &nbsp;
 
-----
+## Toolchains description table:
 
-&nbsp;
+Here's a reference table for various available Toolchains in this project targeting specific OS only:
 
-## Bonus: 64-Bit ARM64 GCC Compilers Toolchains:
-*ARM64 (aka AArch64) is a popular platform that is currently experiencing growth in developer mind-share. This project now provides exclusive 64-bit(`ARM64/AArch64`) Raspberry Pi GCC Toolchains:*
+**Reference:**
+* **Host OS:** on which the toolchain is executed/used.
+* **Target OS:** for which the toolchain generates code.
 
-**Warning :warning:: These 64-Bit Toolchain Binaries only supports [Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode) that supports 64-Bit execution state AND with any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.**
 
-### Installation Instructions (64-Bit Raspberry Pi OS Only): 📑 
-  * [**For 64-Bit Native Compiler Toolchains**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
-  * [**For 64-Bit Cross Compiler Toolchains**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
-### Testing (64-Bit Raspberry Pi OS Only):microscope:
-  * [**For 64-Bit Native Compiler Toolchains**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Testing)
-  * [**For 64-Bit Cross Compiler Toolchains**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Testing)
+| Toolchains | Host OS | Target OS | Status | GCC versions available |
+|----------|--------|-------|--------|------|
+| **Cross-Compiler Toolchains** | any x64/x86 Linux machine | Raspbian Stretch OS only | Stable/Production | 6.3.0, 8.3.0, 9.1.0, 9.2.0 |
+| **Native Compiler Toolchains** | any x86 Raspberry Pi OS | Raspbian Stretch OS only | Stable/Production | 8.3.0, 9.1.0, 9.2.0 |
+| **64-bit Cross-Compiler Toolchains** | any x64/x86 Linux machine | any x64 Raspberry Pi OS(like Pi64) | Stable/Production | 6.3.0, 8.3.0, 9.1.0, 9.2.0 |
+| **64-bit Native-Compiler Toolchains** | any x64 Raspberry Pi OS(like Pi64) | any x64 Raspbian OS(like Pi64) | Stable/Production | 8.3.0, 9.1.0, 9.2.0 |
+| **Exclusive Toolchains  (Cross-Compiler)** |  any x64/x86 Linux machine | Raspbian Buster OS only | Beta/Testing/Experimental | 8.3.0 |  
+| **Obsolete Compiler Toolchains** | Not supported | Not supported | No longer supported | 7.4.0, 8.2.0 |
 
-&nbsp;
+
+## Binary description:
+
+You can easily identify each binary by its name as follows:
+
+<h2 align="center">
+  <img src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc2.jpg" alt="binaries" width="50%"/>
+</h2>
