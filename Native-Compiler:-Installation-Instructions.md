@@ -1,6 +1,6 @@
-# Raspberry Pi Native Compiler Toolchain Installation Instruction 📑 
+# Native-Compiler ARM Toolchains Setup Guide 📑 
 
-**Note::bulb:** These instructions are exclusively for GCC Native Compiler version 9.1.0 but will work with all compiler versions available with this project.
+**Note::bulb:** These instructions are exclusively for GCC Native Compiler version 9.2.0 but will work with all compiler versions available with this project.
 
 &nbsp;
 
@@ -17,26 +17,22 @@
 &nbsp;
 
 ## B. Download Binary:
-* **Visting download page on Browser:** You can easily visit downloading page and find suitable cross-binaries for your Machine. Click Link given below:
+You can easily visit downloading page and find suitable cross-binaries for your Machine. Click Link given below:
 <h3 align=center><a href="https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/">
 <img alt="Download Raspberry-pi-cross-compilers" src="https://a.fsdn.com/con/app/sf-download-button" height="40%"/></a></h3>
 
-* **Through Terminal:** You can also download files directly from your terminal with **`wget`** as follows:
-  ```bash
-  wget 'https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/GCC%209.1.0/Raspberry%20Pi%202%2C%203/native-gcc-9.1.0-pi_2-3.tar.gz'
-  ```
 &nbsp;
 
 ## C. Extracting and Linking Binary:
 
 ### 1. Temporary Installation: Use these binaries directly (Recommended)
-This repository now provides **Free-Standing Native-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers with **no hardcoded paths**, therefore same solutions for everyone.
+This repository now provides **Free-Standing Native-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers with **no hardcoded paths**, therefore the same solutions for everyone.
 
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```bash
-  tar xf <filename e.g native-gcc-9.1.0-pi_2-3.tar.gz>
+  tar xf <filename e.g native-gcc-9.2.0-pi_2-3.tar.gz>
   ```
 
 * **Linking:**
@@ -44,8 +40,8 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
    * **Setup paths as follows:**
    
    ```bash
-   PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/bin:$PATH
-   LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH
+   PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-1>/bin:$PATH
+   LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-1>/lib:$LD_LIBRARY_PATH
    ```
    * **Setup Important Symlinks as follows:**
     ```shell
@@ -66,13 +62,13 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```bash
-  tar xf <filename e.g native-gcc-9.1.0-pi_2-3.tar.gz>
+  tar xf <filename e.g native-gcc-9.2.0-pi_2-3.tar.gz>
   ```
 
 * **Configuring:** Move extracted folder to any location (**for e.g. `/opt`**) by using following command: 
 
   ```bash
-  sudo mv <extracted folder-name e.g native-pi-gcc-9.1.0-1> /opt
+  sudo mv <extracted folder-name e.g native-pi-gcc-9.2.0-1> /opt
   ```
 
 * **Linking:** Properly link Path/Environment Variables permanently with either of the following given methods:
@@ -80,15 +76,15 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
    * **Appending variables to your `.profile`**: (*Recommended*)
 
      ```shell
-      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/bin:$PATH' >> .profile  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
+      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-1>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
      ```
    * **Appending variables to your `.bashrc`:** :warning: Some Linux users reported some trouble with configuring path variables at `.profile` that doesn't seem to work for them. If you encounter a similar problem, try setting/configure by adding paths to your `.bashrc` file instead of as follows:
 
      ```shell
-      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/bin:$PATH' >> .bashrc
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-1>/bin:$PATH' >> .bashrc
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
      ```
 * **Setup Important Symlinks as follows:**
@@ -108,17 +104,17 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
 ## E. Bonus: 
 * **Extra Step to use these binaries(temporarily) as your default native GCC Compiler(*instead of default GCC `6.3.0`*) at the time of compilation:** *(_For more info. refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16), thanks [@krcroft](https://github.com/krcroft)_)*
    ```shell
-   export AR="gcc-ar-9.1.0"
-   export CC="gcc-9.1.0"
-   export CXX="g++-9.1.0"
-   export CPP="cpp-9.1.0"
-   export FC="gfortran-9.1.0"
-   export RANLIB="gcc-ranlib-9.1.0"
+   export AR="gcc-ar-9.2.0"
+   export CC="gcc-9.2.0"
+   export CXX="g++-9.2.0"
+   export CPP="cpp-9.2.0"
+   export FC="gfortran-9.2.0"
+   export RANLIB="gcc-ranlib-9.2.0"
    export LD="$CXX"
    ```
 * **Further, To enable Link-time-optimization (LTO):**
    ```shell
-   GCCPATH="/<extracted folder-name e.g native-pi-gcc-9.1.0-1>/libexec/gcc/arm-linux-gnueabihf/9.1.0"
+   GCCPATH="/<extracted folder-name e.g native-pi-gcc-9.2.0-1>/libexec/gcc/arm-linux-gnueabihf/9.2.0"
    export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    ```
