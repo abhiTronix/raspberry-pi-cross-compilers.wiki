@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/logo/GCCz2.jpg" alt="Logo" width="75%"/>
+  <img src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/logo/GCCz2.jpg" alt="Logo"/>
 </h1>
 
 
@@ -71,5 +71,5 @@ Here's a reference table for various available Toolchains in this project target
 You can easily identify each binary by its name as follows:
 
 <h2 align="center">
-  <img src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc2.jpg" alt="binaries" width="50%"/>
+  <img src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc2.jpg" alt="binaries"/>
 </h2>
