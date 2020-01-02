@@ -1,6 +1,6 @@
 # Toolchain Binaries Reference Tree:
 
-**To get an idea of each Binary, you can check out following reference tree.**
+**To get an idea of each toolchain binary on SourceForge, you can check out following reference tree:**
 
 ```sh
 Raspberry Pi GCC Cross & Native Compilers
