@@ -2,7 +2,7 @@
 
 **To get an idea of each Binary, you can check out following reference tree.**
 
-```bash
+```sh
 Raspberry Pi GCC Cross & Native Compilers
 .
 |-- Bonus Raspberry Pi GCC 64-Bit Toolchains
