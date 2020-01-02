@@ -65,6 +65,7 @@ Here's a reference table for various available Toolchains in this project target
 | **Exclusive Toolchains  (Cross-Compiler)** |  any x64/x86 Linux machine | Raspbian Stretch OS (Debian Version 10) only | Beta/Testing/Experimental | 8.3.0 |  
 | **Obsolete Compiler Toolchains** | Not supported | Not supported | No longer supported | 7.4.0, 8.2.0 |
 
+&nbsp;
 
 # Binary description:
 
