@@ -36,7 +36,7 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```bash
-  tar xf <filename e.g native-gcc-9.1.0-pi_64.tar.gz>
+  tar xf <filename e.g native-gcc-9.2.0-pi_64.tar.gz>
   ```
 
 * **Linking:**
@@ -44,8 +44,8 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
    * **Setup paths as follows:**
    
    ```bash
-   PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-64>/bin:$PATH
-   LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.1.0-64>/lib:$LD_LIBRARY_PATH
+   PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/bin:$PATH
+   LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH
    ```
    * **Setup Important Symlinks as follows:**
     ```shell
@@ -66,13 +66,13 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```bash
-  tar xf <filename e.g native-gcc-9.1.0-pi_64.tar.gz>
+  tar xf <filename e.g native-gcc-9.2.0-pi_64.tar.gz>
   ```
 
 * **Configuring:** Move extracted folder to any location (**for e.g. `/opt`**) by using following command: 
 
   ```bash
-  sudo mv <extracted folder-name e.g native-pi-gcc-9.1.0-64> /opt
+  sudo mv <extracted folder-name e.g native-pi-gcc-9.2.0-64> /opt
   ```
 
 * **Linking:** Properly link Path/Environment Variables permanently with either of the following given methods:
@@ -80,15 +80,15 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
    * **Appending variables to your `.profile`**: (*Recommended*)
 
      ```shell
-      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-64>/bin:$PATH' >> .profile  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-64>/lib:$LD_LIBRARY_PATH' >> .profile
+      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
      ```
    * **Appending variables to your `.bashrc`:** :warning: Some Linux users reported some trouble with configuring path variables at `.profile` that doesn't seem to work for them. If you encounter a similar problem, try setting/configure by adding paths to your `.bashrc` file instead of as follows:
 
      ```shell
-      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-64>/bin:$PATH' >> .bashrc
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-64>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/bin:$PATH' >> .bashrc
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
      ```
 
@@ -109,17 +109,17 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
 ## E. Bonus: 
 * **Extra Step to use these binaries(temporarily) as your default native GCC Compiler(*instead of default GCC `6.3.0`*) at the time of compilation:** *(_For more info. refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16), thanks [@krcroft](https://github.com/krcroft)_)*
    ```shell
-   export AR="gcc-ar-9.1.0"
-   export CC="gcc-9.1.0"
-   export CXX="g++-9.1.0"
-   export CPP="cpp-9.1.0"
-   export FC="gfortran-9.1.0"
-   export RANLIB="gcc-ranlib-9.1.0"
+   export AR="gcc-ar-9.2.0"
+   export CC="gcc-9.2.0"
+   export CXX="g++-9.2.0"
+   export CPP="cpp-9.2.0"
+   export FC="gfortran-9.2.0"
+   export RANLIB="gcc-ranlib-9.2.0"
    export LD="$CXX"
    ```
 * **Further, To enable Link-time-optimization (LTO):**
    ```shell
-   GCCPATH="/opt/<extracted folder-name e.g native-pi-gcc-9.1.0-64>/libexec/gcc/arm-linux-gnueabihf/9.1.0"
+   GCCPATH="/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/libexec/gcc/arm-linux-gnueabihf/9.2.0"
    export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    ```
