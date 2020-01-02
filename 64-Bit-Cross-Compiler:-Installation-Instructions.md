@@ -38,14 +38,14 @@ This repository now provides **Free-Standing Cross-Compiler Toolchains** that gi
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```bash
-  tar xf <filename e.g cross-gcc-9.1.0-pi_64.tar.gz>
+  tar xf <filename e.g cross-gcc-9.2.0-pi_64.tar.gz>
   ```
 
 * **Linking:**
    
    ```bash
-   PATH=/<extracted folder-name e.g cross-pi-gcc-9.1.0-64>/bin:$PATH
-   LD_LIBRARY_PATH=/<extracted folder-name e.g cross-pi-gcc-9.1.0-64>/lib:$LD_LIBRARY_PATH
+   PATH=/<extracted folder-name e.g cross-pi-gcc-9.2.0-64>/bin:$PATH
+   LD_LIBRARY_PATH=/<extracted folder-name e.g cross-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH
    ```
 
 &nbsp;
@@ -55,27 +55,27 @@ This repository now provides **Free-Standing Cross-Compiler Toolchains** that gi
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```bash
-  tar xf <filename e.g cross-gcc-9.1.0-pi_64.tar.gz>
+  tar xf <filename e.g cross-gcc-9.2.0-pi_64.tar.gz>
   ```
 * **Configuring:** Move extracted folder to any location (**for e.g. `/opt`**) by using following command: 
 
   ```bash
-  sudo mv <extracted folder-name e.g cross-pi-gcc-9.1.0-64> /opt
+  sudo mv <extracted folder-name e.g cross-pi-gcc-9.2.0-64> /opt
   ```
 * **Linking:** Properly link Path/Environment Variables permanently with either of the following given methods:
 
    * **Appending variables to your `.profile`**: (*Recommended*)
 
      ```shell
-      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-64>/bin:$PATH' >> .profile  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-64>/lib:$LD_LIBRARY_PATH' >> .profile
+      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.2.0-64>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
      ```
    * **Appending variables to your `.bashrc`:** :warning: Some Linux users reported some trouble with configuring path variables at `.profile` that doesn't seem to work for them. If you encounter a similar problem, try setting/configure by adding paths to your `.bashrc` file instead of as follows:
 
      ```shell
-      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-64>/bin:$PATH' >> .bashrc
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.1.0-64>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.2.0-64>/bin:$PATH' >> .bashrc
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
      ```
 
