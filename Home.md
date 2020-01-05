@@ -25,9 +25,13 @@ To avoid Undesired errors & compatibility Issues, strictly follow the steps give
 
 * This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These toolchains can be used with any [ARM64 (*aka AArch64*) supported Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode) that supports 64-Bit execution state AND with any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.
  
-* [**Native-Compiler ARM64 Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
+* **Native-Compiler ARM64 Toolchains:**
+  *  These toolchains can be used on any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) only.
+  * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
 
-* [**Cross-Compiler ARM64 Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
+* **Cross-Compiler ARM64 Toolchains:**
+  *  These toolchains can be used on any Linux Distributions(32-bit/64-bit) for cross-compiling programs for any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*).
+  * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
 
 ### D. Exclusive  Toolchains:
 * These toolchains are Beta/Experimental Toolchains which are built exclusively for testing new experimental features/enhancements for this project.
