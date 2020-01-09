@@ -1,4 +1,4 @@
-## Support This Project
+## Support This Project :heart: 
 
 **If these binaries helped you big time, please consider supporting it. Thank you.**
 
