@@ -1,6 +1,6 @@
 ## Support This Project
 
-**If this binaries helped you big time, please consider supporting it. Thank you.**
+**If these binaries helped you big time, please consider supporting it. Thank you.**
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=S5A54TFCVBSTQ)
 
