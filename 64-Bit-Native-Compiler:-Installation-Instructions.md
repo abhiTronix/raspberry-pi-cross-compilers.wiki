@@ -50,16 +50,17 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
    LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH
    ```
    * **Setup Important Symlinks as follows:**
-    ```shell
-     sudo ln -sf /usr/include/arm-linux-gnueabihf/asm /usr/include/asm
-     sudo ln -sf /usr/include/arm-linux-gnueabihf/gnu /usr/include/gnu
-     sudo ln -sf /usr/include/arm-linux-gnueabihf/bits /usr/include/bits
-     sudo ln -sf /usr/include/arm-linux-gnueabihf/sys /usr/include/sys
-     sudo ln -sf /usr/include/arm-linux-gnueabihf/openssl/* /usr/include/openssl
-     sudo ln -sf /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o
-     sudo ln -sf /usr/lib/arm-linux-gnueabihf/crt1.o /usr/lib/crt1.o
-     sudo ln -sf /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o
-    ```
+  ```shell
+    
+   sudo ln -sf /usr/include/arm-linux-gnueabihf/asm/* /usr/include/asm
+   sudo ln -sf /usr/include/arm-linux-gnueabihf/gnu/* /usr/include/gnu
+   sudo ln -sf /usr/include/arm-linux-gnueabihf/bits/* /usr/include/bits
+   sudo ln -sf /usr/include/arm-linux-gnueabihf/sys/* /usr/include/sys
+   sudo ln -sf /usr/include/arm-linux-gnueabihf/openssl/* /usr/include/openssl
+   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o
+   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crt1.o /usr/lib/crt1.o
+   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o
+  ```
 
 &nbsp;
 
@@ -96,14 +97,15 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
 
 * **Setup Important Symlinks as follows:**
   ```shell
-    sudo ln -sf /usr/include/arm-linux-gnueabihf/asm /usr/include/asm
-    sudo ln -sf /usr/include/arm-linux-gnueabihf/gnu /usr/include/gnu
-    sudo ln -sf /usr/include/arm-linux-gnueabihf/bits /usr/include/bits
-    sudo ln -sf /usr/include/arm-linux-gnueabihf/sys /usr/include/sys
-    sudo ln -sf /usr/include/arm-linux-gnueabihf/openssl/* /usr/include/openssl
-    sudo ln -sf /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o
-    sudo ln -sf /usr/lib/arm-linux-gnueabihf/crt1.o /usr/lib/crt1.o
-    sudo ln -sf /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o
+    
+   sudo ln -sf /usr/include/arm-linux-gnueabihf/asm/* /usr/include/asm
+   sudo ln -sf /usr/include/arm-linux-gnueabihf/gnu/* /usr/include/gnu
+   sudo ln -sf /usr/include/arm-linux-gnueabihf/bits/* /usr/include/bits
+   sudo ln -sf /usr/include/arm-linux-gnueabihf/sys/* /usr/include/sys
+   sudo ln -sf /usr/include/arm-linux-gnueabihf/openssl/* /usr/include/openssl
+   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o
+   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crt1.o /usr/lib/crt1.o
+   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o
   ```
 
 &nbsp;
