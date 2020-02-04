@@ -3,8 +3,9 @@
 </h1>
 
 
-# Raspberry Pi Pre-Built GCC Toolchains Docs
-_This project contains Up-To-Date PreBuilt Raspberry pi optimized GCC Cross & Native Compilers Standalone ARM/ARM64 Toolchains that can save you tons of time and energy(no compiling and error handling required whatsoever) & thereby helps you get quickly started with Raspberry Pi software development._
+# Raspberry Pi Prebuilt GCC Toolchains Docs
+
+This project provides the latest, automated, CI maintained, precompiled [**Raspberry Pi CPU optimized**](#optimization-flags-involved) GCC Cross & Native (ARM & ARM64) Compressed Standalone Toolchains & Build-Scripts, that is [**fastest to setup**](#e-toolchain-setup-documentation) and saves you tons of time and thereby helps you to get quickly started with software development with Pi.
 
 &nbsp;
 
