@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/logo/GCCz2.jpg" alt="Logo"/>
+  <img alt="Raspberry Pi Toolchains Logo" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/GCC.png">
 </h1>
 
 
@@ -35,18 +35,6 @@ To avoid Undesired errors & compatibility Issues, strictly follow the steps give
 
 ### D. Exclusive  Toolchains:
 * These toolchains are Beta/Experimental Toolchains which are built exclusively for testing new experimental features/enhancements for this project.
-* **Current Status:** currently this project provides exclusive **Raspbian Buster OS (Debian Version 10) Cross-Compiler Toolchains with following settings:** 
-  * GCC - 8.3.0
-  * Binutils - 2.31.1
-  * Glibc - 2.28
-  * GDB - 8.3
-  * Target OS - Raspbian Buster OS
-  * Host OS - any Linux x64/x86 machine
-  * Target Machine - Raspberry Pi Zero/W/WH and Raspberry Pi 1,2,3,4 Model A/B/A+/B+
-* [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
-
-### E. Obsolete  Toolchains:
-* These toolchains are no longer supported, but you can them in your project at your own risk.
 
 
 &nbsp;
@@ -75,6 +63,5 @@ Here's a reference table for various available Toolchains in this project target
 
 You can easily identify each binary by its name as follows:
 
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc2.jpg" alt="binaries"/>
-</h2>
+<h2 align=center><img alt="Binary Description" title="Toolchain Binaries Description" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/gcc-large.png"></h2>
+
