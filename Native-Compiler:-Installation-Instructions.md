@@ -9,7 +9,13 @@ These ARM toolchains can be used directly on any Raspberry Pi 32-bit OSes for co
 * **Stretch:** Used and generate code for Raspbian Stretch OS (Debian Version 9) and equivalent OS only.
 * **Buster:** Used and generate code for Raspbian Buster OS (Debian Version 10) and equivalent OS only.
 
+&nbsp;
+
+---
+
 **Note::bulb: These instructions are exclusively for GCC Cross Compiler version 9.2.0 but will work with any compiler version available with this project.**
+
+---
 
 &nbsp;
 
