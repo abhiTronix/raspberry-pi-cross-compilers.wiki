@@ -1,6 +1,6 @@
 ## Supported Raspberry Pi Models with ARMV8-A architecture
 
-**This project now provides exclusive 64-bit(`ARM64/AArch64`) Raspberry Pi GCC Toolchains**. These 64-Bit Toolchain Binaries will only support [Raspberry Pi Models/Versions with `ARMv8-a` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#the-supported-raspberry-pi-models-with-arm8-a-architecture-are-as-follows) AND with Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Pi64 by @bamarni](https://github.com/bamarni/pi64))_ installed.
+**This project now provides exclusive 64-bit(`ARM64/AArch64`) Raspberry Pi GCC Toolchains**. These 64-Bit Toolchain Binaries will only support [Raspberry Pi Models/Versions with `ARMv8-a` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#the-supported-raspberry-pi-models-with-arm8-a-architecture-are-as-follows) AND Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Pi64 by @bamarni](https://github.com/bamarni/pi64))_.
 
 &nbsp;
 
