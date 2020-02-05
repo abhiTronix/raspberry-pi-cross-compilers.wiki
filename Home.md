@@ -3,26 +3,26 @@
 </h1>
 
 
-# Raspberry Pi Prebuilt GCC Toolchains Docs
+# Raspberry Pi GCC Toolchains Docs
 
 This project provides the latest, automated, CI maintained, precompiled Raspberry Pi CPU optimized GCC Cross & Native (ARM & ARM64) Compressed Standalone Toolchains & Build-Scripts, that is fastest to setup and saves you tons of time and thereby helps you to get quickly started with software development with Pi.
 
 &nbsp;
 
-# Toolchains Installation Instructions: 
+# Toolchains Setup Instructions: 
 
 To avoid Undesired errors & compatibility Issues, strictly follow the steps given below :
 
-### A. Native-Compiler ARM  Toolchains:
+### A. Raspberry Pi GCC Native-Compiler ARM Toolchains:
 * These toolchains can be used on **Raspbian Stretch OS (Debian Version 9)** and equivalent OS only.
 * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
 
-### B. Cross-Compiler ARM Toolchains: 
+### B. Raspberry Pi GCC Cross-Compiler ARM Toolchains: 
 
 * These toolchains can be used on any Linux Distributions(32-bit/64-bit) for cross-compiling programs for **Raspbian Stretch OS (Debian Version 9)** and equivalent OS only.
 * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
 
-### C. 64-Bit GCC ARM64 Toolchains:
+### C. Bonus Raspberry Pi GCC 64-Bit ARM64 Toolchains:
 
 * This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These toolchains can be used with any [ARM64 (*aka AArch64*) supported Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode) that supports 64-Bit execution state AND with any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.
  
@@ -48,15 +48,15 @@ Here's a reference table for various available Toolchains in this project target
 * **Host OS:** on which the toolchain is executed/used.
 * **Target OS:** for which the toolchain generates code.
 
-
-| Toolchains | Host OS | Target OS | Status | GCC versions available |
-|----------|--------|-------|--------|------|
-| **Cross-Compiler Toolchains** | any x64/x86 Linux machine | Raspbian Stretch OS (Debian Version 9) only | Stable/Production | 6.3.0, 8.3.0, 9.1.0, 9.2.0 |
-| **Native Compiler Toolchains** | Raspbian Stretch OS (Debian Version 9) only | Raspbian Stretch OS (Debian Version 9) only | Stable/Production | 8.3.0, 9.1.0, 9.2.0 |
-| **64-bit Cross-Compiler Toolchains** | any x64/x86 Linux machine | any x64 Raspberry Pi OS(like Pi64) | Stable/Production | 6.3.0, 8.3.0, 9.1.0, 9.2.0 |
-| **64-bit Native-Compiler Toolchains** | any x64 Raspberry Pi OS(like Pi64) | any x64 Raspbian OS(like Pi64) | Stable/Production | 8.3.0, 9.1.0, 9.2.0 |
-| **Exclusive Toolchains  (Cross-Compiler)** |  any x64/x86 Linux machine | Raspbian Buster OS (Debian Version 10) only | Beta/Testing/Experimental | 8.3.0 |  
-| **Obsolete Compiler Toolchains** | Not supported | Not supported | No longer supported | 7.4.0, 8.2.0 |
+| Toolchains | Host OS | Target OS | Current Status | Precompiled GCC versions available |
+| ---------- | -------- | ------- | -------- | --------------------------------- |
+| **Raspberry Pi GCC Cross-Compiler Toolchains(Stretch)** | any x64/x86 Linux machine | Raspbian Stretch OS (Debian Version 9) only | Stable/Production | 6.3.0,  9.2.0 |
+| **Raspberry Pi GCC Cross-Compiler Toolchains(Buster)** | any x64/x86 Linux machine | Raspbian Buster OS (Debian Version 10) only | Stable/Production | 8.3.0, 9.2.0 |
+| **Raspberry Pi GCC Native-Compiler Toolchains(Stretch)** | Raspbian Stretch OS (Debian Version 9) only | Raspbian Stretch OS (Debian Version 9) only | Stable/Production | 9.2.0 |
+| **Raspberry Pi GCC Native-Compiler Toolchains(Buster)** | Raspbian Buster OS (Debian Version 10) only | Raspbian Buster OS (Debian Version 10) only | Stable/Production | 9.2.0 |
+| **Raspberry Pi GCC 64-Bit Cross-Compiler Toolchains** | any x64/x86 Linux machine | any x64 Raspberry Pi OS(like Pi64) | Stable/Production | 6.3.0, 8.3.0, 9.2.0 |
+| **Raspberry Pi GCC 64-Bit Native-Compiler Toolchains** | any x64 Raspberry Pi OS(like Pi64) | any x64 Raspbian OS(like Pi64) | Stable/Production | 8.3.0, 9.2.0 |
+| **Exclusive/Experimental Toolchains** |  None | None | Beta/Experimental | None |   
 
 &nbsp;
 
