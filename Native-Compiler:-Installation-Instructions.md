@@ -50,7 +50,7 @@ These ARM toolchains can be used directly on any Raspberry Pi 32-bit OSes for co
 
 ## B. Download Binary
 
-Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from the project's [**SourceForge Repository**](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/) or by clicking links given in the following table:
+Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from the project's [**SourceForge Repository**](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/) by clicking links given in the following table:
 
 | Toolchains Binaries | Status | GCC versions |
 | ---------- | -------- | ------ |
