@@ -79,6 +79,4 @@ Raspberry Pi GCC Toolchains
         |       `-- native-gcc-9.2.0-pi_3+.tar.gz
         `-- README.md
 
-53 directories, 43 files
-
 ```
