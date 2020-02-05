@@ -120,18 +120,38 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
 ## D. Advanced Information
 
-* **Extra flag required while using custom SYSROOT Folder during build:**
+1. **To enable Link-time-optimization (LTO):**
 
-  While using a seperate custom SYSROOT Folder for your builds (_for example in case of [QT](https://www.qt.io/) builds_), kindly **add `-no-gcc-sysroot` flag to your _configure_ command** to avoid undesired errors and failures. 
+   ```shell
+   export AR="arm-linux-gnueabihf-gcc-ar"
+   export CC="arm-linux-gnueabihf-gcc"
+   export CXX="arm-linux-gnueabihf-g++"
+   export CPP="arm-linux-gnueabihf-cpp"
+   export FC="arm-linux-gnueabihf-gfortran"
+   export RANLIB="arm-linux-gnueabihf-gcc-ranlib"
+   export LD="$CXX"
 
-* **Extra step to use Cross-Compiler Binaries with CMAKE:**
+   GCCPATH="/<extracted folder-name e.g cross-pi-gcc-9.2.0-1>/libexec/gcc/arm-linux-gnueabihf/9.2.0"
+   export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
+   export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
+   ```
 
-  Enable CMAKES's implicit directory feature by injecting the following lines into toolchain file: ***(Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354))*** 
+   **NOTE: :bulb:** _LTO also needs g++ to be the linker, and it can be enabled at compile-time by setting `-flto=$(nproc)` and `-fno-fat-lto-objects` flags in CFLAGS, CXXFLAGS, and LDFLAGS respectively._
 
-  ```cmake
-  unset(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES)
-  unset(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES)
-  ```
+
+2. **Extra flag required while using custom SYSROOT Folder during build:**
+
+   While using a seperate custom SYSROOT Folder for your builds (_for example in case of [QT](https://www.qt.io/) builds_), kindly **add `-no-gcc-sysroot` flag to your _configure_ command** to avoid undesired errors and failures. 
+
+
+3. **Extra step to use Cross-Compiler Binaries with CMAKE:**
+
+   Enable CMAKES's implicit directory feature by injecting the following lines into toolchain file: ***(Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354))*** 
+
+   ```cmake
+   unset(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES)
+   unset(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES)
+   ```
 
 [cc-stretch-630]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Stretch/GCC%206.3.0/
 [cc-stretch-920]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Stretch/GCC%209.2.0/
