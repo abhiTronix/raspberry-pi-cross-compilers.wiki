@@ -42,7 +42,7 @@ To avoid Undesired errors & compatibility Issues, strictly follow the steps give
 
 # Toolchains description table:
 
-Here's a reference table for various available Toolchains in this project targeting specific OS only:
+Here's a reference table for various CI generated OS targetted precompiled Toolchain Binaries available with this project:
 
 **Reference:**
 * **Host OS:** on which the toolchain is executed/used.
