@@ -60,7 +60,6 @@ Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from 
 | Toolchains Binaries | Status | GCC versions |
 | ---------- | -------- | ------ |
 | **Raspberry Pi GCC 64-Bit Native-Compiler Toolchains** | Stable/Production | [8.3.0][nc-64-830], [9.2.0][nc-64-920] |
-| **Exclusive/Experimental Toolchains** |  Beta/Experimental | None |
 
 &nbsp;
 
