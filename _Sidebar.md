@@ -6,6 +6,6 @@
 * [**Cross-Compiler 64-Bit GCC ARM64 Toolchains Guide**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
 
 ## Advanced/Other Topics
-* [**Build-Scripts: Do it yourself**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/blob/dev/build-scripts)
+* [**Build-Scripts: Do it yourself**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/tree/master/build-scripts)
 * [**Supported Raspberry Pi Models with ARMV8A Architecture**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture)
 * [**Toolchain Binaries Reference Tree**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Toolchain-Binaries-Reference-Tree)
