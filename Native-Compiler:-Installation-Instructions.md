@@ -15,7 +15,7 @@ These ARM toolchains can be used directly on any Raspberry Pi 32-bit OSes for co
 
 ### Important ⚠️ 
 
-* _These instructions are exclusively for GCC Cross Compiler version 9.2.0 but will work with any compiler version available with this project._
+* _These instructions are exclusively for GCC version 9.2.0 but will work with any compiler version available with this project._
 
 * _**These instructions are Linux-machines specific only.**_
 
