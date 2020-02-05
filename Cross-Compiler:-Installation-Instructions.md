@@ -13,7 +13,11 @@ These ARM toolchains can be used on any Linux Distributions (32-bit/64-bit) for 
 
 ---
 
-**Note::bulb: These instructions are exclusively for GCC Cross Compiler version 9.2.0 but will work with any compiler version available with this project.**
+### Important ⚠️ 
+
+* _These instructions are exclusively for GCC version 9.2.0 but will work with any compiler version available with this project._
+
+* _**These instructions are Linux-machines specific only.**_
 
 ---
 
@@ -32,7 +36,7 @@ These ARM toolchains can be used on any Linux Distributions (32-bit/64-bit) for 
 
 &nbsp;
 
-## A. Prerequisites:
+## A. Prerequisites
 
 * **Update your environment:** 
   ```sh
@@ -48,7 +52,7 @@ These ARM toolchains can be used on any Linux Distributions (32-bit/64-bit) for 
 
 &nbsp;
 
-## B. Download Binary:
+## B. Download Binary
 
 Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from the project's [**SourceForge Repository**](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/) by clicking links given in the following table:
 
