@@ -2,7 +2,7 @@
   <img alt="Raspberry Pi Toolchains Logo" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/GCC.png">
 </h1>
 
-# Native-Compiler ARM Toolchains Setup Guide 
+#  Raspberry Pi GCC Native-Compiler ARM Toolchains Setup Guide 
 
 These ARM toolchains can be used directly on any Raspberry Pi 32-bit OSes for compiling programs for it.
 
@@ -19,7 +19,20 @@ These ARM toolchains can be used directly on any Raspberry Pi 32-bit OSes for co
 
 &nbsp;
 
-## A. Prerequisites:
+### Table of content
+
+* [A. Prerequisites](#a-prerequisites)
+* [B. Download Binary](#b-download-binary)
+* [C. Extracting and Linking Binary](#c-extracting-and-linking-binary)
+  * [C1. Temporary Installation](#c1-temporary-installation-use-these-binaries-directly-recommended)
+  * [C2. Permanent Installation](#c2--permanent-installation)
+* [D. Advanced Information](#d-advanced-information)
+
+&nbsp;
+
+&nbsp;
+
+## A. Prerequisites
 * **Update your environment:** 
   ```sh
   sudo apt update && sudo apt dist-upgrade
@@ -29,9 +42,13 @@ These ARM toolchains can be used directly on any Raspberry Pi 32-bit OSes for co
   ```shell
   sudo apt-get install build-essential gawk gcc g++ gfortran git texinfo bison  wget bzip2 libncurses-dev libssl-dev openssl zlib1g-dev
   ```
+
 &nbsp;
 
-## B. Download Binary:
+&nbsp;
+
+
+## B. Download Binary
 
 Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from the project's [**SourceForge Repository**](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/) or by clicking links given in the following table:
 
@@ -42,11 +59,13 @@ Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from 
 
 &nbsp;
 
-## C. Extracting and Linking Binary:
+&nbsp;
 
-### :point_right: Temporary Installation: Use these binaries directly (Recommended)
-This repository now provides **Free-Standing Native-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers with **no hardcoded paths**, therefore the same solutions for everyone.
+## C. Extracting and Linking Binary
 
+_These Raspberry toolchains have the **same standardized headers with no hardcoded paths**, thereby can be directly used for immediate application or can be installed permanently for on a daily basis usage._
+
+### C1. Temporary Installation: Use these binaries directly _(Recommended)_
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
@@ -77,7 +96,7 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
 
 &nbsp;
 
-### :point_right: Permanent Installation:
+### C2.  Permanent Installation:
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
@@ -122,7 +141,9 @@ This repository now provides **Free-Standing Native-Compiler Toolchains** that g
 
 &nbsp;
 
-## E. Bonus: 
+&nbsp;
+
+## D. Advanced Information
 * **Extra Step to use these binaries(temporarily) as your default native GCC Compiler(*instead of default GCC `6.3.0`*) at the time of compilation:** *(_For more info. refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16), thanks [@krcroft](https://github.com/krcroft)_)*
    ```shell
    export AR="gcc-ar-9.2.0"
