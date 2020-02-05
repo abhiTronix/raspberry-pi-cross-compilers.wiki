@@ -1,10 +1,39 @@
-# Cross-Compiler ARM Toolchains Setup Guide 
+<h1 align="center">
+  <img alt="Raspberry Pi Toolchains Logo" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/GCC.png">
+</h1>
+
+# Raspberry Pi GCC Cross-Compiler ARM Toolchains Setup Guide 
+
+These ARM toolchains can be used on any Linux Distributions (32-bit/64-bit) for cross-compiling programs for Raspberry Pi 32-bit OSes.
+
+* **Stretch:** Generates programs for Raspbian Stretch OS (Debian Version 9) and equivalent OS only.
+* **Buster:** Generates programs for Raspbian Buster OS (Debian Version 10) and equivalent OS only.
+
+&nbsp;
+
+---
 
 **Note::bulb: These instructions are exclusively for GCC Cross Compiler version 9.2.0 but will work with any compiler version available with this project.**
+
+---
+
+&nbsp;
+
+### Table of content
+
+* [A. Prerequisites](#a-prerequisites)
+* [B. Download Binary](#b-download-binary)
+* [C. Extracting and Linking Binary](#c-extracting-and-linking-binary)
+  * [C1. Temporary Installation](#c1-temporary-installation-use-these-binaries-directly-recommended)
+  * [C2. Permanent Installation](#c2--permanent-installation)
+* [D. Advanced Information](#d-advanced-information)
+
+&nbsp;
 
 &nbsp;
 
 ## A. Prerequisites:
+
 * **Update your environment:** 
   ```sh
   sudo apt update && sudo apt dist-upgrade
@@ -17,18 +46,28 @@
 
 &nbsp;
 
+&nbsp;
+
 ## B. Download Binary:
-You can easily visit downloading page and find suitable cross-binaries for your Machine. Click Link given below:
-<h3 align=center><a href="https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/">
-<img alt="Download Raspberry-pi-cross-compilers" src="https://a.fsdn.com/con/app/sf-download-button" height="40%"/></a></h3>
+
+Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from the project's [**SourceForge Repository**](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/) by clicking links given in the following table:
+
+| Toolchains Binaries | Status | GCC versions |
+| ---------- | -------- | ------ |
+| **Raspberry Pi GCC Cross-Compiler Toolchains(Stretch)**  | Stable/Production | [6.3.0][cc-stretch-630],  [9.2.0][cc-stretch-920] |
+| **Raspberry Pi GCC Cross-Compiler Toolchains(Buster)** | Stable/Production | [8.3.0][cc-buster-830], [9.2.0][cc-buster-920] |
+
 
 &nbsp;
 
-## C. Extracting and Linking Binary:
+&nbsp;
 
-### :point_right: Temporary Installation: Use these binaries directly (Recommended)
 
-This repository now provides **Free-Standing Cross-Compiler Toolchains** that gives a common setup for everyone, the same standardized headers with **no hardcoded paths**, therefore the same solutions for everyone.
+## C. Extracting and Linking Binary
+
+_These Raspberry toolchains have the **same standardized headers with no hardcoded paths**, thereby can be directly used for immediate application OR can be installed permanently for on a daily basis usage._
+
+### C1. Temporary Installation: Use these binaries directly _(Recommended)_
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
@@ -45,7 +84,7 @@ This repository now provides **Free-Standing Cross-Compiler Toolchains** that gi
 
 &nbsp;
 
-### :point_right: Permanent Installation:
+### C2.  Permanent Installation:
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
@@ -74,9 +113,13 @@ This repository now provides **Free-Standing Cross-Compiler Toolchains** that gi
       source .bashrc
      ```
 
+
 &nbsp;
 
-## D. Bonus: 
+&nbsp;
+
+## D. Advanced Information
+
 * **Extra flag required while using custom SYSROOT Folder during build:**
 
   While using a seperate custom SYSROOT Folder for your builds (_for example in case of [QT](https://www.qt.io/) builds_), kindly **add `-no-gcc-sysroot` flag to your _configure_ command** to avoid undesired errors and failures. 
@@ -90,3 +133,14 @@ This repository now provides **Free-Standing Cross-Compiler Toolchains** that gi
   unset(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES)
   ```
 
+[cc-stretch-630]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Stretch/GCC%206.3.0/
+[cc-stretch-920]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Stretch/GCC%209.2.0/
+[cc-buster-830]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/
+[cc-buster-920]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%209.2.0/
+[nc-stretch-920]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/Stretch/
+[nc-buster-920]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/Buster/
+[cc-64-630]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/GCC%206.3.0/
+[cc-64-830]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/GCC%208.3.0/
+[cc-64-920]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/GCC%209.2.0/
+[nc-64-830]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/GCC%208.3.0/
+[nc-64-920]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/GCC%209.2.0/
