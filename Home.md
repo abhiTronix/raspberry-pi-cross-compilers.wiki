@@ -14,35 +14,45 @@ This project provides the latest, automated, CI maintained, precompiled Raspberr
 To avoid Undesired errors & compatibility Issues, strictly follow the steps given below :
 
 ### A. Raspberry Pi GCC Native-Compiler ARM Toolchains:
-* These toolchains can be used on **Raspbian Stretch OS (Debian Version 9)** and equivalent OS only.
+
+These ARM toolchains can be used directly on any Raspberry Pi 32-bit OSes for compiling programs for it.
+
+* **Stretch:** Used and generate code for Raspbian Stretch OS (Debian Version 9) and equivalent OS only.
+* **Buster:** Used and generate code for Raspbian Buster OS (Debian Version 10) and equivalent OS only.
 * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
 
 ### B. Raspberry Pi GCC Cross-Compiler ARM Toolchains: 
 
-* These toolchains can be used on any Linux Distributions(32-bit/64-bit) for cross-compiling programs for **Raspbian Stretch OS (Debian Version 9)** and equivalent OS only.
+These ARM toolchains can be used on any Linux Distributions (32-bit/64-bit) for cross-compiling programs for Raspberry Pi 32-bit OSes.
+
+* **Stretch:** Generates programs for Raspbian Stretch OS (Debian Version 9) and equivalent OS only.
+* **Buster:** Generates programs for Raspbian Buster OS (Debian Version 10) and equivalent OS only.
 * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
 
 ### C. Bonus Raspberry Pi GCC 64-Bit ARM64 Toolchains:
 
-* This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These toolchains can be used with any [ARM64 (*aka AArch64*) supported Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode) that supports 64-Bit execution state AND with any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) installed.
+* This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 toolchains can be used to compile programs for any Raspberry Pi 64-Bit OS flavors with 64-bit kernel _(such as [Pi64 by @bamarni](https://github.com/bamarni/pi64))_ .
+
+* **Supported Pi Models:** These toolchains can be used with any Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture that supports 64-Bit execution state. You can find complete all supported Pi's list [here](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode).
  
-* **Native-Compiler ARM64 Toolchains:**
-  *  These toolchains can be used on any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*) only.
+* **C1. Raspberry Pi GCC 64-Bit Native-Compiler Toolchains:**
+  * These ARM64 can be used directly on any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Pi64 by @bamarni](https://github.com/bamarni/pi64))_ for compiling programs for it.
   * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
 
-* **Cross-Compiler ARM64 Toolchains:**
-  *  These toolchains can be used on any Linux Distributions(32-bit/64-bit) for cross-compiling programs for any Raspberry Pi 64-Bit OS flavor(*such as [`Pi64 by @bamarni`](https://github.com/bamarni/pi64)*).
+* **C2. Raspberry Pi GCC 64-Bit Cross-Compiler Toolchains:**
+  *  These ARM64 can be used on any Linux Distributions (32-bit/64-bit) for cross-compiling programs for any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Pi64 by @bamarni](https://github.com/bamarni/pi64))_.
   * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
 
 ### D. Exclusive  Toolchains:
-* These toolchains are Beta/Experimental Toolchains which are built exclusively for testing new experimental features/enhancements for this project.
+
+These toolchains are **Beta/Experimental** Toolchains which are built exclusively for testing new _experimental fixes/features/enhancements_ for this project.
 
 
 &nbsp;
 
 # Toolchains description table:
 
-Here's a reference table for various CI generated OS targetted precompiled Toolchain Binaries available with this project:
+Here's a reference table for various CI generated OS targeted precompiled Toolchain Binaries available with this project:
 
 **Reference:**
 * **Host OS:** on which the toolchain is executed/used.
