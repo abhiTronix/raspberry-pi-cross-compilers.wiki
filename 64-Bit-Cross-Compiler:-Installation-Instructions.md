@@ -42,12 +42,12 @@ These toolchains can be used with any Raspberry Pi Models/Versions with `ARMV8-A
 ## A. Prerequisites
 
 * **Update your environment:** 
-  ```sh
+  ```shellsession
   sudo apt update && sudo apt dist-upgrade
   ```
 * **Install Important Packages:**
 
-  ```shell
+  ```shellsession
   sudo apt-get install build-essential gawk gcc g++ gfortran git texinfo bison libncurses-dev
   ```
 
@@ -74,13 +74,13 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
-  ```bash
+  ```shellsession
   tar xf <filename e.g cross-gcc-9.2.0-pi_64.tar.gz>
   ```
 
 * **Linking:**
    
-   ```bash
+   ```shellsession
    PATH=/<extracted folder-name e.g cross-pi-gcc-9.2.0-64>/bin:$PATH
    LD_LIBRARY_PATH=/<extracted folder-name e.g cross-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH
    ```
@@ -91,26 +91,26 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
-  ```bash
+  ```shellsession
   tar xf <filename e.g cross-gcc-9.2.0-pi_64.tar.gz>
   ```
 * **Configuring:** Move extracted folder to any location (**for e.g. `/opt`**) by using following command: 
 
-  ```bash
+  ```shellsession
   sudo mv <extracted folder-name e.g cross-pi-gcc-9.2.0-64> /opt
   ```
 * **Linking:** Properly link Path/Environment Variables permanently with either of the following given methods:
 
    * **Appending variables to your `.profile`**: (*Recommended*)
 
-     ```shell
+     ```shellsession
       echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.2.0-64>/bin:$PATH' >> .profile  
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
      ```
    * **Appending variables to your `.bashrc`:** :warning: Some Linux users reported some trouble with configuring path variables at `.profile` that doesn't seem to work for them. If you encounter a similar problem, try setting/configure by adding paths to your `.bashrc` file instead of as follows:
 
-     ```shell
+     ```shellsession
       echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.2.0-64>/bin:$PATH' >> .bashrc
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
@@ -124,7 +124,7 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
 * **To enable Link-time-optimization (LTO):**
 
-   ```shell
+   ```shellsession
    export AR="aarch64-linux-gnu-gcc-ar"
    export CC="aarch64-linux-gnu-gcc"
    export CXX="aarch64-linux-gnu-g++"
