@@ -2,7 +2,7 @@
 
 **To get an idea of each toolchain binary on [SourceForge](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/), you can check out following reference tree:**
 
-```sh
+```shellsession
 Raspberry Pi GCC Toolchains
 .
 |-- Bonus Raspberry Pi GCC 64-Bit Toolchains
