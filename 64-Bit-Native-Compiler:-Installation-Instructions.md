@@ -42,12 +42,12 @@ These toolchains can be used with any Raspberry Pi Models/Versions with `ARMV8-A
 ## A. Prerequisites
 
 * **Update your environment:** 
-  ```sh
+  ```shellsession
   sudo apt update && sudo apt dist-upgrade
   ```
 * **Install Important Packages(_including default gcc_):**
 
-  ```shell
+  ```shellsession
   sudo apt-get install build-essential gawk gcc g++ gfortran git texinfo bison libncurses-dev
   ```
 
@@ -75,7 +75,7 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
-  ```bash
+  ```shellsession
   tar xf <filename e.g native-gcc-9.2.0-pi_64.tar.gz>
   ```
 
@@ -83,12 +83,12 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
    * **Setup paths as follows:**
    
-   ```bash
+   ```shellsession
    PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/bin:$PATH
    LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH
    ```
    * **Setup Important Symlinks as follows:**
-  ```shell
+  ```shellsession
     
    sudo ln -sf /usr/include/aarch64-linux-gnu/asm/* /usr/include/asm
    sudo ln -sf /usr/include/aarch64-linux-gnu/gnu/* /usr/include/gnu
@@ -106,13 +106,13 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
-  ```bash
+  ```shellsession
   tar xf <filename e.g native-gcc-9.2.0-pi_64.tar.gz>
   ```
 
 * **Configuring:** Move extracted folder to any location (**for e.g. `/opt`**) by using following command: 
 
-  ```bash
+  ```shellsession
   sudo mv <extracted folder-name e.g native-pi-gcc-9.2.0-64> /opt
   ```
 
@@ -120,21 +120,21 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
    * **Appending variables to your `.profile`**: (*Recommended*)
 
-     ```shell
+     ```shellsession
       echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/bin:$PATH' >> .profile  
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
      ```
    * **Appending variables to your `.bashrc`:** :warning: Some Linux users reported some trouble with configuring path variables at `.profile` that doesn't seem to work for them. If you encounter a similar problem, try setting/configure by adding paths to your `.bashrc` file instead of as follows:
 
-     ```shell
+     ```shellsession
       echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/bin:$PATH' >> .bashrc
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
      ```
 
 * **Setup Important Symlinks as follows:**
-  ```shell
+  ```shellsession
     
    sudo ln -sf /usr/include/aarch64-linux-gnu/asm/* /usr/include/asm
    sudo ln -sf /usr/include/aarch64-linux-gnu/gnu/* /usr/include/gnu
@@ -152,7 +152,7 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
 ## D. Advanced Information
 * **Extra Step to use these binaries(temporarily) as your default native GCC Compiler(*instead of default GCC `6.3.0`*) at the time of compilation:** *(_For more info. refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16), thanks [@krcroft](https://github.com/krcroft)_)*
-   ```shell
+   ```shellsession
    export AR="gcc-ar-9.2.0"
    export CC="gcc-9.2.0"
    export CXX="g++-9.2.0"
@@ -162,7 +162,7 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
    export LD="$CXX"
    ```
 * **Further, To enable Link-time-optimization (LTO):**
-   ```shell
+   ```shellsession
    GCCPATH="/<extracted folder-name e.g native-pi-gcc-9.2.0-1>/libexec/gcc/aarch64-linux-gnu/9.2.0"
    export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
