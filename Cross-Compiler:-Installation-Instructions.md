@@ -58,8 +58,8 @@ Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from 
 
 | Toolchains Binaries | Status | GCC versions |
 | ---------- | -------- | ------ |
-| **Raspberry Pi GCC Cross-Compiler Toolchains(Stretch)**  | Stable/Production | [6.3.0][cc-stretch-630],  [9.2.0][cc-stretch-920] |
-| **Raspberry Pi GCC Cross-Compiler Toolchains(Buster)** | Stable/Production | [8.3.0][cc-buster-830], [9.2.0][cc-buster-920] |
+| **Raspberry Pi GCC Cross-Compiler Toolchains (Stretch)**  | Stable/Production | [6.3.0][cc-stretch-630],  [9.2.0][cc-stretch-920] |
+| **Raspberry Pi GCC Cross-Compiler Toolchains (Buster)** | Stable/Production | [8.3.0][cc-buster-830], [9.2.0][cc-buster-920] |
 
 
 &nbsp;
