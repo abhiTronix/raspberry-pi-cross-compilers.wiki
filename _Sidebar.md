@@ -7,5 +7,5 @@
 
 ### Advanced/Other Topics
 * [**Build-Scripts: Do it yourself**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/tree/master/build-scripts)
-* [**64-Bit Toolchains supported Raspberry Pi Models with ARMV8A architecture**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture)
+* [**64-Bit Toolchains supported Raspberry Pi Models**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture)
 * [**Toolchain Binaries Reference Tree**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Toolchain-Binaries-Reference-Tree)
