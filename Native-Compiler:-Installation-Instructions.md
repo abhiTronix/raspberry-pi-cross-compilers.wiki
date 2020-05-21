@@ -58,8 +58,8 @@ Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from 
 
 | Toolchains Binaries | Status | GCC versions |
 | ---------- | -------- | ------ |
-| **Raspberry Pi GCC Native-Compiler Toolchains (Stretch)** | Stable/Production | [9.2.0][nc-stretch-920], [9.3.0][nc-stretch-930] |
-| **Raspberry Pi GCC Native-Compiler Toolchains (Buster)** | Stable/Production | [9.2.0][nc-buster-920], [9.3.0][nc-buster-930] |
+| **Raspberry Pi GCC Native-Compiler Toolchains (Stretch)** | Stable/Production | [9.2.0][nc-stretch-920], [9.3.0][nc-stretch-930], [10.1.0][nc-stretch-1010] |
+| **Raspberry Pi GCC Native-Compiler Toolchains (Buster)** | Stable/Production | [9.2.0][nc-buster-920], [9.3.0][nc-buster-930], [nc-buster-1010] |
 
 &nbsp;
 
@@ -185,3 +185,5 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 [nc-64-830]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/GCC%208.3.0/
 [nc-64-920]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/GCC%209.2.0/
 [nc-64-930]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/GCC%209.3.0/
+[nc-buster-1010]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/Buster/GCC%2010.1.0/
+[nc-stretch-930]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/Stretch/GCC%209.3.0/
