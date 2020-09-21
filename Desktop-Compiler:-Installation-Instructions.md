@@ -71,7 +71,7 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```shellsession
-  tar xf <filename e.g desktop-gcc-10.2.0-pi_2-3.tar.gz>
+  tar xf <filename e.g desktop-gcc-10.2.0-pi_{x86 | x86_64}.tar.gz>
   ```
 
 * **Linking:**
