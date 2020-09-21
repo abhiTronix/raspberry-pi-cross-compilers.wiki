@@ -102,7 +102,7 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```shellsession
-  tar xf <filename e.g desktop-gcc-10.2.0-pi_2-3.tar.gz>
+  tar xf <filename e.g desktop-gcc-10.2.0-pi_{x86 | x86_64}.tar.gz>
   ```
 
 * **Configuring:** Move extracted folder to any location (**for e.g. `/opt`**) by using following command: 
@@ -145,7 +145,7 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 &nbsp;
 
 ## D. Advanced Information
-* **Extra Step to use these binaries(temporarily) as your default native GCC Compiler(*instead of default GCC `6.3.0`*) at the time of compilation:** *(_For more info. refer [#{x86 | x86_64}6](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/{x86 | x86_64}6), thanks [@krcroft](https://github.com/krcroft)_)*
+* **Extra Step to use these binaries(temporarily) as your default native GCC Compiler(*instead of default GCC `8.3.0`*) at the time of compilation:** 
    ```shellsession
    export AR="gcc-ar-10.2.0"
    export CC="gcc-10.2.0"
@@ -182,5 +182,5 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 [nc-64-830]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/GCC%208.3.0/
 [nc-64-920]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/GCC%209.2.0/
 [nc-64-930]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/GCC%209.3.0/
-[dc-x86-{x86 | x86_64}020]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Exclusive-Experimental%20Toolchains/Desktop/x86/GCC%20{x86 | x86_64}0.2.0/
-[dc-x86_64-{x86 | x86_64}020]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Exclusive-Experimental%20Toolchains/Desktop/x86_64/GCC%20{x86 | x86_64}0.2.0/
+[dc-x86-1020]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Exclusive-Experimental%20Toolchains/Desktop/x86/GCC%2010.2.0/
+[dc-x86_64-1020]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Exclusive-Experimental%20Toolchains/Desktop/x86_64/GCC%2010.2.0/
