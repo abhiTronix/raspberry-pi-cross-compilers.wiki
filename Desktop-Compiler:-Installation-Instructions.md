@@ -48,7 +48,6 @@ These toolchains can be used directly on x86 & x86_64 [Raspberry Pi Desktop Bust
 
 &nbsp;
 
-
 ## B. Download Binary
 
 Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from the project's [**SourceForge Repository**](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/) by clicking links given in the following table:
@@ -66,12 +65,12 @@ Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from 
 
 _These Raspberry toolchains have the **same standardized headers with no hardcoded paths**, thereby can be directly used for an immediate application OR can be installed permanently for on a daily basis usage._
 
-### C{x86 | x86_64}. Temporary Installation: Use these binaries directly _(Recommended)_
+### Cx86. Temporary Installation: Use these binaries directly _(Recommended)_
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```shellsession
-  tar xf <filename e.g desktop-gcc-10.2.0-pi_{x86 | x86_64}.tar.gz>
+  tar xf <filename e.g desktop-gcc-10.2.0-pi_x86.tar.gz>
   ```
 
 * **Linking:**
@@ -79,21 +78,10 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
    * **Setup paths as follows:**
    
    ```shellsession
-   PATH=/<extracted folder-name e.g pi-gcc-10.2.0-{x86 | x86_64}>/bin:$PATH
-   LD_LIBRARY_PATH=/<extracted folder-name e.g pi-gcc-10.2.0-{x86 | x86_64}>/lib:$LD_LIBRARY_PATH
+   PATH=/<extracted folder-name e.g pi-gcc-10.2.0-x86>/bin:$PATH
+   LD_LIBRARY_PATH=/<extracted folder-name e.g pi-gcc-10.2.0-x86>/lib:$LD_LIBRARY_PATH
    ```
-   * **Setup Important Symlinks as follows:**
-  ```shellsession
-    
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/asm/* /usr/include/asm
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/gnu/* /usr/include/gnu
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/bits/* /usr/include/bits
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/sys/* /usr/include/sys
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/openssl/* /usr/include/openssl
-   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o
-   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crt{x86 | x86_64}.o /usr/lib/crt{x86 | x86_64}.o
-   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o
-  ```
+
 
 &nbsp;
 
@@ -102,13 +90,13 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```shellsession
-  tar xf <filename e.g desktop-gcc-10.2.0-pi_{x86 | x86_64}.tar.gz>
+  tar xf <filename e.g desktop-gcc-10.2.0-pi_x86.tar.gz>
   ```
 
 * **Configuring:** Move extracted folder to any location (**for e.g. `/opt`**) by using following command: 
 
   ```shellsession
-  sudo mv <extracted folder-name e.g pi-gcc-10.2.0-{x86 | x86_64}> /opt
+  sudo mv <extracted folder-name e.g pi-gcc-10.2.0-x86> /opt
   ```
 
 * **Linking:** Properly link Path/Environment Variables permanently with either of the following given methods:
@@ -116,29 +104,17 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
    * **Appending variables to your `.profile`**: (*Recommended*)
 
      ```shellsession
-      echo 'export PATH=/opt/<extracted folder-name e.g pi-gcc-10.2.0-{x86 | x86_64}>/bin:$PATH' >> .profile  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g pi-gcc-10.2.0-{x86 | x86_64}>/lib:$LD_LIBRARY_PATH' >> .profile
+      echo 'export PATH=/opt/<extracted folder-name e.g pi-gcc-10.2.0-x86>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g pi-gcc-10.2.0-x86>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
      ```
    * **Appending variables to your `.bashrc`:** :warning: Some Linux users reported some trouble with configuring path variables at `.profile` that doesn't seem to work for them. If you encounter a similar problem, try setting/configure by adding paths to your `.bashrc` file instead of as follows:
 
      ```shellsession
-      echo 'export PATH=/opt/<extracted folder-name e.g pi-gcc-10.2.0-{x86 | x86_64}>/bin:$PATH' >> .bashrc
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g pi-gcc-10.2.0-{x86 | x86_64}>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      echo 'export PATH=/opt/<extracted folder-name e.g pi-gcc-10.2.0-x86>/bin:$PATH' >> .bashrc
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g pi-gcc-10.2.0-x86>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
      ```
-* **Setup Important Symlinks as follows:**
-  ```shellsession
-    
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/asm/* /usr/include/asm
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/gnu/* /usr/include/gnu
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/bits/* /usr/include/bits
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/sys/* /usr/include/sys
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/openssl/* /usr/include/openssl
-   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o
-   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crt{x86 | x86_64}.o /usr/lib/crt{x86 | x86_64}.o
-   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o
-  ```
 
 &nbsp;
 
@@ -157,7 +133,7 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
    ```
 * **Further, To enable Link-time-optimization (LTO):**
    ```shellsession
-   GCCPATH="/<extracted folder-name e.g pi-gcc-10.2.0-{x86 | x86_64}>/libexec/gcc/arm-linux-gnueabihf/10.2.0"
+   GCCPATH="/<extracted folder-name e.g pi-gcc-10.2.0-x86>/libexec/gcc/arm-linux-gnueabihf/10.2.0"
    export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    ```
