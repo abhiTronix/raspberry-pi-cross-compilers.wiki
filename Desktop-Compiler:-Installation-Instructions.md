@@ -12,7 +12,7 @@ These toolchains can be used directly on x86 & x86_64 [Raspberry Pi Desktop Bust
 
 ### Important ⚠️ 
 
-* _These instructions are exclusively for GCC version 10.2.0._
+* _These instructions are exclusively for GCC version 10.2.0 and x86 compiler only but instructions are similar for x86_64 comiler._
 
 * _**These instructions are Linux-machines specific only.**_
 
