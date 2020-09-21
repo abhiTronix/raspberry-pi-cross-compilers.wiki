@@ -49,10 +49,8 @@ These toolchains are **Beta/Experimental** Toolchains which are built exclusivel
 
 * **D1. Raspberry Pi GCC Desktop Toolchains:**
   These toolchains can be used directly on **x86 & x86_64 [Raspberry Pi Desktop OS](https://www.raspberrypi.org/downloads/raspberry-pi-desktop/)** for compiling programs for it.
-
-  * [**Desktop x86 Toolchain Setup Guide >>**]()
-  * [**Desktop x86_64 Toolchain Setup Guide >>**]()
-
+  
+  * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
 
 &nbsp;
 
