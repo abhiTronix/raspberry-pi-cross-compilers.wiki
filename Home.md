@@ -48,7 +48,8 @@ These ARM toolchains can be used on any Linux Distributions (32-bit/64-bit) for 
 These toolchains are **Beta/Experimental** Toolchains which are built exclusively for testing new _experimental fixes/features/enhancements_ for this project.
 
 * **D1. Raspberry Pi GCC Desktop Toolchains:**
-  These toolchains can be used directly on x86 & x86_64 [Raspberry Pi Desktop OS](https://www.raspberrypi.org/downloads/raspberry-pi-desktop/) for compiling programs for it.
+  These toolchains can be used directly on **x86 & x86_64 [Raspberry Pi Desktop OS](https://www.raspberrypi.org/downloads/raspberry-pi-desktop/)** for compiling programs for it.
+
   * [**Desktop x86 Toolchain Setup Guide >>**]()
   * [**Desktop x86_64 Toolchain Setup Guide >>**]()
 
