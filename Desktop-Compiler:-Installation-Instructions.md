@@ -65,7 +65,7 @@ Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from 
 
 _These Raspberry toolchains have the **same standardized headers with no hardcoded paths**, thereby can be directly used for an immediate application OR can be installed permanently for on a daily basis usage._
 
-### Cx86. Temporary Installation: Use these binaries directly _(Recommended)_
+### C1. Temporary Installation: Use these binaries directly _(Recommended)_
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
