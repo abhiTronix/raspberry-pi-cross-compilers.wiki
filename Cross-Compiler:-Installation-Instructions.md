@@ -124,10 +124,9 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
 ## D. Advanced Information
 
-* [**Step-by-Step of Instruction for Cross-Compiling Latest QT Framework for Raspberry Pi**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/blob/master/QT_build_instructions.md) Document.**
+* [**Step-by-Step Instructions for Cross-Compiling Latest QT Framework for Raspberry Pi**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/blob/master/QT_build_instructions.md) Document.**
 
 * **To enable Link-time-optimization (LTO):**
-
    ```shellsession
    export AR="arm-linux-gnueabihf-gcc-ar"
    export CC="arm-linux-gnueabihf-gcc"
@@ -141,14 +140,11 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
    export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    ```
-
    **NOTE: :bulb:** _LTO also needs g++ to be the linker, and it can be enabled at compile-time by setting `-flto=$(nproc)` and `-fno-fat-lto-objects` flags in CFLAGS, CXXFLAGS, and LDFLAGS respectively._
 
 
 * **Extra step to use Cross-Compiler Binaries with CMAKE:**
-
    Enable CMAKES's implicit directory feature by injecting the following lines into toolchain file: ***(Refer Issue:[#3](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/3#issuecomment-453117354))*** 
-
    ```cmake
    unset(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES)
    unset(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES)
