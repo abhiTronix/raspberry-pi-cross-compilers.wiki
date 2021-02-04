@@ -7,7 +7,12 @@
 
 CMake uses a toolchain of utilities to compile, link libraries and create archives, and other tasks to drive the build. The toolchain utilities available are determined by the languages enabled. In cross-compiling scenarios, a toolchain file may be specified with information about compiler and utility paths.
 
-_This guide documents the complete steps to cross-compile a **Working Software Binaries (Hello World CMake example in this case) with the help of CMake** for any Raspberry Pi variant/model available, using the Raspberry Pi Toolchains available with this project only._
+_This guide documents the complete steps to cross-compile a **Working Software Binaries (Hello-World CMAKE example in this case) with the help of CMake** for any Raspberry Pi variant/model available, using the Raspberry Pi Toolchains available with this project only._
+
+
+&nbsp;
+
+&nbsp;
 
 ## Prerequites:
 
