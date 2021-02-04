@@ -8,7 +8,7 @@
 ### Beta/Experimental
 
 * [**Desktop GCC x86 & x86_64 Toolchains Guide**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Desktop-Compiler:-Installation-Instructions)
-* [CMAKE CMake Usage Guide](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Raspberry-Pi-GCC-Cross-Compiler-ARM-Toolchains-CMake-Usage-Guide#raspberry-pi-gcc-cross-compiler-arm-toolchains-cmake-usage-guide)
+* [**CMAKE CMake Usage Guide**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Raspberry-Pi-GCC-Cross-Compiler-ARM-Toolchains-CMake-Usage-Guide#raspberry-pi-gcc-cross-compiler-arm-toolchains-cmake-usage-guide)
 
 ### Advanced/Other Topics
 * [**Cross-Compiling Latest QT Framework**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/blob/master/QT_build_instructions.md) <img src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/new.gif" />
