@@ -90,11 +90,11 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
    * **Setup Important Symlinks as follows:**
   ```shellsession
     
-   sudo ln -sf /usr/include/aarch64-linux-gnu/asm/* /usr/include/asm
-   sudo ln -sf /usr/include/aarch64-linux-gnu/gnu/* /usr/include/gnu
-   sudo ln -sf /usr/include/aarch64-linux-gnu/bits/* /usr/include/bits
-   sudo ln -sf /usr/include/aarch64-linux-gnu/sys/* /usr/include/sys
-   sudo ln -sf /usr/include/aarch64-linux-gnu/openssl/* /usr/include/openssl
+   sudo ln -sf /usr/include/aarch64-linux-gnu/asm/* /usr/include/asm/
+   sudo ln -sf /usr/include/aarch64-linux-gnu/gnu/* /usr/include/gnu/
+   sudo ln -sf /usr/include/aarch64-linux-gnu/bits/* /usr/include/bits/
+   sudo ln -sf /usr/include/aarch64-linux-gnu/sys/* /usr/include/sys/
+   sudo ln -sf /usr/include/aarch64-linux-gnu/openssl/* /usr/include/openssl/
    sudo ln -sf /usr/lib/aarch64-linux-gnu/crtn.o /usr/lib/crtn.o
    sudo ln -sf /usr/lib/aarch64-linux-gnu/crt1.o /usr/lib/crt1.o
    sudo ln -sf /usr/lib/aarch64-linux-gnu/crti.o /usr/lib/crti.o
