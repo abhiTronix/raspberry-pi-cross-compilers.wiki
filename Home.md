@@ -46,16 +46,16 @@ To avoid Undesired errors & compatibility Issues, strictly follow the steps give
 
 These ARM toolchains can be used directly on any Raspberry Pi 32-bit OSes for compiling programs for it.
 
-* **Stretch:** Used and generate code for Raspbian Stretch OS (Debian Version 9) and equivalent OS only.
-* **Buster:** Used and generate code for Raspbian Buster OS (Debian Version 10) and equivalent OS only.
+* **Stretch:** Used and generate code for Raspbian Stretch 32-bit OS (Debian Version 9) and equivalent OS only.
+* **Buster:** Used and generate code for Raspbian Buster 32-bit OS (Debian Version 10) and equivalent OS only.
 * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
 
 ### B. Raspberry Pi GCC Cross-Compiler ARM Toolchains: 
 
 These ARM toolchains can be used on any Linux Distributions (32-bit/64-bit) for cross-compiling programs for Raspberry Pi 32-bit OSes.
 
-* **Stretch:** Generates programs for Raspbian Stretch OS (Debian Version 9) and equivalent OS only.
-* **Buster:** Generates programs for Raspbian Buster OS (Debian Version 10) and equivalent OS only.
+* **Stretch:** Generates programs for Raspbian Stretch 32-bit OS (Debian Version 9) and equivalent OS only.
+* **Buster:** Generates programs for Raspbian Buster 32-bit OS (Debian Version 10) and equivalent OS only.
 * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
 
 ### C. Bonus Raspberry Pi GCC 64-Bit ARM64 Toolchains:
