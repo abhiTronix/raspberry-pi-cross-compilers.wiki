@@ -150,7 +150,7 @@ sudo apt-get -y install gcc g++ gperf flex texinfo gawk bison openssl pigz libnc
 
 ### 2. Setting up the directory structure
 
-You can use these following commands to create "cmake-test" to use as workspace for building QT Binaries:
+You can use these following commands to create "cmake-test" to use as workspace for the project:
 
 ```sh
 sudo mkdir ~/cmake-test
