@@ -12,7 +12,7 @@ This project provides the latest, automated, CI maintained, precompiled Raspberr
 ## Table of content
 
 - [Toolchain Downloads](#-toolchain-downloads)
-- [Toolchains Setup Instructions](#=toolchains-setup-instructions)
+- [Toolchains Setup Instructions](#-toolchains-setup-instructions)
   - [A. Raspberry Pi GCC Native-Compiler ARM Toolchains](#a-raspberry-pi-gcc-native-compiler-arm-toolchains)
   - [B. Raspberry Pi GCC Cross-Compiler ARM Toolchains](#b-raspberry-pi-gcc-cross-compiler-arm-toolchains)
   - [C. Bonus Raspberry Pi GCC 64-Bit ARM64 Toolchains](#c-bonus-raspberry-pi-gcc-64-bit-arm64-toolchains)
