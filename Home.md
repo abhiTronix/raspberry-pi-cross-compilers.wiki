@@ -11,13 +11,13 @@ This project provides the latest, automated, CI maintained, precompiled Raspberr
 
 ## Table of content
 
-- [Toolchain Downloads](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki#toolchain-downloads)
-- [Toolchains Setup Instructions](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki#toolchains-setup-instructions)
-  - [A. Raspberry Pi GCC Native-Compiler ARM Toolchains](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki#a-raspberry-pi-gcc-native-compiler-arm-toolchains)
-  - [B. Raspberry Pi GCC Cross-Compiler ARM Toolchains](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki#b-raspberry-pi-gcc-cross-compiler-arm-toolchains)
-  - [C. Bonus Raspberry Pi GCC 64-Bit ARM64 Toolchains](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki#c-bonus-raspberry-pi-gcc-64-bit-arm64-toolchains)
-    - [C1. Raspberry Pi GCC 64-Bit Native-Compiler Toolchains](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki#c1-raspberry-pi-gcc-64-bit-native-compiler-toolchains)
-    - [C2. Raspberry Pi GCC 64-Bit Cross-Compiler Toolchains](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki#c2-raspberry-pi-gcc-64-bit-cross-compiler-toolchains)
+- [Toolchain Downloads](#toolchain-downloads)
+- [Toolchains Setup Instructions](#toolchains-setup-instructions)
+  - [A. Raspberry Pi GCC Native-Compiler ARM Toolchains](#a-raspberry-pi-gcc-native-compiler-arm-toolchains)
+  - [B. Raspberry Pi GCC Cross-Compiler ARM Toolchains](#b-raspberry-pi-gcc-cross-compiler-arm-toolchains)
+  - [C. Bonus Raspberry Pi GCC 64-Bit ARM64 Toolchains](#c-bonus-raspberry-pi-gcc-64-bit-arm64-toolchains)
+    - [C1. Raspberry Pi GCC 64-Bit Native-Compiler Toolchains](#c1-raspberry-pi-gcc-64-bit-native-compiler-toolchains)
+    - [C2. Raspberry Pi GCC 64-Bit Cross-Compiler Toolchains](#c2-raspberry-pi-gcc-64-bit-cross-compiler-toolchains)
   - [D. Exclusive Toolchains](#d-exclusive--toolchains)
 
 &nbsp;
