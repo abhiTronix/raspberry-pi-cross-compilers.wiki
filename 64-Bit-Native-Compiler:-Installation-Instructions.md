@@ -61,6 +61,10 @@ These toolchains can be used with any Raspberry Pi Models/Versions with `ARMV8-A
 ## B. Download Binary
 Compressed pre-compiled GCC Toolchain binaries can be easily be downloaded from the project's [**SourceForge Repository**](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/) by clicking links given in the following table:
 
+**References:**
+* **Host OS:** on which the toolchain is executed/used.
+* **Target OS:** for which the toolchain generates code.
+
 | Toolchains | Host OS | Target OS | Current Status | Precompiled GCC versions available |
 | :---------- | :--------: | :-------: | :--------: | :------------------------: |
 | **Raspberry Pi GCC 64-Bit Native-Compiler Toolchains (Stretch)** | Stretch **64-bit OS** (Debian Version 9) only | Stretch **64-bit OS** (Debian Version 9) only | Stable/Production | [9.3.0][nc-stretch64-930], [10.2.0][nc-stretch64-1020] |
