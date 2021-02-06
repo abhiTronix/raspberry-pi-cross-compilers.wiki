@@ -46,31 +46,37 @@ To avoid Undesired errors & compatibility Issues, strictly follow the steps give
 
 These ARM toolchains can be used directly on any Raspberry Pi 32-bit OSes for compiling programs for it.
 
-* **Stretch:** Used and generate code for Raspbian Stretch 32-bit OS (Debian Version 9) and equivalent OS only.
-* **Buster:** Used and generate code for Raspbian Buster 32-bit OS (Debian Version 10) and equivalent OS only.
+* **Stretch:** Used and generate code for Raspbian Stretch 32-bit OS (a.k.a Debian Version 9) and any equivalent OS only.
+* **Buster:** Used and generate code for Raspbian Buster 32-bit OS (a.k.a Debian Version 10) and any equivalent OS only.
 * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
 
 ### B. Raspberry Pi GCC Cross-Compiler ARM Toolchains: 
 
-These ARM toolchains can be used on any Linux Distributions (32-bit/64-bit) for cross-compiling programs for Raspberry Pi 32-bit OSes.
+These ARM toolchains can be used on any x86/x86_64 Linux Distributions  for cross-compiling programs for Raspberry Pi 32-bit OSes.
 
-* **Stretch:** Generates programs for Raspbian Stretch 32-bit OS (Debian Version 9) and equivalent OS only.
-* **Buster:** Generates programs for Raspbian Buster 32-bit OS (Debian Version 10) and equivalent OS only.
-* [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
+* **Stretch:** Generates programs for Raspbian Stretch 32-bit OS (a.k.a Debian Version 9) and any equivalent OS only.
+* **Buster:** Generates programs for Raspbian Buster 32-bit OS (a.k.a Debian Version 10) and any equivalent OS only.
+* [**➡️ Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
 
 ### C. Bonus Raspberry Pi GCC 64-Bit ARM64 Toolchains:
 
-* This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 toolchains can be used to compile programs for any Raspberry Pi 64-Bit OS flavors with 64-bit kernel _(such as [Pi64 by @bamarni](https://github.com/bamarni/pi64))_ .
+This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 toolchains can be used to compile programs for any Raspberry Pi 64-Bit OS flavors with 64-bit kernel _(such as [Raspbian Buster 64-bit OS](https://downloads.raspberrypi.org/raspios_arm64/images/raspios_arm64-2020-08-24/) and [Pi64 by @bamarni](https://github.com/bamarni/pi64))_ .
 
-* **Supported Pi Models:** These toolchains can be used with any Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture that supports 64-Bit execution state. _You can find complete all supported Pi's list [here](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode)_.
+**Supported Pi Models:** These toolchains can be used with any Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture that supports 64-Bit execution state. _You can find complete all supported Pi's list [here](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode)_.
  
 * **C1. Raspberry Pi GCC 64-Bit Native-Compiler Toolchains:**
-  * These ARM64 can be used directly on any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Pi64 by @bamarni](https://github.com/bamarni/pi64))_ for compiling programs for it.
-  * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
+ These ARM64 can be used directly on any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Raspbian Buster 64-bit OS](https://downloads.raspberrypi.org/raspios_arm64/images/raspios_arm64-2020-08-24/))_ for compiling programs for it.
+
+  * **Stretch:** Used and generate code for Raspbian Stretch 64-bit OS (a.k.a Debian Version 9) and any equivalent OS only.
+  * **Buster:** Used and generate code for Raspbian Buster 64-bit OS (a.k.a Debian Version 10) and any equivalent OS only.
+  * [**➡️ Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
 
 * **C2. Raspberry Pi GCC 64-Bit Cross-Compiler Toolchains:**
-  *  These ARM64 can be used on any Linux Distributions (32-bit/64-bit) for cross-compiling programs for any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Pi64 by @bamarni](https://github.com/bamarni/pi64))_.
-  * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
+  These ARM64 can be used on any Linux Distributions (32-bit/64-bit) for cross-compiling programs for any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only  _(such as [Raspbian Buster 64-bit OS](https://downloads.raspberrypi.org/raspios_arm64/images/raspios_arm64-2020-08-24/))_.
+
+  * **Stretch:** Generates programs for Raspbian Stretch 64-bit OS (a.k.a Debian Version 9) and any equivalent OS only.
+  * **Buster:** Generates programs for Raspbian Buster 64-bit OS (a.k.a Debian Version 10) and any equivalent OS only.
+  * [**➡️ Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
 
 ### D. Exclusive  Toolchains:
 
@@ -79,7 +85,7 @@ These toolchains are **Beta/Experimental** Toolchains which are built exclusivel
 * **D1. Raspberry Pi GCC Desktop Toolchains:**
   These toolchains can be used directly on **x86 & x86_64 [Raspberry Pi Desktop OS](https://www.raspberrypi.org/downloads/raspberry-pi-desktop/)** for compiling programs for it.
   * These toolchains support Buster Desktop OS only.  
-  * [**Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Desktop-Compiler:-Installation-Instructions)
+  * [**➡️ Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Desktop-Compiler:-Installation-Instructions)
 
 &nbsp;
 
