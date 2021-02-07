@@ -7,7 +7,16 @@
 These ARM toolchains can be used on any Linux Distributions (32-bit/64-bit) for cross-compiling programs for Raspberry Pi 32-bit OSes.
 
 * **Stretch:** Generates programs for Raspbian Stretch OS (Debian Version 9) and equivalent OS only.
+  * GCC core libraries version:
+    * Glibc version: 2.24
+    * Binutils version: 2.28
+    * GDB version: 9.2
+
 * **Buster:** Generates programs for Raspbian Buster OS (Debian Version 10) and equivalent OS only.
+   * GCC core libraries version:
+     * Glibc version: 2.28
+     * Binutils version: 2.31
+     * GDB version: 9.2
 
 &nbsp;
 
