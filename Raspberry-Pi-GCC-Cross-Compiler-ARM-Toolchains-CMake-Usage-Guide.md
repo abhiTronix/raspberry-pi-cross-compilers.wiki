@@ -2,7 +2,7 @@
   <img alt="Raspberry Pi Toolchains Logo" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/GCC.png">
 </h1>
 
-#  Raspberry Pi GCC Cross-Compiler ARM Toolchains CMake Usage Guide 
+#  Cross-Compiler CMake Usage Guide 
 
 
 CMake uses a toolchain of utilities to compile, link libraries and create archives, and other tasks to drive the build. The toolchain utilities available are determined by the languages enabled. In cross-compiling scenarios, a toolchain file may be specified with information about compiler and utility paths.
