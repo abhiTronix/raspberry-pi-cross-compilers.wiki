@@ -122,6 +122,23 @@ Run the following commands in Raspberry Pi terminal to install the required pack
 sudo apt install build-essential cmake unzip pkg-config gfortran
 ```
 
+### 8. Setup Important Symlinks:
+
+Also don't forget to setup Important Symlinks as follows: **(Important)**
+  
+ ```sh
+ sudo ln -sf -r /usr/include/arm-linux-gnueabihf/asm /usr/include
+ sudo ln -sf -r /usr/include/arm-linux-gnueabihf/gnu /usr/include
+ sudo ln -sf -r /usr/include/arm-linux-gnueabihf/bits /usr/include
+ sudo ln -sf -r /usr/include/arm-linux-gnueabihf/sys /usr/include
+ sudo ln -sf -r /usr/include/arm-linux-gnueabihf/openssl /usr/include
+ sudo ln -sf /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o
+ sudo ln -sf /usr/lib/arm-linux-gnueabihf/crt1.o /usr/lib/crt1.o
+ sudo ln -sf /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o
+```
+
+
+
 **Note:** Make sure to install additional packages based on software you cross-compiling with CMAKE.
 
 That's it for Raspberry Pi setup.
