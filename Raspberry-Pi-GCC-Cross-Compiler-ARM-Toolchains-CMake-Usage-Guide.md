@@ -2,12 +2,9 @@
   <img alt="Raspberry Pi Toolchains Logo" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/GCC.png">
 </h1>
 
-#  Cross-Compiler CMake Usage with rsynced Raspberry Pi Sysroot Guide 
+#  Cross-Compiler CMake Usage Guide with rsynced Raspberry Pi Sysroot 
 
-
-CMake uses a toolchain of utilities to compile, link libraries and create archives, and other tasks to drive the build. The toolchain utilities available are determined by the languages enabled. In cross-compiling scenarios, a toolchain file may be specified with information about compiler and utility paths.
-
-_This guide documents the complete steps to cross-compile a **Working Software Binaries (Hello-World CMAKE example in this case) with the help of CMake** for any Raspberry Pi variant/model available, using the Raspberry Pi Toolchains available with this project only._
+This guide documents the complete steps to cross-compile working Software Binaries (Hello-World CMAKE example in this case) with CMAKE for any Raspberry Pi variant/model available, by rsyncing its sysroot and using only the Raspberry Pi Toolchains available with this project.
 
 
 &nbsp;
