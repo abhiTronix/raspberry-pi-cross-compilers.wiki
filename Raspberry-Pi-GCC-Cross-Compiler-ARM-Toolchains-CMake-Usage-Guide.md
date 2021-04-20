@@ -290,7 +290,7 @@ int main() {
 }
 ```
 
-### 2. Create `toolchain.cmake` CMAKE File
+### 2. Create `pi.cmake` CMAKE File
 
 Let's create a typical cross-compiling toolchain that has content such as:
 
@@ -303,17 +303,41 @@ set(CMAKE_SYSTEM_PROCESSOR arm)
 set(tools <path to toolchain. for e.g ~/cmake-test/tools/cross-pi-gcc-8.3.0-0>) # warning change toolchain path here.
 set(rootfs_dir ~/cmake-test/rootfs)
 
-set(CMAKE_C_COMPILER ${tools}/bin/arm-linux-gnueabihf-gcc)
-set(CMAKE_CXX_COMPILER ${tools}/bin/arm-linux-gnueabihf-g++)
+set(CMAKE_FIND_ROOT_PATH ${rootfs_dir})
+set(CMAKE_SYSROOT ${rootfs_dir})
 
-set (CMAKE_FIND_ROOT_PATH ${rootfs_dir})
+set(CMAKE_LIBRARY_ARCHITECTURE arm-linux-gnueabihf)
+set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} -L${CMAKE_SYSROOT}/usr/lib/${CMAKE_LIBRARY_ARCHITECTURE}")
+
+## Compiler Binary 
+SET(BIN_PREFIX ${tools}/bin/arm-linux-gnueabihf)
+
+SET (CMAKE_C_COMPILER ${BIN_PREFIX}-gcc)
+SET (CMAKE_CXX_COMPILER ${BIN_PREFIX}-g++ )
+SET (CMAKE_LINKER ${BIN_PREFIX}-ld 
+            CACHE STRING "Set the cross-compiler tool LD" FORCE)
+SET (CMAKE_AR ${BIN_PREFIX}-ar 
+            CACHE STRING "Set the cross-compiler tool AR" FORCE)
+SET (CMAKE_NM {BIN_PREFIX}-nm 
+            CACHE STRING "Set the cross-compiler tool NM" FORCE)
+SET (CMAKE_OBJCOPY ${BIN_PREFIX}-objcopy 
+            CACHE STRING "Set the cross-compiler tool OBJCOPY" FORCE)
+SET (CMAKE_OBJDUMP ${BIN_PREFIX}-objdump 
+            CACHE STRING "Set the cross-compiler tool OBJDUMP" FORCE)
+SET (CMAKE_RANLIB ${BIN_PREFIX}-ranlib 
+            CACHE STRING "Set the cross-compiler tool RANLIB" FORCE)
+SET (CMAKE_STRIP {BIN_PREFIX}-strip 
+            CACHE STRING "Set the cross-compiler tool RANLIB" FORCE)
 
 set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
 set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
 set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
 
-set (CMAKE_C_COMPILER_WORKS 1)
-set (CMAKE_CXX_COMPILER_WORKS 1)
+
+set(CMAKE_VERBOSE_MAKEFILE ON)
+set(CMAKE_SYSTEM_NAME Linux)
+set(CMAKE_SYSTEM_VERSION 1)
+set(CMAKE_SYSTEM_PROCESSOR arm)
 ```
 
 ### 3. Create `CMakeList.txt` File
@@ -325,7 +349,7 @@ cmake_minimum_required(VERSION 3.10)
 project(cmake_test)
 set(CMAKE_VERBOSE_MAKEFILE ON)
 set(CMAKE_CXX_STANDARD 17)
-add_executable(cmake_test main.cpp)
+add_executable(cmake_test foo.cpp)
 include_directories(${rootfs_dir}/usr/include/arm-linux-gnueabihf)
 link_directories(${rootfs_dir}/usr/lib/arm-linux-gnueabihf)
 ```
@@ -344,7 +368,7 @@ cd ~/cmake-test/build
 Finally, Now we can configure our Hello-World CMAKE Project as follows:
 
 ```sh
-cmake -DCMAKE_BUILD_TYPE="Release" ..
+cmake -DCMAKE_TOOLCHAIN_FILE=~/cmake-test/pi.cmake  -DCMAKE_BUILD_TYPE=Debug ..
 ```
 
 ### 5. Finally Build Project
