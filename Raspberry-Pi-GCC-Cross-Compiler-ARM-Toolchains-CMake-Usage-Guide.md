@@ -287,7 +287,7 @@ int main() {
 }
 ```
 
-### 2. Create `pi.cmake` CMAKE File
+### 2. Create `PI.cmake` CMAKE File
 
 Let's create a typical cross-compiling toolchain that has content such as:
 
@@ -364,7 +364,7 @@ cd ~/cmake-test/build
 Finally, Now we can configure our Hello-World CMAKE Project as follows:
 
 ```sh
-cmake -DCMAKE_TOOLCHAIN_FILE=~/cmake-test/pi.cmake  -DCMAKE_BUILD_TYPE=Debug ..
+cmake -DCMAKE_TOOLCHAIN_FILE=~/cmake-test/PI.cmake  -DCMAKE_BUILD_TYPE=Debug ..
 ```
 
 ### 5. Finally Build Project
