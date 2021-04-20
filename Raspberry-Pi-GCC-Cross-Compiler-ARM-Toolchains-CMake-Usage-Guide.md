@@ -119,7 +119,7 @@ That's it. Now `rsync` should be setup to run with `sudo` if needed.
 Run the following commands in Raspberry Pi terminal to install the required packages:
 
 ```sh
-sudo apt install build-essential cmake unzip pkg-config gfortran
+sudo apt install build-essential cmake unzip pkg-config gfortran gcc g++ gperf flex texinfo gawk bison openssl pigz libncurses-dev autoconf automake tar figlet
 ```
 
 ### 8. Setup Important Symlinks:
