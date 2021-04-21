@@ -201,14 +201,14 @@ Copy URL from one of following Precompiled Compressed Base-Toolchain _(for maxim
 | **Raspberry Pi GCC 64-Bit Cross-Compiler Toolchains (Buster)** | any x64/x86 Linux machine | Buster **64-bit OS** (Debian Version 10) only | Stable/Production | [8.3.0][cc-buster64-830]|
 
 
-**Note:** You can also use the [latest cross-compiler binaries](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/) instead. But they are not tested.
+**Note:** You can also use the [latest cross-compiler binaries](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains) instead. But they are not tested.
 
 #### B. Download Binary
 
 After that, paste your copied URL and run the following command to download the Cross-compiler:
 
 ```sh
-wget <Copied Binary URL goes here> #for e.g. => wget https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%202%2C%203/cross-gcc-8.3.0-pi_2-3.tar.gz 
+wget <Copied Binary URL goes here> #for e.g. => wget https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/cross-gcc-8.3.0-pi_64.tar.gz
 ```
 
 #### C. Extract Binary:
@@ -297,7 +297,7 @@ set(CMAKE_SYSTEM_NAME Linux)
 set(CMAKE_SYSTEM_VERSION 1)
 set(CMAKE_SYSTEM_PROCESSOR arm)
 
-set(tools <path to toolchain. for e.g ~/cmake-test/tools/cross-pi-gcc-8.3.0-0>) # warning change toolchain path here.
+set(tools <path to toolchain. for e.g ~/cmake-test/tools/cross-pi-gcc-8.3.0-64>) # warning change toolchain path here.
 set(rootfs_dir ~/cmake-test/rootfs)
 
 set(CMAKE_FIND_ROOT_PATH ${rootfs_dir})
