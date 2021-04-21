@@ -2,9 +2,9 @@
   <img alt="Raspberry Pi Toolchains Logo" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/GCC.png">
 </h1>
 
-#  Cross-Compiler CMake Usage Guide with rsynced Raspberry Pi Sysroot 
+#  Cross-Compiler CMake Usage Guide with rsynced Raspberry Pi 32-bit Sysroot 
 
-This guide documents the complete steps to cross-compile working Software Binaries (Hello-World CMAKE example in this case) with CMAKE for any Raspberry Pi variant/model available, by rsyncing its sysroot and using only the Raspberry Pi Toolchains available with this project.
+This guide documents the complete steps to create rootfs/sysroot so that you can create a cross compile environment for any Raspberry Pi variant/model on Linux machine using `rsync` from the Raspberry Pi hardware you're already running. After that we will cross-compile a working Software Binaries _(Hello-World CMAKE example in this case)_ with CMAKE using only the Raspberry Pi GCC Toolchains available within this project.
 
 
 &nbsp;
