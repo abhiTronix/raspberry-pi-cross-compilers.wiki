@@ -240,17 +240,17 @@ To do this, enter the following commands one by one into your terminal _(change 
 
 ### 5. Fix symbolic links
 
-The files we copied in the previous step still have symbolic links pointing to the file system on the Raspberry Pi. We need to alter this so that they become relative links from the new rootfs directory on the host machine. We can do this with a python script by @riscv, which we can download as follows:
+The files we copied in the previous step still have symbolic links pointing to the file system on the Raspberry Pi. We need to alter this so that they become relative links from the new rootfs directory on the host machine. We can do this with a python script, which we can download as follows:
 
 ```sh
-wget https://raw.githubusercontent.com/riscv/riscv-poky/master/scripts/rootfs-relativelinks.py
+wget https://raw.githubusercontent.com/abhiTronix/rpi_rootfs/master/scripts/sysroot-relativelinks.py
 ```
 
 Once it is downloaded, you just need to make it executable and run it, using the following commands:
 
 ```sh
-sudo chmod +x rootfs-relativelinks.py
-./rootfs-relativelinks.py rootfs
+sudo chmod +x sysroot-relativelinks.py
+./sysroot-relativelinks.py rootfs
 ```
 
 &nbsp;
