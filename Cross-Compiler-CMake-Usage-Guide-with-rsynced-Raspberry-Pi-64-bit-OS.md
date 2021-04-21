@@ -19,7 +19,7 @@ This guide documents the complete steps to create rootfs/sysroot so that you can
 
 ### B. Software:
 - **Host:** Any Linux machine _(Linux Mint Tested)_
-- **Target:** [Any Raspberry Pi Linux 64-bit OS](https://downloads.raspberrypi.org/raspios_lite_arm64/images/raspios_lite_arm64-2021-04-09/)  _Tested raspios_lite_arm64-2021-04-09_
+- **Target:** [Any Raspberry Pi Linux 64-bit OS](https://downloads.raspberrypi.org/raspios_lite_arm64/images/raspios_lite_arm64-2021-04-09/)  _(Tested raspios_lite_arm64-2021-04-09)_
 
 ### C. Others:
 
