@@ -11,6 +11,7 @@
 
 ### Advanced/Other Topics
 * [**CMAKE Usage Guide with Pi**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Raspberry-Pi-GCC-Cross-Compiler-ARM-Toolchains-CMake-Usage-Guide#raspberry-pi-gcc-cross-compiler-arm-toolchains-cmake-usage-guide) <img src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/new.gif" />
+  * [**For 32-bit Raspberry Pi OS**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-rsynced-Raspberry-Pi-32-bit-OS#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pi-32-bit-os)
 * [**Cross-Compiling Latest QT Framework**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/blob/master/QT_build_instructions.md) <img src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/new.gif" />
 * [**Build-Scripts: Do it yourself**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/tree/master/build-scripts)
 * [**64-Bit Toolchains supported Raspberry Pi Models**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture)
