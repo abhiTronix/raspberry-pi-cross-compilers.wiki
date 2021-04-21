@@ -159,7 +159,7 @@ sudo apt update
 sudo apt dist-upgrade
 sudo apt install build-essential cmake unzip gfortran
 sudo apt install gcc git bison python gperf pkg-config gdb-multiarch wget rsync
-sudo apt install gcc g++ gperf flex texinfo gawk bison openssl pigz libncurses-dev autoconf automake tar figlet
+sudo apt install g++ gperf flex texinfo gawk bison openssl pigz libncurses-dev autoconf automake tar figlet
 ```
 
 ### 2. Setting up the directory structure
