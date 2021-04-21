@@ -1,0 +1,286 @@
+<h1 align="center">
+  <img alt="Raspberry Pi Toolchains Logo" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/GCC.png">
+</h1>
+
+#  Cross-Compiler CMake Usage Guide with Raspbian 32-bit Image
+
+This guide documents the complete steps to create rootfs/sysroot so that you can create a cross compile environment for any Raspberry Pi on a Linux machine using only a Raspbian OS 32-bit image file. After that we will cross-compile a working Software Binaries (Hello-World CMAKE example in this case) with CMAKE using only the Raspberry Pi GCC Toolchains available within our project.
+
+
+**:bulb: This guide is suitable if you don't own a Raspberry Pi hardware yet.**
+
+
+:warning: These instruction are only meant for 32-bit Raspbian OS images only.
+
+
+&nbsp;
+
+&nbsp;
+
+## Prerequites:
+
+### A. Hardware:
+- Any x86/x86_64 AMD/Intel machine
+
+### B. Software:
+- **Host:** Any Linux machine _(Linux Mint Tested)_
+- **Target:** [Any Raspbian 32-bit OS image](https://www.raspberrypi.org/software/operating-systems/) _(Raspbian Buster lite tested)_
+
+### C. Others:
+
+- A cup of coffee :coffee:.
+
+&nbsp;
+
+## Steps for Host Machine (PC/Laptop)
+
+Let's go through all the commands for our Host Machine, i.e. PC/Laptop, where you going to build sysroot and cross-compile software binaries _(Hello world application in this case)_ for your Raspberry Pi.
+
+### 1. Update the Host Machine
+
+First of all, Run the following commands to update your system and install important dependancies:
+
+```sh
+sudo apt update
+sudo apt dist-upgrade
+sudo apt install build-essential cmake unzip gfortran
+sudo apt install gcc git bison python gperf pkg-config gdb-multiarch wget qemu-user-static rsync
+sudo apt install gcc g++ gperf flex texinfo gawk bison openssl pigz libncurses-dev autoconf automake tar figlet
+```
+
+&nbsp;
+
+
+### 2. Setting up the directory structure
+
+You can use these following commands to create "cmake-test" to use as workspace for the project:
+
+```sh
+sudo mkdir ~/cmake-test
+sudo mkdir ~/cmake-test/tools
+sudo mkdir ~/cmake-test/build
+sudo chown -R 1000:1000 ~/cmake-test
+cd ~/cmake-test
+```
+
+**Note:** Ensure the last command should have changed your current directory to `~/cmake-test`. If not, run the last line again to make sure you are inside it, as the next steps assume you're running your commands from this directory.
+
+
+&nbsp;
+
+
+### 3. Building Sysroot from Raspbian Image
+
+First, make sure you're in cmake-test folder as needed for the next sections:
+
+```sh
+cd ~/cmake-test
+```
+
+:warning: **Warning: You need active internet connection to update packages while building images.**
+
+#### A: Clone and `cd` into Dedicated GitHub Repository:
+
+```sh
+git clone https://github.com/abhiTronix/rpi_rootfs.git && cd rpi_rootfs
+```
+
+#### B: Download and Extract Raspbian Lite 32-bit Buster image file:
+
+:bulb: **Note:** These instruction also work for 32-bit Stretch images.
+
+:bulb: **Note:** Always use the latest image for build sysroot. Download latest Raspbian-lite images from [here](https://downloads.raspberrypi.org/raspios_lite_armhf/images/)
+
+```sh
+curl -O https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2021-03-25/2021-03-04-raspios-buster-armhf-lite.zip
+unzip 2021-03-04-raspios-buster-armhf-lite.zip
+```
+
+#### C: Build rootfs/sysroot with Raspbian Lite 32-bit Buster image file
+
+:bulb: **Note:**  These instruction also work for 32-bit Stretch images.
+
+:bulb: **Tip:** Use `./build_rootfs.sh clean` if anything goes wrong.
+
+```sh
+sudo chmod +x ./build_rootfs.sh
+
+# To build rootfs
+./build_rootfs.sh create ./2021-MM-DD-raspios-buster-armhf.img
+```
+
+If you have followed above instructions carefully then, built rootfs will exist in `~/cmake-test/rpi_rootfs/rootfs` directory.
+
+
+**:warning: DO NOT move or copy `rootfs` directory to somewhere else otherwise rootfs files will throw errors.**
+
+&nbsp;
+
+
+### 4. Download & Extract the Precompiled Cross-Compiler
+
+
+Now, Let's first change into `tools` directory for downloading our Precompiled Cross-compiler with the following command:
+
+```sh
+cd ~/cmake-test/tools
+```
+**Note:** Ensure the last command should have changed your current directory to `~/cmake-test/tools` now. If not, run it again.
+
+#### A. Copy Binary URL:
+
+Copy URL from one of following Precompiled Compressed Base-Toolchain _(for maximum compatability)_ based on your Raspberry Pi Variant and OS you installed on it, from below:
+
+| Raspberry Pi Board | Stretch(32-bit) OS | Buster(32-bit) OS |
+| ---------- | :--------: | :------: |
+| Raspberry Pi - *Zero/W/WH & 1 Model A/B/A+/B+* | [6.3.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Stretch/GCC%206.3.0/Raspberry%20Pi%201%2C%20Zero/cross-gcc-6.3.0-pi_0-1.tar.gz) | [8.3.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%201%2C%20Zero/cross-gcc-8.3.0-pi_0-1.tar.gz) |
+| Raspberry Pi - *2 & 3 Model A/B* | [6.3.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Stretch/GCC%206.3.0/Raspberry%20Pi%202%2C%203/cross-gcc-6.3.0-pi_2-3.tar.gz) | [8.3.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%202%2C%203/cross-gcc-8.3.0-pi_2-3.tar.gz) |
+| Raspberry Pi - *3 & 4 Model A+/B+ & Compute 3/3-lite/3+* | [6.3.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Stretch/GCC%206.3.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204/cross-gcc-6.3.0-pi_3%2B.tar.gz) | [8.3.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204/cross-gcc-8.3.0-pi_3%2B.tar.gz) |
+
+**Note:** You can also use the [latest cross-compiler binaries](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/) instead. But they are not tested.
+
+#### B. Download Binary
+
+After that, paste your copied URL and run the following command to download the Cross-compiler:
+
+```sh
+wget <Copied Binary URL goes here> #for e.g. => wget https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%202%2C%203/cross-gcc-8.3.0-pi_2-3.tar.gz 
+```
+
+#### C. Extract Binary:
+
+Once it is downloaded, we can extract it using the following command:
+
+```sh
+tar xf cross-gcc-*.tar.gz
+```
+
+&nbsp;
+
+
+## Build Dummy Hello-World Project
+
+First, let's move back into the cmake-test folder as needed for the next sections:
+
+```sh
+cd ~/cmake-test
+```
+
+Now we need to create suitable files for our CMAKE project.
+
+
+### 1. Create C++ `main.cpp` file:
+
+Let’s try to compile and run a C++17 code that uses an if block with init-statement (the example is a bit simple, but will show you how to compile C++17 programs):
+
+```cpp
+#include <iostream>
+
+int main() {
+  // if block with init-statement:
+  if (int a = 5; a < 8) {
+    std::cout << "Local variable a is < 8\n";
+  } else {
+    std::cout << "Local variable a is >= 8\n";
+  }
+  return 0;
+}
+```
+
+### 2. Create `PI.cmake` CMAKE File
+
+Let's create a typical cross-compiling toolchain that has content such as:
+
+```cmake
+set(CMAKE_VERBOSE_MAKEFILE ON)
+set(CMAKE_SYSTEM_NAME Linux)
+set(CMAKE_SYSTEM_VERSION 1)
+set(CMAKE_SYSTEM_PROCESSOR arm)
+
+set(tools <path to toolchain. for e.g ~/cmake-test/tools/cross-pi-gcc-8.3.0-0>) # warning change toolchain path here.
+set(rootfs_dir ~/cmake-test/rpi_rootfs/rootfs) # warning make sure rootfs exist at this path
+
+set(CMAKE_FIND_ROOT_PATH ${rootfs_dir})
+set(CMAKE_SYSROOT ${rootfs_dir})
+
+set(CMAKE_LIBRARY_ARCHITECTURE arm-linux-gnueabihf)
+set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} -L${CMAKE_SYSROOT}/usr/lib/${CMAKE_LIBRARY_ARCHITECTURE}")
+
+## Compiler Binary 
+SET(BIN_PREFIX ${tools}/bin/arm-linux-gnueabihf)
+
+SET (CMAKE_C_COMPILER ${BIN_PREFIX}-gcc)
+SET (CMAKE_CXX_COMPILER ${BIN_PREFIX}-g++ )
+SET (CMAKE_LINKER ${BIN_PREFIX}-ld 
+            CACHE STRING "Set the cross-compiler tool LD" FORCE)
+SET (CMAKE_AR ${BIN_PREFIX}-ar 
+            CACHE STRING "Set the cross-compiler tool AR" FORCE)
+SET (CMAKE_NM {BIN_PREFIX}-nm 
+            CACHE STRING "Set the cross-compiler tool NM" FORCE)
+SET (CMAKE_OBJCOPY ${BIN_PREFIX}-objcopy 
+            CACHE STRING "Set the cross-compiler tool OBJCOPY" FORCE)
+SET (CMAKE_OBJDUMP ${BIN_PREFIX}-objdump 
+            CACHE STRING "Set the cross-compiler tool OBJDUMP" FORCE)
+SET (CMAKE_RANLIB ${BIN_PREFIX}-ranlib 
+            CACHE STRING "Set the cross-compiler tool RANLIB" FORCE)
+SET (CMAKE_STRIP {BIN_PREFIX}-strip 
+            CACHE STRING "Set the cross-compiler tool RANLIB" FORCE)
+
+set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
+set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
+
+set(CMAKE_VERBOSE_MAKEFILE ON)
+set(CMAKE_SYSTEM_NAME Linux)
+set(CMAKE_SYSTEM_VERSION 1)
+set(CMAKE_SYSTEM_PROCESSOR arm)
+```
+
+### 3. Create `CMakeList.txt` File
+
+Finally create a suitable CMakeList.txt file:
+
+```txt
+cmake_minimum_required(VERSION 3.10)
+project(cmake_test)
+set(CMAKE_VERBOSE_MAKEFILE ON)
+set(CMAKE_CXX_STANDARD 17)
+add_executable(cmake_test foo.cpp)
+include_directories(${rootfs_dir}/usr/include/arm-linux-gnueabihf)
+link_directories(${rootfs_dir}/usr/lib/arm-linux-gnueabihf)
+```
+
+### 4. Configure CMAKE Project
+
+Let's move into the build directory for further steps, as we don't want to build within that source directory as its crowded, so we will access it from within this this directory:
+
+```sh
+cd ~/cmake-test/build
+```
+
+**Important:** Ensure you are still in the `~/cmake-test/build` directory.
+
+
+Finally, Now we can configure our Hello-World CMAKE Project as follows:
+
+```sh
+cmake -DCMAKE_TOOLCHAIN_FILE=~/cmake-test/PI.cmake  -DCMAKE_BUILD_TYPE=Debug ..
+```
+
+### 5. Finally Build Project
+
+Our build has been configured now, and it is time to actually build the source files, and run the following command:
+
+```sh
+make -j$(nproc)
+```
+
+**Note:** `-j$(nproc)` option indicates that the job should be spread into mutliple threads and run in parallel on available cores.
+
+
+and your compiled files will be available at `~/cmake-test/build`.
+
+
+&nbsp;
+
+&nbsp;
