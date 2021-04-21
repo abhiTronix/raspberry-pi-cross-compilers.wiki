@@ -106,7 +106,7 @@ unzip 2021-03-04-raspios-buster-armhf-lite.zip
 sudo chmod +x ./build_rootfs.sh
 
 # To build rootfs
-./build_rootfs.sh create ./2021-MM-DD-raspios-buster-armhf.img
+./build_rootfs.sh create ./2021-03-04-raspios-buster-armhf-lite.img
 ```
 
 If you have followed above instructions carefully then, built rootfs will exist in `~/cmake-test/rpi_rootfs/rootfs` directory.
