@@ -191,13 +191,16 @@ int main() {
 
 Let's create a typical cross-compiling toolchain that has content such as:
 
+
+**:warning: Remember to Change Toolchain absolute path in following CMAKE file.**
+
 ```cmake
 set(CMAKE_VERBOSE_MAKEFILE ON)
 set(CMAKE_SYSTEM_NAME Linux)
 set(CMAKE_SYSTEM_VERSION 1)
 set(CMAKE_SYSTEM_PROCESSOR arm)
 
-set(tools <path to toolchain. for e.g ~/cmake-test/tools/cross-pi-gcc-8.3.0-0>) # warning change toolchain path here.
+set(tools <absolute path to toolchain. for e.g ~/cmake-test/tools/cross-pi-gcc-8.3.0-0>) # warning change toolchain path here.
 set(rootfs_dir ~/cmake-test/rpi_rootfs/rootfs) # warning make sure rootfs exist at this path
 
 set(CMAKE_FIND_ROOT_PATH ${rootfs_dir})
