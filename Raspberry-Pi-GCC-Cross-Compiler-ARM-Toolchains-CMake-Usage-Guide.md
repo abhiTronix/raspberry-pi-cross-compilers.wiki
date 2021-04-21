@@ -11,11 +11,11 @@ This guide documents the complete steps to create rootfs/sysroot so that you can
 ## Get Started
 Choose the appropriate instructions for OS installed on your target Raspberry Pi to get started: 
 
-
-### [Instructions for 32-bit `armv6/armv7l` Raspberry Pi OS]()
+### [Instructions for 32-bit `armv6/armv7l` Raspberry Pi OS](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-rsynced-Raspberry-Pi-32-bit-OS#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pi-32-bit-os)
 
 ### [Instructions for 64-bit `aarch64/armv8` Raspberry Pi OS]()
 
 &nbsp;
 
 
+&nbsp;
