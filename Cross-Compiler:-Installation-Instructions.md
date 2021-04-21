@@ -136,7 +136,9 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
 ## D. Advanced Information
 
-* [**Cross Compiler CMake Usage Guide**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Raspberry-Pi-GCC-Cross-Compiler-ARM-Toolchains-CMake-Usage-Guide#cross-compiler-cmake-usage-guide)
+* [**Cross Compiler CMake Usage Guide for 32-bit Raspberry Pi OSes**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-rsynced-Raspberry-Pi-32-bit-OS#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pi-32-bit-os)
+
+* [**Cross Compiler CMake Usage Guide with Raspbian Images**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Raspberry-Pi-GCC-Cross-Compiler-ARM-Toolchains-CMake-Usage-Guide#cross-compiler-cmake-usage-guide)
 
 * [**Step-by-Step Instructions for Cross-Compiling Latest QT Framework for Raspberry Pi**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/blob/master/QT_build_instructions.md).
 
