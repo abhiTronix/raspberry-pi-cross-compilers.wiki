@@ -300,7 +300,7 @@ Let's create a typical cross-compiling toolchain that has content such as:
 set(CMAKE_VERBOSE_MAKEFILE ON)
 set(CMAKE_SYSTEM_NAME Linux)
 set(CMAKE_SYSTEM_VERSION 1)
-set(CMAKE_SYSTEM_PROCESSOR arm)
+set(CMAKE_SYSTEM_PROCESSOR aarch64)
 
 set(tools <path to toolchain. for e.g ~/cmake-test/tools/cross-pi-gcc-8.3.0-64>) # warning change toolchain path here.
 set(rootfs_dir ~/cmake-test/rootfs)
@@ -334,11 +334,6 @@ SET (CMAKE_STRIP {BIN_PREFIX}-strip
 set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
 set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
 set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
-
-set(CMAKE_VERBOSE_MAKEFILE ON)
-set(CMAKE_SYSTEM_NAME Linux)
-set(CMAKE_SYSTEM_VERSION 1)
-set(CMAKE_SYSTEM_PROCESSOR arm)
 ```
 
 ### 3. Create `CMakeList.txt` File
