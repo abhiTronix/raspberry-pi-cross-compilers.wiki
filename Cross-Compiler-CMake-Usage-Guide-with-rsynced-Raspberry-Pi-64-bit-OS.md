@@ -348,8 +348,6 @@ project(cmake_test)
 set(CMAKE_VERBOSE_MAKEFILE ON)
 set(CMAKE_CXX_STANDARD 17)
 add_executable(cmake_test foo.cpp)
-include_directories(${rootfs_dir}/usr/include/aarch64-linux-gnu)
-link_directories(${rootfs_dir}/usr/lib/aarch64-linux-gnu)
 ```
 
 ### 4. Configure CMAKE Project
