@@ -21,7 +21,7 @@ This project provides the latest, automated, CI maintained, precompiled Raspberr
   - [D. Exclusive Toolchains](#d-exclusive--toolchains)
 - **Advanced Topics 🧬**
   - **CMAKE Usage: ⚙️**
-    - [CMAKE Usage with rsynced sysroot](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Raspberry-Pi-GCC-Cross-Compiler-ARM-Toolchains-CMake-Usage-Guide#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pis-sysroot)
+    - [CMAKE usage with rsynced sysroot](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Raspberry-Pi-GCC-Cross-Compiler-ARM-Toolchains-CMake-Usage-Guide#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pis-sysroot)
       - [For 32-bit Pi OS](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-rsynced-Raspberry-Pi-32-bit-OS#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pi-32-bit-os)
       - [For 64-bit Pi OS](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-rsynced-Raspberry-Pi-64-bit-OS#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pi-64-bit-os)
     - [CMAKE usage with Pi OS Image(32-bit only)](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-Raspbian-32-bit-Image#cross-compiler-cmake-usage-guide-with-raspbian-32-bit-image)
