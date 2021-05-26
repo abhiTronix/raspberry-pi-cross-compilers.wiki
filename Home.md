@@ -20,7 +20,7 @@ This project provides the latest, automated, CI maintained, precompiled Raspberr
     - [C2. Raspberry Pi GCC 64-Bit Cross-Compiler Toolchains](#c2-raspberry-pi-gcc-64-bit-cross-compiler-toolchains)
   - [D. Exclusive Toolchains](#d-exclusive--toolchains)
 - **Advanced Topics 💣**
-  - CMAKE Usage:
+  - **CMAKE Usage:**
     - [CMAKE Usage with rsynced sysroot](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Raspberry-Pi-GCC-Cross-Compiler-ARM-Toolchains-CMake-Usage-Guide)
       - [For 32-bit Pi OS](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-rsynced-Raspberry-Pi-32-bit-OS)
       - [For 64-bit Pi OS](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-rsynced-Raspberry-Pi-64-bit-OS)
