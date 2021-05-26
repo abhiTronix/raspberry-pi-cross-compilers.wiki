@@ -20,12 +20,12 @@ This project provides the latest, automated, CI maintained, precompiled Raspberr
     - [C2. Raspberry Pi GCC 64-Bit Cross-Compiler Toolchains](#c2-raspberry-pi-gcc-64-bit-cross-compiler-toolchains)
   - [D. Exclusive Toolchains](#d-exclusive--toolchains)
 - **Advanced Topics 🧬**
-  - **CMAKE Usage: ⚙️**
+  - **CMAKE Usage: ⚙️**<img src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/new.gif" />
     - [CMAKE usage with rsynced sysroot](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Raspberry-Pi-GCC-Cross-Compiler-ARM-Toolchains-CMake-Usage-Guide#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pis-sysroot)
       - [For 32-bit Pi OS](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-rsynced-Raspberry-Pi-32-bit-OS#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pi-32-bit-os)
       - [For 64-bit Pi OS](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-rsynced-Raspberry-Pi-64-bit-OS#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pi-64-bit-os)
     - [CMAKE usage with Pi OS Image(32-bit only)](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-Raspbian-32-bit-Image#cross-compiler-cmake-usage-guide-with-raspbian-32-bit-image)
-  - [Cross-Compiling Latest QT Framework ⚒](https://github.com/abhiTronix/raspberry-pi-cross-compilers/blob/master/QT_build_instructions.md)
+  - [Cross-Compiling Latest QT Framework ⚒](https://github.com/abhiTronix/raspberry-pi-cross-compilers/blob/master/QT_build_instructions.md)<img src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/new.gif" />
   - [Build Scripts 📜](https://github.com/abhiTronix/raspberry-pi-cross-compilers/tree/master/build-scripts)
 
 &nbsp;
