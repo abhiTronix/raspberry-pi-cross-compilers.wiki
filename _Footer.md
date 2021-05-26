@@ -2,9 +2,9 @@
 
 **If these binaries helped you big time, please consider supporting it. Thank you.**
 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg?logo=paypal&style=for-the-badge)](https://paypal.me/AbhiTronix)
-
 [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/W7W8WTYO)
+
+<a href="https://liberapay.com/abhiTronix/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
 
 _**Also, don't forget to share your [**views**](https://sourceforge.net/projects/raspberry-pi-cross-compilers/reviews) & drop a :star:**_
 
