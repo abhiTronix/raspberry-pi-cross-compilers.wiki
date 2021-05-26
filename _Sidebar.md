@@ -13,7 +13,7 @@
 * [**Desktop GCC x86 & x86_64 Toolchains Guide**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Desktop-Compiler:-Installation-Instructions)
 
 ### Advanced Topics for Devs
-* [**CMAKE Usage Guide with rsynced sysroot**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Raspberry-Pi-GCC-Cross-Compiler-ARM-Toolchains-CMake-Usage-Guide#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pis-sysroot)
+* [**CMAKE Usage with rsynced sysroot**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Raspberry-Pi-GCC-Cross-Compiler-ARM-Toolchains-CMake-Usage-Guide#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pis-sysroot)
   * [**For 32-bit Pi OS**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-rsynced-Raspberry-Pi-32-bit-OS#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pi-32-bit-os)
   * [**For 64-bit Pi OS**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-rsynced-Raspberry-Pi-64-bit-OS#cross-compiler-cmake-usage-guide-with-rsynced-raspberry-pi-64-bit-os)
 * [**CMAKE Usage with Pi OS image**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler-CMake-Usage-Guide-with-Raspbian-32-bit-Image#cross-compiler-cmake-usage-guide-with-raspbian-32-bit-image) 
