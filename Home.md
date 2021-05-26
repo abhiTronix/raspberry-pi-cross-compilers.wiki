@@ -1,7 +1,8 @@
 <h1 align="center">
-  <img alt="Raspberry Pi Toolchains Logo" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/GCC.png">
+  <img alt="Raspberry Pi Toolchains Logo" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/GCC.png" width="80%">
 </h1>
 
+&nbsp;
 
 # Raspberry Pi GCC Toolchains Docs
 
