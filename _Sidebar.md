@@ -1,4 +1,7 @@
 ## [Home 🏠](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki#raspberry-pi-pre-built-gcc-toolchains-docs)
+
+<a href="https://liberapay.com/abhiTronix/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
+
 ### Toolchains Binaries Setup Guide
 * [**Native-Compiler ARM Toolchains Guide**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
 * [**Cross-Compiler ARM Toolchains Guide**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
