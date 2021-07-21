@@ -134,7 +134,7 @@ Also don't forget to setup Important Symlinks as follows: **(Important)**
  sudo ln -sf /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o
 ```
 
-
+**:warning: IMPORTANT:** Double check symlinks are created otherwise you'll see errors while compiling.
 
 **Note:** Make sure to install additional packages based on software you cross-compiling with CMAKE.
 
