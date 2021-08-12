@@ -275,6 +275,8 @@ Let’s try to compile and run a C++17 code that uses an if block with init-stat
 
 ```cpp
 #include <iostream>
+#include <string>
+using namespace std;
 
 int main() {
   // if block with init-statement:
@@ -372,7 +374,7 @@ Our build has been configured now, and it is time to actually build the source f
 make -j$(nproc)
 ```
 
-**Note:** `-j$(nproc)` option indicates that the job should be spread into mutliple threads and run in parallel on available cores.
+**Note:** `-j$(nproc)` option indicates that the job should be spread into multiple threads and run in parallel on available cores.
 
 
 and your compiled files will be available at `~/cmake-test/build`.
