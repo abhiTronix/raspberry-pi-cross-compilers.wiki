@@ -200,7 +200,7 @@ set(CMAKE_SYSTEM_NAME Linux)
 set(CMAKE_SYSTEM_VERSION 1)
 set(CMAKE_SYSTEM_PROCESSOR arm)
 
-set(tools <absolute path to toolchain. for e.g ~/cmake-test/tools/cross-pi-gcc-8.3.0-0>) # warning change toolchain path here.
+set(tools <absolute path to toolchain. for e.g $ENV{HOME}/cmake-test/tools/cross-pi-gcc-8.3.0-0>) # warning change toolchain path here.
 set(rootfs_dir ~/cmake-test/rpi_rootfs/rootfs) # warning make sure rootfs exist at this path
 
 set(CMAKE_FIND_ROOT_PATH ${rootfs_dir})
@@ -236,16 +236,16 @@ set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
 set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
 ```
 
-### 3. Create `CMakeList.txt` File
+### 3. Create `CMakeLists.txt` File
 
-Finally create a suitable CMakeList.txt file:
+Finally create a suitable CMakeLists.txt file:
 
 ```txt
 cmake_minimum_required(VERSION 3.10)
 project(cmake_test)
 set(CMAKE_VERBOSE_MAKEFILE ON)
 set(CMAKE_CXX_STANDARD 17)
-add_executable(cmake_test foo.cpp)
+add_executable(cmake_test main.cpp)
 ```
 
 ### 4. Configure CMAKE Project
