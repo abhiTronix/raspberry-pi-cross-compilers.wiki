@@ -337,16 +337,16 @@ set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
 set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
 ```
 
-### 3. Create `CMakeList.txt` File
+### 3. Create `CMakeLists.txt` File
 
-Finally create a suitable CMakeList.txt file:
+Finally create a suitable CMakeLists.txt file:
 
 ```txt
 cmake_minimum_required(VERSION 3.10)
 project(cmake_test)
 set(CMAKE_VERBOSE_MAKEFILE ON)
 set(CMAKE_CXX_STANDARD 17)
-add_executable(cmake_test foo.cpp)
+add_executable(cmake_test main.cpp)
 ```
 
 ### 4. Configure CMAKE Project
