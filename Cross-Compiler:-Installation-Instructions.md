@@ -6,6 +6,10 @@
 
 These ARM toolchains can be used on any Linux Distributions (32-bit/64-bit) for cross-compiling programs for Raspberry Pi 32-bit OSes.
 
+
+| 💡  **Note:** Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯 | 
+| ----------- |
+
 * **Stretch:** Generates programs for Raspbian Stretch OS (Debian Version 9) and equivalent OS only.
   * GCC core libraries version:
     * Glibc version: 2.24
@@ -27,6 +31,8 @@ These ARM toolchains can be used on any Linux Distributions (32-bit/64-bit) for 
 * _These instructions are exclusively for GCC version 9.2.0 but will work with any compiler version available with this project._
 
 * _**These instructions are Linux-machines specific only.**_
+
+   💡  **Note:** Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯 
 
 ---
 
