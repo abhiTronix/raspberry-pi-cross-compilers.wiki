@@ -303,7 +303,7 @@ set(CMAKE_SYSTEM_VERSION 1)
 set(CMAKE_SYSTEM_PROCESSOR aarch64)
 
 set(tools <path to toolchain. for e.g $ENV{HOME}/cmake-test/tools/cross-pi-gcc-8.3.0-64>) # warning change toolchain path here.
-set(rootfs_dir ~/cmake-test/rootfs)
+set(rootfs_dir $ENV{HOME}/cmake-test/rootfs)
 
 set(CMAKE_FIND_ROOT_PATH ${rootfs_dir})
 set(CMAKE_SYSROOT ${rootfs_dir})
