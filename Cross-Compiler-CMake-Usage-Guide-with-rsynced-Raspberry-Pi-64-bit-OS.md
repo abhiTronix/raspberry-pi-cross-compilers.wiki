@@ -18,7 +18,7 @@ This guide documents the complete steps to create rootfs/sysroot so that you can
 
 &nbsp;
 
-## Prerequites:
+## Prerequisites:
 
 ### A. Hardware:
 - **Host [PC/Laptop]:** Any x86/x86_64 AMD/Intel machine
