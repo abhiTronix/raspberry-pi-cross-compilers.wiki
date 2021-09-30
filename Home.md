@@ -8,6 +8,11 @@
 
 This project provides the latest, automated, CI maintained, precompiled Raspberry Pi CPU optimized GCC Cross & Native (ARM & ARM64) Compressed Standalone Toolchains & Build-Scripts, that is fastest to setup and saves you tons of time and thereby helps you to get quickly started with software development with Pi.
 
+
+
+| 💡  Note: These toolchains works out-of-the-box on any Linnux distro via WSL2 on Windows Machines. 💯 | 
+| ----------- |
+
 &nbsp;
 
 ## Table of content
