@@ -7,6 +7,9 @@
 This guide documents the complete steps to create rootfs/sysroot so that you can create a cross compile environment for any Raspberry Pi(running 32-bit OS) on a Linux machine using `rsync` from the Raspberry Pi hardware you're already running. After that we will cross-compile a working Software Binaries _(Hello-World CMAKE example in this case)_ with CMAKE using only the Raspberry Pi GCC Toolchains available within our project.
 
 
+| 💡  **Note:** Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯 | 
+| ----------- |
+
 &nbsp;
 
 &nbsp;
@@ -18,7 +21,7 @@ This guide documents the complete steps to create rootfs/sysroot so that you can
 - **Target [Raspberry Pi]:** Raspberry Pi any variant/module
 
 ### B. Software:
-- **Host:** Any Linux machine _(Linux Mint Tested)_
+- **Host:** Any Linux machine _(💡 Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯)_
 - **Target:** [Any Raspberry Pi Linux 32-bit OS](https://www.raspberrypi.org/software/operating-systems/) _(Raspbian Buster Tested)_
 
 ### C. Others:
