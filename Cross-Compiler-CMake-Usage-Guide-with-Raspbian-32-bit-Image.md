@@ -7,8 +7,6 @@
 This guide documents the complete steps to create rootfs/sysroot so that you can create a cross compile environment for any Raspberry Pi on a Linux machine using only a Raspbian OS 32-bit image file. After that we will cross-compile a working Software Binaries (Hello-World CMAKE example in this case) with CMAKE using only the Raspberry Pi GCC Toolchains available within our project.
 
 
-**:bulb: **
-
 | 👀  This guide is suitable if you don't own a Raspberry Pi hardware yet. | 
 | ----------- |
 
@@ -28,7 +26,7 @@ This guide documents the complete steps to create rootfs/sysroot so that you can
 - Any x86/x86_64 AMD/Intel machine
 
 ### B. Software:
-- **Host:** Any Linux machine _(Linux Mint Tested)_
+- **Host:** Any Linux machine _(💡 Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯)_
 - **Target:** [Any Raspbian 32-bit OS image](https://www.raspberrypi.org/software/operating-systems/) _(Raspbian Buster lite tested)_
 
 ### C. Others:
