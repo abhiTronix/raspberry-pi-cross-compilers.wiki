@@ -10,7 +10,7 @@ This project provides the latest, automated, CI maintained, precompiled Raspberr
 
 
 
-| 💡  Note: These toolchains works out-of-the-box on any Linnux distro via WSL2 on Windows Machines. 💯 | 
+| 💡  Note: These toolchains works out-of-the-box on any Linux distro via WSL2 on Windows 10 Machines. 💯 | 
 | ----------- |
 
 &nbsp;
