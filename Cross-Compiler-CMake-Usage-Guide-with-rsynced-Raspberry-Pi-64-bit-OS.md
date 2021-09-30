@@ -25,7 +25,7 @@ This guide documents the complete steps to create rootfs/sysroot so that you can
 - **Target [Raspberry Pi]:** Raspberry Pi any variant/module
 
 ### B. Software:
-- **Host:** Any Linux machine _(Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯)_
+- **Host:** Any Linux machine _(💡 Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯)_
 - **Target:** [Any Raspberry Pi Linux 64-bit OS](https://downloads.raspberrypi.org/raspios_lite_arm64/images/raspios_lite_arm64-2021-04-09/)  _(Tested raspios_lite_arm64-2021-04-09)_
 
 ### C. Others:
