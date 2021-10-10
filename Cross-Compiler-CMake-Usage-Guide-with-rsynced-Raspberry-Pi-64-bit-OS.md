@@ -126,19 +126,26 @@ Run the following commands in Raspberry Pi terminal to install the required pack
 sudo apt install build-essential cmake unzip pkg-config gfortran gcc g++ gperf flex texinfo gawk bison openssl pigz libncurses-dev autoconf automake tar figlet
 ```
 
-### 8. Setup Important Symlinks:
+### 8. Setup Important Symlinks as follows: *(Important)*
 
-Also don't forget to setup Important Symlinks as follows: **(Important)**
-  
- ```sh
- sudo ln -sf -r /usr/include/aarch64-linux-gnu/asm /usr/include
- sudo ln -sf -r /usr/include/aarch64-linux-gnu/gnu /usr/include
- sudo ln -sf -r /usr/include/aarch64-linux-gnu/bits /usr/include
- sudo ln -sf -r /usr/include/aarch64-linux-gnu/sys /usr/include
- sudo ln -sf -r /usr/include/aarch64-linux-gnu/openssl /usr/include
- sudo ln -sf /usr/lib/aarch64-linux-gnu/crtn.o /usr/lib/crtn.o
- sudo ln -sf /usr/lib/aarch64-linux-gnu/crt1.o /usr/lib/crt1.o
- sudo ln -sf /usr/lib/aarch64-linux-gnu/crti.o /usr/lib/crti.o
+Our toolchains requires few additional symbolic links to work properly. Therefore, to create all required symbolic link reliably, we need to download `SSymlinker` bash script as follows:
+
+```sh
+wget https://raw.githubusercontent.com/abhiTronix/raspberry-pi-cross-compilers/master/utils/SSymlinker
+```
+
+Once it is downloaded, you just need to make it executable, and then run it for each path manually using the following commands:
+
+```sh
+sudo chmod +x SSymlinker
+./SSymlinker -s /usr/include/aarch64-linux-gnu/asm/asm -d /usr/include
+./SSymlinker -s /usr/include/aarch64-linux-gnu/asm/gnu -d /usr/include
+./SSymlinker -s /usr/include/aarch64-linux-gnu/asm/bits -d /usr/include
+./SSymlinker -s /usr/include/aarch64-linux-gnu/asm/sys -d /usr/include
+./SSymlinker -s /usr/include/aarch64-linux-gnu/asm/openssl -d /usr/include
+./SSymlinker -s /usr/lib/aarch64-linux-gnu/asm/crtn.o -d /usr/lib/crtn.o
+./SSymlinker -s /usr/lib/aarch64-linux-gnu/asm/crt1.o -d /usr/lib/crt1.o
+./SSymlinker -s /usr/lib/aarch64-linux-gnu/asm/crti.o -d /usr/lib/crti.o
 ```
 
 
