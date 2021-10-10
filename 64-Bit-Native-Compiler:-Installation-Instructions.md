@@ -91,22 +91,31 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
    * **Setup paths as follows:**
    
-   ```shellsession
-   PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/bin:$PATH
-   LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH
-   ```
+     ```shellsession
+     PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/bin:$PATH
+     LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-64>/lib:$LD_LIBRARY_PATH
+     ```
+
    * **Setup Important Symlinks as follows:**
-  ```shellsession
-    
-   sudo ln -sf /usr/include/aarch64-linux-gnu/asm/* /usr/include/asm/
-   sudo ln -sf /usr/include/aarch64-linux-gnu/gnu/* /usr/include/gnu/
-   sudo ln -sf /usr/include/aarch64-linux-gnu/bits/* /usr/include/bits/
-   sudo ln -sf /usr/include/aarch64-linux-gnu/sys/* /usr/include/sys/
-   sudo ln -sf /usr/include/aarch64-linux-gnu/openssl/* /usr/include/openssl/
-   sudo ln -sf /usr/lib/aarch64-linux-gnu/crtn.o /usr/lib/crtn.o
-   sudo ln -sf /usr/lib/aarch64-linux-gnu/crt1.o /usr/lib/crt1.o
-   sudo ln -sf /usr/lib/aarch64-linux-gnu/crti.o /usr/lib/crti.o
-  ```
+       Our toolchains requires few additional symbolic links to work properly. Therefore, to create all required symbolic link reliably, we need to download `SSymlinker` bash script as follows:
+
+      ```shellsession
+      wget https://raw.githubusercontent.com/abhiTronix/raspberry-pi-cross-compilers/master/utils/SSymlinker
+      ```
+
+      Once it is downloaded, you just need to make it executable, and then run it for each path manually using the following commands:
+
+      ```shellsession
+      sudo chmod +x SSymlinker
+      ./SSymlinker -s /usr/include/aarch64-linux-gnu/asm -d /usr/include
+      ./SSymlinker -s /usr/include/aarch64-linux-gnu/gnu -d /usr/include
+      ./SSymlinker -s /usr/include/aarch64-linux-gnu/bits -d /usr/include
+      ./SSymlinker -s /usr/include/aarch64-linux-gnu/sys -d /usr/include
+      ./SSymlinker -s /usr/include/aarch64-linux-gnu/openssl -d /usr/include
+      ./SSymlinker -s /usr/lib/aarch64-linux-gnu/crtn.o -d /usr/lib/crtn.o
+      ./SSymlinker -s /usr/lib/aarch64-linux-gnu/crt1.o -d /usr/lib/crt1.o
+      ./SSymlinker -s /usr/lib/aarch64-linux-gnu/crti.o -d /usr/lib/crti.o
+      ```
 
 &nbsp;
 
