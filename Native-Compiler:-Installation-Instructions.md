@@ -85,22 +85,32 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
 
    * **Setup paths as follows:**
    
-   ```shellsession
-   PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-1>/bin:$PATH
-   LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-1>/lib:$LD_LIBRARY_PATH
-   ```
+     ```shellsession
+     PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-1>/bin:$PATH
+     LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-9.2.0-1>/lib:$LD_LIBRARY_PATH
+     ```
+
    * **Setup Important Symlinks as follows:**
-  ```shellsession
-    
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/asm/* /usr/include/asm/
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/gnu/* /usr/include/gnu/
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/bits/* /usr/include/bits/
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/sys/* /usr/include/sys/
-   sudo ln -sf /usr/include/arm-linux-gnueabihf/openssl/* /usr/include/openssl/
-   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crtn.o /usr/lib/crtn.o
-   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crt1.o /usr/lib/crt1.o
-   sudo ln -sf /usr/lib/arm-linux-gnueabihf/crti.o /usr/lib/crti.o
-  ```
+
+       Our toolchains requires few additional symbolic links to work properly. Therefore, to create all required symbolic link reliably, we need to download `SSymlinker` bash script as follows:
+
+      ```shellsession
+      wget https://raw.githubusercontent.com/abhiTronix/raspberry-pi-cross-compilers/master/utils/SSymlinker
+      ```
+
+      Once it is downloaded, you just need to make it executable, and then run it for each path manually using the following commands:
+
+      ```shellsession
+      sudo chmod +x SSymlinker
+      ./SSymlinker -s /usr/include/arm-linux-gnueabihf/asm -d /usr/include
+      ./SSymlinker -s /usr/include/arm-linux-gnueabihf/gnu -d /usr/include
+      ./SSymlinker -s /usr/include/arm-linux-gnueabihf/bits -d /usr/include
+      ./SSymlinker -s /usr/include/arm-linux-gnueabihf/sys -d /usr/include
+      ./SSymlinker -s /usr/include/arm-linux-gnueabihf/openssl -d /usr/include
+      ./SSymlinker -s /usr/lib/arm-linux-gnueabihf/crtn.o -d /usr/lib/crtn.o
+      ./SSymlinker -s /usr/lib/arm-linux-gnueabihf/crt1.o -d /usr/lib/crt1.o
+      ./SSymlinker -s /usr/lib/arm-linux-gnueabihf/crti.o -d /usr/lib/crti.o
+      ```
 
 &nbsp;
 
