@@ -8,7 +8,7 @@ This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC 
 
 * **Stretch:** Used and generate code for Raspbian Stretch 64-bit OS (a.k.a Debian Version 9) and any equivalent OS only.
 * **Buster:** Used and generate code for Raspbian Buster 64-bit OS (a.k.a Debian Version 10) and any equivalent OS only.
-
+* **Bullseye:** Used and generate code for Raspbian Bullseye 64-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
 
 ### Supported Pi Models:
 
