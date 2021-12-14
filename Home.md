@@ -77,7 +77,7 @@ These ARM toolchains can be used directly on any Raspberry Pi 32-bit OSes for co
 
 * **Stretch:** Used and generate code for Raspbian Stretch 32-bit OS (a.k.a Debian Version 9) and any equivalent OS only.
 * **Buster:** Used and generate code for Raspbian Buster 32-bit OS (a.k.a Debian Version 10) and any equivalent OS only.
-* **Bullseye:** Used and generate code for Raspbian Buster 32-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
+* **Bullseye:** Used and generate code for Raspbian Bullseye 32-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
 * [**➡️ Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
 
 &emsp;
@@ -88,7 +88,7 @@ These ARM toolchains can be used on any x86/x86_64 Linux Distributions  for cros
 
 * **Stretch:** Generates programs for Raspbian Stretch 32-bit OS (a.k.a Debian Version 9) and any equivalent OS only.
 * **Buster:** Generates programs for Raspbian Buster 32-bit OS (a.k.a Debian Version 10) and any equivalent OS only.
-* **Bullseye:** Generates programs for Raspbian Buster 32-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
+* **Bullseye:** Generates programs for Raspbian Bullseye 32-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
 * [**➡️ Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
 
 &emsp;
@@ -105,7 +105,7 @@ These ARM64/AARCH64 native toolchains can be used directly on any Raspberry Pi 6
 
 * **Stretch:** Used and generate code for Raspbian Stretch 64-bit OS (a.k.a Debian Version 9) and any equivalent OS only.
 * **Buster:** Used and generate code for Raspbian Buster 64-bit OS (a.k.a Debian Version 10) and any equivalent OS only.
-* **Bullseye:** Used and generate code for Raspbian Buster 64-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
+* **Bullseye:** Used and generate code for Raspbian Bullseye 64-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
 * [**➡️ Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
 
 #### C2. Raspberry Pi GCC 64-Bit Cross-Compiler Toolchains:
@@ -114,7 +114,7 @@ These ARM64/AARCH64 cross-compiler toolchains can be used on any Linux Distribut
 
 * **Stretch:** Generates programs for Raspbian Stretch 64-bit OS (a.k.a Debian Version 9) and any equivalent OS only.
 * **Buster:** Generates programs for Raspbian Buster 64-bit OS (a.k.a Debian Version 10) and any equivalent OS only.
-* **Bullseye:** Generates programs for Raspbian Buster 64-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
+* **Bullseye:** Generates programs for Raspbian Bullseye 64-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
 * [**➡️ Toolchain Setup Guide >>**](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
 
 &emsp;
