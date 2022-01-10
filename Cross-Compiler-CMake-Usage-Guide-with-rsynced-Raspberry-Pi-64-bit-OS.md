@@ -138,14 +138,14 @@ Once it is downloaded, you just need to make it executable, and then run it for 
 
 ```sh
 sudo chmod +x SSymlinker
-./SSymlinker -s /usr/include/aarch64-linux-gnu/asm/asm -d /usr/include
-./SSymlinker -s /usr/include/aarch64-linux-gnu/asm/gnu -d /usr/include
-./SSymlinker -s /usr/include/aarch64-linux-gnu/asm/bits -d /usr/include
-./SSymlinker -s /usr/include/aarch64-linux-gnu/asm/sys -d /usr/include
-./SSymlinker -s /usr/include/aarch64-linux-gnu/asm/openssl -d /usr/include
-./SSymlinker -s /usr/lib/aarch64-linux-gnu/asm/crtn.o -d /usr/lib/crtn.o
-./SSymlinker -s /usr/lib/aarch64-linux-gnu/asm/crt1.o -d /usr/lib/crt1.o
-./SSymlinker -s /usr/lib/aarch64-linux-gnu/asm/crti.o -d /usr/lib/crti.o
+./SSymlinker -s /usr/include/aarch64-linux-gnu/asm -d /usr/include
+./SSymlinker -s /usr/include/aarch64-linux-gnu/gnu -d /usr/include
+./SSymlinker -s /usr/include/aarch64-linux-gnu/bits -d /usr/include
+./SSymlinker -s /usr/include/aarch64-linux-gnu/sys -d /usr/include
+./SSymlinker -s /usr/include/aarch64-linux-gnu/openssl -d /usr/include
+./SSymlinker -s /usr/lib/aarch64-linux-gnu/crtn.o -d /usr/lib/crtn.o
+./SSymlinker -s /usr/lib/aarch64-linux-gnu/crt1.o -d /usr/lib/crt1.o
+./SSymlinker -s /usr/lib/aarch64-linux-gnu/crti.o -d /usr/lib/crti.o
 ```
 
 
