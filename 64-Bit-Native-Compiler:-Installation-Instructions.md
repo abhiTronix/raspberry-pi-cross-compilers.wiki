@@ -4,7 +4,7 @@
 
 # Raspberry Pi GCC 64-Bit Native-Compiler Toolchains Setup Guide
 
-This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 can be used directly on any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Raspbian Buster 64-bit OS](https://downloads.raspberrypi.org/raspios_arm64/images/raspios_arm64-2020-08-24/))_ for compiling programs for it.
+This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 can be used directly on any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Raspbian Buster 64-bit OS](https://downloads.raspberrypi.org/raspios_arm64/images/))_ for compiling programs for it.
 
 * **Stretch:** Used and generate code for Raspbian Stretch 64-bit OS (a.k.a Debian Version 9) and any equivalent OS only.
 * **Buster:** Used and generate code for Raspbian Buster 64-bit OS (a.k.a Debian Version 10) and any equivalent OS only.
