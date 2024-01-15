@@ -99,6 +99,7 @@ Run the following commands in terminal to update the system
 ```sh
 sudo apt update
 sudo apt dist-upgrade
+sudo apt install rsync
 ```
 
 ### 6. Enable rsync with elevated rights
