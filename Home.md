@@ -138,11 +138,11 @@ These ARM64/AARCH64 cross-compiler toolchains can be used on any Linux Distribut
 
 ### D. Exclusive  Toolchains:
 
-These toolchains are **Beta/Experimental** Toolchains which are built exclusively for testing new _experimental fixes/features/enhancements_ for this project.
+These are **Beta/Experimental** Toolchains which are built exclusively for testing new _experimental fixes/features/enhancements_ for this project.
 
 * **D1. Raspberry Pi GCC Desktop Toolchains:**
-  These toolchains can be used directly on **x86 & x86_64 [Raspberry Pi Desktop OS](https://www.raspberrypi.org/downloads/raspberry-pi-desktop/)** for compiling programs for it.
-  * These toolchains support Buster Desktop OS only. 
+  * These toolchains can be used directly on **x86 & x86_64 [Raspberry Pi Desktop OS](https://www.raspberrypi.org/downloads/raspberry-pi-desktop/)** for compiling programs for it.
+  * These toolchains support Bookworm Desktop OSes only. 
 
 > [!NOTE] 
 > [➡️ Toolchains Setup Guide 🔖](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Desktop-Compiler:-Installation-Instructions)
