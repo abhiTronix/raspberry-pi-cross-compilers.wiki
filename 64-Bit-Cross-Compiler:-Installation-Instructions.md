@@ -1,13 +1,13 @@
 <h1 align="center">
   <img alt="Raspberry Pi Toolchains Logo" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/GCC.png">
+  
 </h1>
 
-# Raspberry Pi 64-Bit OS : GCC Cross-Compiler Toolchains Setup Guide
+<h1 align="center">
+  Raspberry Pi 64-Bit OS : GCC Cross-Compiler Toolchains Setup Guide
+</h1>
 
 This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 can be used on any Linux Distributions (32-bit/64-bit) for cross-compiling programs for any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Raspberry Pi Buster 64-bit OS](https://downloads.raspberrypi.com/raspios_arm64/images/))_.
-
-| 💡  **Note:** Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯 | 
-| ----------- |
 
 &nbsp;
 
