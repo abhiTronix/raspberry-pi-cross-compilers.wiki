@@ -150,6 +150,16 @@ These are **Beta/Experimental** Toolchains which are built exclusively for testi
 
 &nbsp;
 
+[downloads]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files
+[license]:https://github.com/abhiTronix/raspberry-pi-cross-compilers/blob/master/LICENSE
+[kofi]:https://ko-fi.com/W7W8WTYO
+[gnu]:https://gcc.gnu.org/
+[pi-project]:https://www.raspberrypi.org/
+[sf-project]:https://sourceforge.net
+[git-action]:https://github.com/features/actions
+[tar]:https://www.gnu.org/software/tar/
+[pigz]:https://zlib.net/pigz/
+
 [cc-buster-830]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/
 [cc-buster-1220]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%2012.2.0/
 [cc-buster-1020]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%2010.2.0/
