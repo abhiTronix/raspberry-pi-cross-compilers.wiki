@@ -85,8 +85,8 @@ These ARM toolchains can be used directly on any Raspberry Pi 32-bit OSes for co
 * **Bullseye:** Used and generate code for Raspberry Pi Bullseye 32-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
 * **Bookworm:** Used and generate code for Raspberry Pi Bookworm 32-bit OS (a.k.a Debian Version 12) and any equivalent OS only.
 
-> [!INFO]
-> [➡️ Toolchain Setup Guide >>](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
+> [!NOTE]
+> [➡️ Toolchain Setup Guide 🔖](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Native-Compiler:-Installation-Instructions)
 
 &emsp;
 
@@ -98,8 +98,8 @@ These ARM toolchains can be used on any x86/x86_64 Linux Distributions  for cros
 * **Bullseye:** Generates programs for Raspberry Pi Bullseye 32-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
 * **Bookworm:** Generates programs for Raspberry Pi Bookworm 32-bit OS (a.k.a Debian Version 12) and any equivalent OS only.
 
-> [!INFO]
-> [➡️ Toolchain Setup Guide >>](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
+> [!NOTE]
+> [➡️ Toolchain Setup Guide 🔖](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Cross-Compiler:-Installation-Instructions)
 
 &emsp;
 
@@ -118,8 +118,8 @@ These ARM64/AARCH64 native toolchains can be used directly on any Raspberry Pi 6
 * **Bullseye:** Used and generate code for Raspberry Pi Bullseye 64-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
 * **Bookworm:** Used and generate code for Raspberry Pi Bookworm 64-bit OS (a.k.a Debian Version 12) and any equivalent OS only.
 
-> [!INFO]
-> [➡️ Toolchain Setup Guide >>](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
+> [!NOTE]
+> [➡️ Toolchain Setup Guide 🔖](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Native-Compiler:-Installation-Instructions)
 
 #### C2. Raspberry Pi GCC 64-Bit Cross-Compiler Toolchains:
 
@@ -129,8 +129,8 @@ These ARM64/AARCH64 cross-compiler toolchains can be used on any Linux Distribut
 * **Bullseye:** Generates programs for Raspberry Pi Bullseye 64-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
 * **Bookworm:** Generates programs for Raspberry Pi Bookworm 64-bit OS (a.k.a Debian Version 12) and any equivalent OS only.
 
-> [!INFO]
-> [➡️ Toolchain Setup Guide >>](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
+> [!NOTE]
+> [➡️ Toolchain Setup Guide 🔖](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/64-Bit-Cross-Compiler:-Installation-Instructions)
 
 &emsp;
 
@@ -142,8 +142,8 @@ These toolchains are **Beta/Experimental** Toolchains which are built exclusivel
   These toolchains can be used directly on **x86 & x86_64 [Raspberry Pi Desktop OS](https://www.raspberrypi.org/downloads/raspberry-pi-desktop/)** for compiling programs for it.
   * These toolchains support Buster Desktop OS only. 
 
-> [!INFO]
-> [➡️ Toolchains Setup Guide >>](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Desktop-Compiler:-Installation-Instructions)
+> [!NOTE] 
+> [➡️ Toolchains Setup Guide 🔖](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Desktop-Compiler:-Installation-Instructions)
 
 
 &nbsp;
