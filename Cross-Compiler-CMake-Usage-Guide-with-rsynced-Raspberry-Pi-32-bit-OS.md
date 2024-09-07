@@ -384,7 +384,8 @@ Let's move into the build directory for further steps, as we don't want to build
 cd ~/cmake-test/build
 ```
 
-**Important:** Ensure you are still in the `~/cmake-test/build` directory.
+> [!CAUTION]
+> Ensure you are still in the `~/cmake-test/build` directory.
 
 
 Finally, Now we can configure our Hello-World CMAKE Project as follows:
