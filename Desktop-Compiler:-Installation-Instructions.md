@@ -11,7 +11,6 @@
 &nbsp;
 
 > [!IMPORTANT]
-> * _These instructions are exclusively for GCC version `14.2.0` but will work with any native-compiler version available with this project._
 > * _These instructions are Linux-machines specific only_
 
 &nbsp;
