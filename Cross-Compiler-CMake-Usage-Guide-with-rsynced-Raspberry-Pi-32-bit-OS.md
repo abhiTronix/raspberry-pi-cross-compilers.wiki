@@ -38,7 +38,8 @@
 
 **:warning: Important:** If you just brought a new Raspberry Pi or wanted to start from scratch just follow along. Otherwise, if you already has your Raspberry Pi setup, running, and [Network Ready](#12-set-up-network), then just skip to [step 2](#2-set-up-ssh).
 
-**Note:** This section assume you have atleast 10GB SDcard for installing Raspberry Pi OS Bookworm OS and a Laptop/PC for uploading it.  
+> [!NOTE]
+> This section assume you have atleast 10GB SDcard for installing Raspberry Pi OS Bookworm OS and a Laptop/PC for uploading it.  
 
 #### 1.1. Download Softwares & Prepare the SD card
 
@@ -75,7 +76,8 @@ Now the you have your Raspberry Pi up and Running, its time to connect it your n
 
   It will ask for password, and if not changed, it is default (`raspberry`), and so use it whenever it is being asked.
 
-  **Note:** It is possible to configure your Raspberry Pi to allow access from another computer without needing to provide a password each time you connect. _For more details, [see here](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md)_.
+> [!NOTE]
+> It is possible to configure your Raspberry Pi to allow access from another computer without needing to provide a password each time you connect. _For more details, [see here](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md)_.
 
 - **On Raspberry Pi directly with a Monitor:** Just search "Terminal" and click on it.
 
@@ -94,7 +96,7 @@ deb http://deb.debian.org/debian bookworm main contrib non-free non-free-firmwar
 deb http://security.debian.org/debian-security bookworm-security main contrib non-free non-free-firmware
 deb http://deb.debian.org/debian bookworm-updates main contrib non-free non-free-firmware
 ```
-When done, press `Ctrl+O` and then `ENTER` to quit.
+When done, press `CTRL+O` and then `ENTER` to quit.
 
 ### 5. Update the system
 
@@ -127,7 +129,8 @@ Run the following commands in Raspberry Pi terminal to install the required pack
 sudo apt install build-essential cmake unzip pkg-config gfortran gcc g++ gperf flex texinfo gawk bison openssl pigz libncurses-dev autoconf automake tar figlet
 ```
 
-**Note:** Make sure to install additional packages based on software you cross-compiling with CMAKE.
+> [!IMPORTANT]
+> Make sure to install additional packages based on software you cross-compiling with CMAKE.
 
 ### 8. Setup Important Symlinks as follows: *(Important)*
 
@@ -162,7 +165,8 @@ That's it for Raspberry Pi setup.
 
 Now Raspberry Pi Side all setup, Let's focus on commands for our Host Machine, i.e. PC/Laptop, where you going to cross-compile software binaries _(Hello world application in this case)_ for your Raspberry Pi.
 
-**Important:** Make sure your Raspberry Pi and this Host machine _(where you cross-compiling)_ MUST be on the SAME Network.
+> [!IMPORTANT]
+> Make sure your Raspberry Pi and this Host machine _(where you cross-compiling)_ MUST be on the SAME Network.
 
 ### 1. Update the Host Machine
 
@@ -191,7 +195,8 @@ sudo chown -R 1000:1000 ~/cmake-test
 cd ~/cmake-test
 ```
 
-**Note:** Ensure the last command should have changed your current directory to `~/cmake-test`. If not, run the last line again to make sure you are inside it, as the next steps assume you're running your commands from this directory.
+> [!NOTE]
+> Ensure the last command should have changed your current directory to `~/cmake-test`. If not, run the last line again to make sure you are inside it, as the next steps assume you're running your commands from this directory.
 
 
 
@@ -207,7 +212,7 @@ cd ~/cmake-test/tools
 
 #### A. Copy Binary URL:
 
-Copy URL from one of following Precompiled Compressed Base (Pre-installed) version Toolchain _(for maximum compatibility)_ based on your Raspberry Pi Variant and OS you installed on it, from below:
+Copy URL from one of following Precompiled Compressed **Base (or Pre-installed)** Toolchain version _(for maximum compatibility)_ based on your Raspberry Pi Variant and OS you installed on it from below:
 
 > [!WARNING]
 > The Stretch (Debian Version 9) 32-bit/64-bit toolchains are no longer supported!
@@ -218,14 +223,12 @@ Copy URL from one of following Precompiled Compressed Base (Pre-installed) versi
 | Raspberry Pi - *2/3 Model A/B* | [8.3.0][cc-buster-830-2] | [10.2.0][cc-bullseye-1020-2] | [12.2.0][cc-bookworm-1220-2] |
 | Raspberry Pi - *3 Model A+/B+ & 4 Model 400/B & 5 & Compute 3/3-lite/3+/4 (32-Bit)* | [8.3.0][cc-buster-830-3] | [10.2.0][cc-bullseye-1020-3] | [12.2.0][cc-bookworm-1220-3] |
 
-
-
 > [!TIP]
 > You can also use the [latest cross-compiler binaries](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/) instead. But they are not tested or recommended.
 
 #### B. Download Binary
 
-After that, paste your copied URL and run the following command to download the Cross-compiler:
+After that, paste your copied URL and run the following command to download the Base Cross-compiler:
 
 ```sh
 wget <Copied Binary URL goes here> #for e.g. => wget https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/Raspberry%20Pi%202%2C%203/cross-gcc-12.2.0-pi_2-3.tar.gz 
@@ -256,7 +259,8 @@ To do this, enter the following commands one by one into your terminal _(change 
 - **Command 3:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/usr/lib rootfs/usr`
 - **Command 4:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/opt/vc rootfs/opt`
 
-**Note:** Double check after each of the above commands that all the files have been copied to `~/cmake-test/rootfs` folder. There will be an information message if there were any issues.
+> [!CAUTION]
+> Double check after each of the above commands that all the files have been copied to `~/cmake-test/rootfs` folder. There will be an information message if there were any issues.
 
 ### 5. Fix symbolic links
 
@@ -313,7 +317,8 @@ int main() {
 
 Let's create a typical cross-compiling toolchain that has content such as:
 
-**:warning: Remember to replace Cross-Compiler Toolchain absolute path with yours in following CMAKE file.**
+> [!WARNING]
+> Remember to replace Cross-Compiler Toolchain absolute path with yours in following CMAKE file.**
 
 ```cmake
 set(CMAKE_VERBOSE_MAKEFILE ON)
@@ -394,9 +399,8 @@ Our build has been configured now, and it is time to actually build the source f
 make -j$(nproc)
 ```
 
-
-**Note:** `-j$(nproc)` option indicates that the job should be spread into multiple threads and run in parallel on available cores.
-
+> [!INFO]
+> The `-j$(nproc)` option indicates that the job should be spread into multiple threads and run in parallel on available cores.
 
 and your compiled files will be available at `~/cmake-test/build`.
 
