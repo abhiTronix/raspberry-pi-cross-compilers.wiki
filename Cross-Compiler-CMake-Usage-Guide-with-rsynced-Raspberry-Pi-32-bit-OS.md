@@ -6,7 +6,7 @@
   Cross-Compiler CMake Usage Guide : Rsynced Raspberry Pi 32-bit OSes Sysroot 
 </h1>
 
-> This guide documents the complete steps to create rootfs/sysroot so that you can create a cross compile environment for any Raspberry Pi(running 32-bit OS) on a Linux machine using `rsync` from the Raspberry Pi hardware you're already running. After that we will cross-compile a working Software Binaries _(Hello-World CMAKE example in this case)_ with CMAKE using only the Raspberry Pi GCC Toolchains available within our project.
+This guide documents the complete steps to create rootfs/sysroot so that you can create a cross compile environment for any Raspberry Pi(running 32-bit OS) on a Linux machine using `rsync` from the Raspberry Pi hardware you're already running. After that we will cross-compile a working Software Binaries _(Hello-World CMAKE example in this case)_ with CMAKE using only the Raspberry Pi GCC Toolchains available within our project.
 
 
 > [!NOTE]
@@ -28,7 +28,7 @@
 
 ### C. Others:
 
-- **Networking:** Your Target Machine _(Raspberry Pi)_ and Host Machine _(where you cross-compiling)_ both MUST have Internet Access, and MUST be on SAME Network to follow these instructions.
+- **Networking:** Your Target Machine _(Raspberry Pi)_ and Host Machine _(where you cross-compiling)_ both **MUST have Internet Access**, and **MUST be on SAME Network** to follow these instructions.
 
 &nbsp;
 
@@ -36,7 +36,8 @@
 
 ### 1. Start from Scratch _(Optional)_
 
-**:warning: Important:** If you just brought a new Raspberry Pi or wanted to start from scratch just follow along. Otherwise, if you already has your Raspberry Pi setup, running, and [Network Ready](#12-set-up-network), then just skip to [step 2](#2-set-up-ssh).
+> [!IMPORTANT]
+>  If you just brought a new Raspberry Pi or wanted to start from scratch just follow along. Otherwise, if you already has your Raspberry Pi setup, running, and [Network Ready](#12-set-up-network), then just skip to [step 2](#2-set-up-ssh).
 
 > [!NOTE]
 > This section assume you have atleast 10GB SDcard for installing Raspberry Pi OS Bookworm OS and a Laptop/PC for uploading it.  
@@ -54,9 +55,9 @@
 
 Now the you have your Raspberry Pi up and Running, its time to connect it your network with one of following ways:
 
-- **If you have Monitor:** Connect it to your raspberry pi along with a keyboard and mouse to navigate, and [follow this guide](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
-- **If you don't have Monitor:** [Follow this guide](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
-- [**Any other way**](https://www.raspberrypi.org/documentation/configuration/wireless/)
+1. **If you have Monitor:** Connect it to your raspberry pi along with a keyboard and mouse to navigate, and [follow this guide](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
+2. **If you don't have Monitor:** [Follow this guide](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
+3. [**Any other way**](https://www.raspberrypi.org/documentation/configuration/wireless/)
 
 
 ### 2. Set up SSH
@@ -96,6 +97,7 @@ deb http://deb.debian.org/debian bookworm main contrib non-free non-free-firmwar
 deb http://security.debian.org/debian-security bookworm-security main contrib non-free non-free-firmware
 deb http://deb.debian.org/debian bookworm-updates main contrib non-free non-free-firmware
 ```
+
 When done, press `CTRL+O` and then `ENTER` to quit.
 
 ### 5. Update the system
@@ -166,7 +168,7 @@ That's it for Raspberry Pi setup.
 Now Raspberry Pi Side all setup, Let's focus on commands for our Host Machine, i.e. PC/Laptop, where you going to cross-compile software binaries _(Hello world application in this case)_ for your Raspberry Pi.
 
 > [!IMPORTANT]
-> Make sure your Raspberry Pi and this Host machine _(where you cross-compiling)_ MUST be on the SAME Network.
+> Make sure your Raspberry Pi and this Host machine _(where you cross-compiling)_ **MUST be on the SAME Network.**
 
 ### 1. Update the Host Machine
 
@@ -318,7 +320,7 @@ int main() {
 Let's create a typical cross-compiling toolchain that has content such as:
 
 > [!WARNING]
-> Remember to replace Cross-Compiler Toolchain absolute path with yours in following CMAKE file.**
+> Remember to replace Cross-Compiler Toolchain absolute path with yours in following CMAKE file.
 
 ```cmake
 set(CMAKE_VERBOSE_MAKEFILE ON)
