@@ -6,7 +6,7 @@
   Raspberry Pi 64-Bit OS : GCC Native-Compiler Toolchains Setup Guide
 </h1>
 
-This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 Toolchains can be used directly on any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Raspberry Pi Buster 64-bit OS](https://downloads.raspberrypi.com/raspios_arm64/images/))_ for compiling programs for it.
+This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 Toolchains can be used directly on any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Raspberry Pi OS (64-bit)](https://downloads.raspberrypi.com/raspios_arm64/images/))_ for compiling programs for it.
 
 &nbsp;
 
