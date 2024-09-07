@@ -2,27 +2,29 @@
   <img alt="Raspberry Pi Toolchains Logo" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/GCC.png">
 </h1>
 
-#  Cross-Compiler CMake Usage Guide with rsynced Raspberry Pi 32-bit OS 
+<h1 align="center">
+  Cross-Compiler CMake Usage Guide : Rsynced Raspberry Pi 32-bit OSes Sysroot 
+</h1>
 
-This guide documents the complete steps to create rootfs/sysroot so that you can create a cross compile environment for any Raspberry Pi(running 32-bit OS) on a Linux machine using `rsync` from the Raspberry Pi hardware you're already running. After that we will cross-compile a working Software Binaries _(Hello-World CMAKE example in this case)_ with CMAKE using only the Raspberry Pi GCC Toolchains available within our project.
+> This guide documents the complete steps to create rootfs/sysroot so that you can create a cross compile environment for any Raspberry Pi(running 32-bit OS) on a Linux machine using `rsync` from the Raspberry Pi hardware you're already running. After that we will cross-compile a working Software Binaries _(Hello-World CMAKE example in this case)_ with CMAKE using only the Raspberry Pi GCC Toolchains available within our project.
 
 
-| 💡  **Note:** Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯 | 
-| ----------- |
+> [!NOTE]
+> Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯 
 
 &nbsp;
 
 &nbsp;
 
-## Prerequites:
+## Prerequisites:
 
 ### A. Hardware:
 - **Host [PC/Laptop]:** Any x86/x86_64 AMD/Intel machine
 - **Target [Raspberry Pi]:** Raspberry Pi any variant/module
 
 ### B. Software:
-- **Host:** Any Linux machine _(💡 Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯)_
-- **Target:** [Any Raspberry Pi Linux 32-bit OS](https://www.raspberrypi.org/software/operating-systems/) _(Raspbian Buster Tested)_
+- **Host:** Any Linux machine _(Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯)_
+- **Target:** [Any Raspberry Pi Linux 32-bit OS](https://www.raspberrypi.org/software/operating-systems/) _(Raspberry Pi OS Bookworm Tested)_
 
 ### C. Others:
 
@@ -36,13 +38,13 @@ This guide documents the complete steps to create rootfs/sysroot so that you can
 
 **:warning: Important:** If you just brought a new Raspberry Pi or wanted to start from scratch just follow along. Otherwise, if you already has your Raspberry Pi setup, running, and [Network Ready](#12-set-up-network), then just skip to [step 2](#2-set-up-ssh).
 
-**Note:** This section assume you have atleast 10GB SDcard for installing Raspbian Buster OS and a Laptop/PC for uploading it.  
+**Note:** This section assume you have atleast 10GB SDcard for installing Raspberry Pi OS Bookworm OS and a Laptop/PC for uploading it.  
 
 #### 1.1. Download Softwares & Prepare the SD card
 
-- Download the latest version of Raspbian (Buster) from [here](https://www.raspberrypi.org/software/operating-systems/) on your laptop/pc.
+- Download the latest version of Raspberry Pi OS (Bookworm) from [here](https://www.raspberrypi.org/software/operating-systems/) on your laptop/pc.
 - You will be needing an image writer to write the downloaded OS into the SD card _(micro SD card in our case)_. So download the open-source **"win32 disk imager"** from [here](https://sourceforge.net/projects/win32diskimager/files/Archive/), OR you can also use [Balena Etcher](https://www.balena.io/etcher/) instead.
-- Insert the SD card into the laptop/pc and run the image writer. Once open, browse and select the downloaded Raspbian image file. Select the correct device, that is the drive representing the SD card. _**Note:** If the drive (or device) selected is different from the SD card then the other selected drive will become corrupted. **SO BE CAREFUL!**_
+- Insert the SD card into the laptop/pc and run the image writer. Once open, browse and select the downloaded Raspberry Pi OS image file. Select the correct device, that is the drive representing the SD card. _**Note:** If the drive (or device) selected is different from the SD card then the other selected drive will become corrupted. **SO BE CAREFUL!**_
 - Once the write is complete, eject the SD card and insert it into the Raspberry Pi and turn it on. It should start booting up.
 - Please remember that after booting the Pi, there might be situations when the user credentials like the "username" and password will be asked. Raspberry Pi comes with a default username `pi` and password `raspberry` and so use it whenever it is being asked.
 
@@ -60,7 +62,7 @@ Now the you have your Raspberry Pi up and Running, its time to connect it your n
 
 - **If you have Monitor:** On the Raspberry Pi terminal, type: `sudo raspi-config` and menu should pop up on your terminal. To enable SSH, go to: `Interfacing Options` -> `SSH` -> `Yes`, and Click `OK` to enable it. Choose `Finish` finally and exit.
 
-- **If you don't have Monitor:** After setting up the network, if you don't have monitor or you operating it remotely. Then, enable SSH by just taking out your SD card, and hook it your computer, and simply create an empty file called `ssh` in the `/boot/parition` path inside SD card. Now insert back SD card into the Raspberry Pi.
+- **If you don't have Monitor:** After setting up the network, if you don't have monitor or you operating it remotely. Then, enable SSH by just taking out your SD card, and hook it your computer, and simply create an empty file called `ssh` in the `/boot/partition` path inside SD card. Now insert back SD card into the Raspberry Pi.
 
 
 ### 3. Open Terminal
@@ -85,10 +87,12 @@ You need to edit your sources list to enable development sources. To do this, en
 sudo nano /etc/apt/sources.list
 ```
 
-In the nano text editor, uncomment the following line by removing the `#` character from following line:
+In the nano text editor, uncomment the following lines by removing the `#` character from following line:
 
 ```sh
-deb-src http://raspbian.raspberrypi.org/raspbian/ buster main contrib non-free rpi
+deb http://deb.debian.org/debian bookworm main contrib non-free non-free-firmware
+deb http://security.debian.org/debian-security bookworm-security main contrib non-free non-free-firmware
+deb http://deb.debian.org/debian bookworm-updates main contrib non-free non-free-firmware
 ```
 When done, press `Ctrl+O` and then `ENTER` to quit.
 
@@ -162,13 +166,13 @@ Now Raspberry Pi Side all setup, Let's focus on commands for our Host Machine, i
 
 ### 1. Update the Host Machine
 
-First of all, Run the following commands to update your system and install important dependancies:
+First of all, Run the following commands to update your system and install important dependencies:
 
 ```sh
 sudo apt update
 sudo apt dist-upgrade
-sudo apt install build-essential cmake unzip gfortran
-sudo apt install gcc git bison python gperf pkg-config gdb-multiarch wget rsync
+sudo apt install build-essential cmake unzip gfortran 
+sudo apt install gcc git bison python gperf pkg-config gdb-multiarch wget rsync libgmp-dev libmpfr-dev
 sudo apt install g++ gperf flex texinfo gawk bison openssl pigz libncurses-dev autoconf automake tar figlet
 ```
 
@@ -193,32 +197,38 @@ cd ~/cmake-test
 
 ### 3. Download & Extract the Precompiled Cross-Compiler
 
-
 Let's first change into `tools` directory for downloading our Precompiled Cross-compiler with the following command:
 
 ```sh
 cd ~/cmake-test/tools
 ```
-**Note:** Ensure the last command should have changed your current directory to `~/cmake-test/tools` now. If not, run it again.
+> [!CAUTION]
+> Ensure the last command should have changed your current directory to `~/cmake-test/tools` now. If not, run it again.
 
 #### A. Copy Binary URL:
 
-Copy URL from one of following Precompiled Compressed Base-Toolchain _(for maximum compatability)_ based on your Raspberry Pi Variant and OS you installed on it, from below:
+Copy URL from one of following Precompiled Compressed Base (Pre-installed) version Toolchain _(for maximum compatibility)_ based on your Raspberry Pi Variant and OS you installed on it, from below:
 
-| Raspberry Pi Board | Stretch(32-bit) OS | Buster(32-bit) OS | Bullseye(32-bit) OS |
+> [!WARNING]
+> The Stretch (Debian Version 9) 32-bit/64-bit toolchains are no longer supported!
+
+| Raspberry Pi Board | Buster **32-bit OS** (Debian Version 10) | Bullseye **32-bit OS** (Debian Version 11) | Bookworm **32-bit OS** (Debian Version 12) |
 | ---------- | :--------: | :------: | :------: |
-| Raspberry Pi - *Zero/W/WH & 1 Model A/B/A+/B+* | [6.3.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Stretch/GCC%206.3.0/Raspberry%20Pi%201%2C%20Zero/cross-gcc-6.3.0-pi_0-1.tar.gz) | [8.3.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%201%2C%20Zero/cross-gcc-8.3.0-pi_0-1.tar.gz) | [10.2.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/Raspberry%20Pi%201%2C%20Zero/cross-gcc-10.2.0-pi_0-1.tar.gz) |
-| Raspberry Pi - *2 & 3 Model A/B* | [6.3.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Stretch/GCC%206.3.0/Raspberry%20Pi%202%2C%203/cross-gcc-6.3.0-pi_2-3.tar.gz) | [8.3.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%202%2C%203/cross-gcc-8.3.0-pi_2-3.tar.gz) | [10.2.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/Raspberry%20Pi%202%2C%203/cross-gcc-10.2.0-pi_2-3.tar.gz) | 
-| Raspberry Pi - *3 & 4 Model A+/B+ & Compute 3/3-lite/3+* | [6.3.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Stretch/GCC%206.3.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204/cross-gcc-6.3.0-pi_3%2B.tar.gz) | [8.3.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204/cross-gcc-8.3.0-pi_3%2B.tar.gz) | [10.2.0](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204/cross-gcc-10.2.0-pi_3%2B.tar.gz) |
+| Raspberry Pi - *Zero W/WH/2W & 1 Model A/B/A+/B+* |  [8.3.0][cc-buster-830-1] | [10.2.0][cc-bullseye-1020-1] | [12.2.0][cc-bookworm-1220-1] |
+| Raspberry Pi - *2/3 Model A/B* | [8.3.0][cc-buster-830-2] | [10.2.0][cc-bullseye-1020-2] | [12.2.0][cc-bookworm-1220-2] |
+| Raspberry Pi - *3 Model A+/B+ & 4 Model 400/B & 5 & Compute 3/3-lite/3+/4 (32-Bit)* | [8.3.0][cc-buster-830-3] | [10.2.0][cc-bullseye-1020-3] | [12.2.0][cc-bookworm-1220-3] |
 
-**Note:** You can also use the [latest cross-compiler binaries](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/) instead. But they are not tested.
+
+
+> [!TIP]
+> You can also use the [latest cross-compiler binaries](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/) instead. But they are not tested or recommended.
 
 #### B. Download Binary
 
 After that, paste your copied URL and run the following command to download the Cross-compiler:
 
 ```sh
-wget <Copied Binary URL goes here> #for e.g. => wget https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%202%2C%203/cross-gcc-8.3.0-pi_2-3.tar.gz 
+wget <Copied Binary URL goes here> #for e.g. => wget https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/Raspberry%20Pi%202%2C%203/cross-gcc-12.2.0-pi_2-3.tar.gz 
 ```
 
 #### C. Extract Binary:
@@ -237,7 +247,7 @@ First, let's move back into the cmake-test folder as needed for the next section
 cd ~/cmake-test
 ```
 
-Now, we need to sync up our rootfs folder with the system files from the Raspberry Pi. We will be using `rsync` that let us sync _(i.e. copy)_ files from the Raspberry Pi with appropriate permission onto your Host Machine, potentially saving you alot of time.
+Now, we need to sync up our rootfs folder with the system files from the Raspberry Pi. We will be using `rsync` that let us sync _(i.e. copy)_ files from the Raspberry Pi with appropriate permission onto your Host Machine, potentially saving you a lot of time.
 
 To do this, enter the following commands one by one into your terminal _(change `192.168.1.47` with the IP address of your Raspberry Pi present on the same network)_:
 
@@ -311,7 +321,7 @@ set(CMAKE_SYSTEM_NAME Linux)
 set(CMAKE_SYSTEM_VERSION 1)
 set(CMAKE_SYSTEM_PROCESSOR arm)
 
-set(tools <path to toolchain. for e.g $ENV{HOME}/cmake-test/tools/cross-pi-gcc-8.3.0-0>) # warning change toolchain path here.
+set(tools <path to toolchain. for e.g $ENV{HOME}/cmake-test/tools/cross-pi-gcc-12.2.0-0>) # warning change toolchain path here.
 set(rootfs_dir $ENV{HOME}/cmake-test/rootfs)
 
 set(CMAKE_FIND_ROOT_PATH ${rootfs_dir})
@@ -396,3 +406,14 @@ and your compiled files will be available at `~/cmake-test/build`.
 &nbsp;
 
 
+[cc-buster-830-1]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%201%2C%20Zero/cross-gcc-8.3.0-pi_0-1.tar.gz
+[cc-buster-830-2]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%202%2C%203/cross-gcc-8.3.0-pi_2-3.tar.gz
+[cc-buster-830-3]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204%2C%205/cross-gcc-8.3.0-pi_3+.tar.gz
+
+[cc-bullseye-1020-1]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/Raspberry%20Pi%201%2C%20Zero/cross-gcc-8.3.0-pi_0-1.tar.gz
+[cc-bullseye-1020-2]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/Raspberry%20Pi%202%2C%203/cross-gcc-8.3.0-pi_2-3.tar.gz
+[cc-bullseye-1020-3]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204%2C%205/cross-gcc-8.3.0-pi_3+.tar.gz
+
+[cc-bookworm-1220-1]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/Raspberry%20Pi%201%2C%20Zero/cross-gcc-8.3.0-pi_0-1.tar.gz
+[cc-bookworm-1220-2]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/Raspberry%20Pi%202%2C%203/cross-gcc-8.3.0-pi_2-3.tar.gz
+[cc-bookworm-1220-3]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204%2C%205/cross-gcc-8.3.0-pi_3+.tar.gz
