@@ -12,13 +12,11 @@
 
 &nbsp;
 
-### ARMV8-A 64-Bit Mode:
-
-At a high level, ARMv8-A describes both a 32-bit and 64-bit architecture, respectively called AArch32 and AArch64.
-
-* **AArch32:** is the _ARMv8-A 32-bit execution state_, that uses 32-bit general purpose registers, a 32-bit program counter (PC), stack pointer (SP), and link register (LR). AArch32 execution state provides a choice of two instruction sets, A32 (ARM) and T32 (Thumb2). Operation in AArch32 state is compatible with ARMv7-A operation.
-
-* **AArch64:** is the _ARMv8-A 64-bit execution state_, that uses 64-bit general purpose registers, and a 64-bit program counter (PC), stack pointer (SP), and exception link registers (ELR). AArch64 execution state provides a single instruction set, A64.
+> [!NOTE]
+> ### ARMV8-A 64-Bit Mode:
+> At a high level, ARMv8-A describes both a 32-bit and 64-bit architecture, respectively called AArch32 and AArch64.
+> * **AArch32:** is the _ARMv8-A 32-bit execution state_, that uses 32-bit general purpose registers, a 32-bit program counter (PC), stack pointer (SP), and link register (LR). AArch32 execution state provides a choice of two instruction sets, A32 (ARM) and T32 (Thumb2). Operation in AArch32 state is compatible with ARMv7-A operation.
+> * **AArch64:** is the _ARMv8-A 64-bit execution state_, that uses 64-bit general purpose registers, and a 64-bit program counter (PC), stack pointer (SP), and exception link registers (ELR). AArch64 execution state provides a single instruction set, A64.
 
 &nbsp;
 
