@@ -104,14 +104,14 @@ These Raspberry toolchains have the **same standardized headers with no hardcode
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```shellsession
-  tar xf <filename e.g cross-gcc-9.2.0-pi_2-3.tar.gz>
+  tar xf <filename e.g cross-gcc-14.2.0-pi_2-3.tar.gz>
   ```
 
 * **Linking:**
    
    ```shellsession
-   PATH=/<extracted folder-name e.g cross-pi-gcc-9.2.0-1>/bin:$PATH
-   LD_LIBRARY_PATH=/<extracted folder-name e.g cross-pi-gcc-9.2.0-1>/lib:$LD_LIBRARY_PATH
+   PATH=/<extracted folder-name e.g cross-pi-gcc-14.2.0-1>/bin:$PATH
+   LD_LIBRARY_PATH=/<extracted folder-name e.g cross-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH
    ```
 
 &nbsp;
@@ -121,27 +121,27 @@ These Raspberry toolchains have the **same standardized headers with no hardcode
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```shellsession
-  tar xf <filename e.g cross-gcc-9.2.0-pi_2-3.tar.gz>
+  tar xf <filename e.g cross-gcc-14.2.0-pi_2-3.tar.gz>
   ```
 * **Configuring:** Move extracted folder to any location (**for e.g. `/opt`**) by using following command: 
 
   ```shellsession
-  sudo mv <extracted folder-name e.g cross-pi-gcc-9.2.0-1> /opt
+  sudo mv <extracted folder-name e.g cross-pi-gcc-14.2.0-1> /opt
   ```
 * **Linking:** Properly link Path/Environment Variables permanently with either of the following given methods:
 
    * **Appending variables to your `.profile`**: (*Recommended*)
 
      ```shellsession
-      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.2.0-1>/bin:$PATH' >> .profile  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.2.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
+      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-14.2.0-1>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
      ```
    * **Appending variables to your `.bashrc`:** :warning: Some Linux users reported some trouble with configuring path variables at `.profile` that doesn't seem to work for them. If you encounter a similar problem, try setting/configure by adding paths to your `.bashrc` file instead of as follows:
 
      ```shellsession
-      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.2.0-1>/bin:$PATH' >> .bashrc
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-9.2.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      echo 'export PATH=/opt/<extracted folder-name e.g cross-pi-gcc-14.2.0-1>/bin:$PATH' >> .bashrc
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g cross-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
      ```
 
@@ -168,7 +168,7 @@ These Raspberry toolchains have the **same standardized headers with no hardcode
    export RANLIB="arm-linux-gnueabihf-gcc-ranlib"
    export LD="$CXX"
 
-   GCCPATH="/<extracted folder-name e.g cross-pi-gcc-9.2.0-1>/libexec/gcc/arm-linux-gnueabihf/9.2.0"
+   GCCPATH="/<extracted folder-name e.g cross-pi-gcc-14.2.0-1>/libexec/gcc/arm-linux-gnueabihf/14.2.0"
    export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    ```
