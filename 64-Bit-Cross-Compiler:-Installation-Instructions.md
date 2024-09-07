@@ -7,7 +7,7 @@
   Raspberry Pi 64-Bit OS : GCC Cross-Compiler Toolchains Setup Guide
 </h1>
 
-This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 can be used on any Linux Distributions (32-bit/64-bit) for cross-compiling programs for any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Raspberry Pi Buster 64-bit OS](https://downloads.raspberrypi.com/raspios_arm64/images/))_.
+> This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 Toolchains can be used on any Linux Distributions (32-bit/64-bit) for cross-compiling programs for any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Raspberry Pi Buster 64-bit OS](https://downloads.raspberrypi.com/raspios_arm64/images/))_.
 
 &nbsp;
 
@@ -38,7 +38,7 @@ This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC 
 > **Supported Pi Models:** These toolchains can be used with any Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture that supports 64-Bit execution state. You can find complete all supported Pi's list [here](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode).
 
 > [!IMPORTANT]
-> * _These instructions are exclusively for GCC version `14.2.0` but will work with any compiler version available with this project._
+> * _These instructions are exclusively for GCC version `14.2.0` but will work with any cross-compiler version available with this project._
 > * _These instructions are Linux-machines specific only._
   
 > [!NOTE]
@@ -100,7 +100,7 @@ Our pre-compiled [TAR][tar]-[PIGZ][pigz] compressed and OS-targeted GCC Toolchai
 
 ## C. Extracting and Linking Binary
 
-_These Raspberry toolchains have the **same standardized headers with no hardcoded paths**, thereby can be directly used for immediate application OR can be installed permanently for on a daily basis usage._
+These Raspberry toolchains have the **same standardized headers with no hardcoded paths**, thereby can be directly used for immediate application OR can be installed permanently for on a daily basis usage:
 
 ### C1. Temporary Installation: Use these binaries directly _(Recommended)_
 
@@ -174,7 +174,8 @@ _These Raspberry toolchains have the **same standardized headers with no hardcod
    export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    ```
 
-   **NOTE: :bulb:** _LTO also needs g++ to be the linker, and it can be enabled at compile-time by setting `-flto=$(nproc)` and `-fno-fat-lto-objects` flags in CFLAGS, CXXFLAGS, and LDFLAGS respectively._
+> [!NOTE]
+> LTO also needs g++ to be the linker, and it can be enabled at compile-time by setting `-flto=$(nproc)` and `-fno-fat-lto-objects` flags in CFLAGS, CXXFLAGS, and LDFLAGS respectively.
 
 
 [downloads]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files
