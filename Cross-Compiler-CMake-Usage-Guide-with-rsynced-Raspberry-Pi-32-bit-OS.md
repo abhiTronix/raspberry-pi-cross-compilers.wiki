@@ -24,7 +24,7 @@ This guide documents the complete steps to create rootfs/sysroot so that you can
 
 ### B. Software:
 - **Host:** Any Linux machine _(Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯)_
-- **Target:** [Any Raspberry Pi Linux 32-bit OS](https://www.raspberrypi.org/software/operating-systems/) _(Raspberry Pi OS Bookworm Tested)_
+- **Target:** [Any Raspberry Pi 32-bit Buster (Debian 10) and above OS](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-32-bit) _(Raspberry Pi OS Bookworm Tested)_
 
 ### C. Others:
 
@@ -44,11 +44,15 @@ This guide documents the complete steps to create rootfs/sysroot so that you can
 
 #### 1.1. Download Softwares & Prepare the SD card
 
-- Download the latest version of Raspberry Pi OS (Bookworm) from [here](https://www.raspberrypi.org/software/operating-systems/) on your laptop/pc.
-- You will be needing an image writer to write the downloaded OS into the SD card _(micro SD card in our case)_. So download the open-source **"win32 disk imager"** from [here](https://sourceforge.net/projects/win32diskimager/files/Archive/), OR you can also use [Balena Etcher](https://www.balena.io/etcher/) instead.
-- Insert the SD card into the laptop/pc and run the image writer. Once open, browse and select the downloaded Raspberry Pi OS image file. Select the correct device, that is the drive representing the SD card. _**Note:** If the drive (or device) selected is different from the SD card then the other selected drive will become corrupted. **SO BE CAREFUL!**_
-- Once the write is complete, eject the SD card and insert it into the Raspberry Pi and turn it on. It should start booting up.
-- Please remember that after booting the Pi, there might be situations when the user credentials like the "username" and password will be asked. Raspberry Pi comes with a default username `pi` and password `raspberry` and so use it whenever it is being asked.
+1. Download the latest version of Raspberry Pi OS (Bookworm) from [here](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-32-bit) on your laptop/pc.
+2. You will be needing an image writer to write the downloaded OS into the SD card _(micro SD card in our case)_. So download the open-source **"win32 disk imager"** from [here](https://sourceforge.net/projects/win32diskimager/files/Archive/), OR you can also use [Balena Etcher](https://www.balena.io/etcher/) instead.
+3. Insert the SD card into the laptop/pc and run the image writer. Once open, browse and select the downloaded Raspberry Pi OS image file. Select the correct device, that is the drive representing the SD card.
+
+> [!CAUTION]
+> If the drive (or device) selected is different from the SD card then the other selected drive will become corrupted. **SO BE CAREFUL!**
+
+4. Once the write is complete, eject the SD card and insert it into the Raspberry Pi and turn it on. It should start booting up.
+5. Please remember that after booting the Pi, there might be situations when the user credentials like the "username" and password will be asked. Raspberry Pi comes with a default username `pi` and password `raspberry` and so use it whenever it is being asked.
 
 
 #### 1.2 Set up Network
@@ -223,7 +227,7 @@ Copy URL from one of following Precompiled Compressed **Base (or Pre-installed)*
 | ---------- | :--------: | :------: | :------: |
 | Raspberry Pi - *Zero W/WH/2W & 1 Model A/B/A+/B+* |  [8.3.0][cc-buster-830-1] | [10.2.0][cc-bullseye-1020-1] | [12.2.0][cc-bookworm-1220-1] |
 | Raspberry Pi - *2/3 Model A/B* | [8.3.0][cc-buster-830-2] | [10.2.0][cc-bullseye-1020-2] | [12.2.0][cc-bookworm-1220-2] |
-| Raspberry Pi - *3 Model A+/B+ & 4 Model 400/B & 5 & Compute 3/3-lite/3+/4 (32-Bit)* | [8.3.0][cc-buster-830-3] | [10.2.0][cc-bullseye-1020-3] | [12.2.0][cc-bookworm-1220-3] |
+| Raspberry Pi - *3 Model A+/B+ & 4 Model 400/B & 5 & Compute 3/3-lite/3+/4/4S* | [8.3.0][cc-buster-830-3] | [10.2.0][cc-bullseye-1020-3] | [12.2.0][cc-bookworm-1220-3] |
 
 > [!TIP]
 > You can also use the [latest cross-compiler binaries](https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/) instead. But they are not tested or recommended.
@@ -417,10 +421,10 @@ and your compiled files will be available at `~/cmake-test/build`.
 [cc-buster-830-2]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%202%2C%203/cross-gcc-8.3.0-pi_2-3.tar.gz
 [cc-buster-830-3]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204%2C%205/cross-gcc-8.3.0-pi_3+.tar.gz
 
-[cc-bullseye-1020-1]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/Raspberry%20Pi%201%2C%20Zero/cross-gcc-8.3.0-pi_0-1.tar.gz
-[cc-bullseye-1020-2]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/Raspberry%20Pi%202%2C%203/cross-gcc-8.3.0-pi_2-3.tar.gz
-[cc-bullseye-1020-3]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204%2C%205/cross-gcc-8.3.0-pi_3+.tar.gz
+[cc-bullseye-1020-1]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/Raspberry%20Pi%201%2C%20Zero/cross-gcc-10.2.0-pi_0-1.tar.gz
+[cc-bullseye-1020-2]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/Raspberry%20Pi%202%2C%203/cross-gcc-10.2.0-pi_2-3.tar.gz
+[cc-bullseye-1020-3]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204%2C%205/cross-gcc-10.2.0-pi_3+.tar.gz
 
-[cc-bookworm-1220-1]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/Raspberry%20Pi%201%2C%20Zero/cross-gcc-8.3.0-pi_0-1.tar.gz
-[cc-bookworm-1220-2]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/Raspberry%20Pi%202%2C%203/cross-gcc-8.3.0-pi_2-3.tar.gz
-[cc-bookworm-1220-3]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204%2C%205/cross-gcc-8.3.0-pi_3+.tar.gz
+[cc-bookworm-1220-1]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/Raspberry%20Pi%201%2C%20Zero/cross-gcc-12.2.0-pi_0-1.tar.gz
+[cc-bookworm-1220-2]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/Raspberry%20Pi%202%2C%203/cross-gcc-12.2.0-pi_2-3.tar.gz
+[cc-bookworm-1220-3]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/Raspberry%20Pi%203A%2B%2C%203B%2B%2C%204%2C%205/cross-gcc-12.2.0-pi_3+.tar.gz
