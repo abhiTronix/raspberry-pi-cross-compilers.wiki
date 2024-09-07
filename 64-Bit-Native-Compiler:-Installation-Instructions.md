@@ -2,7 +2,9 @@
   <img alt="Raspberry Pi Toolchains Logo" src="https://raw.githubusercontent.com/abhiTronix/Imbakup/master/Images/gcc/GCC.png">
 </h1>
 
-# Raspberry Pi 64-Bit OS : GCC Native-Compiler Toolchains Setup Guide
+<h1 align="center">
+  Raspberry Pi 64-Bit OS : GCC Native-Compiler Toolchains Setup Guide
+</h1>
 
 This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 Toolchains can be used directly on any Raspberry Pi 64-Bit OS flavors with 64-bit kernel only _(such as [Raspberry Pi Buster 64-bit OS](https://downloads.raspberrypi.com/raspios_arm64/images/))_ for compiling programs for it.
 
@@ -11,9 +13,9 @@ This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC 
 > [!WARNING]
 > The Stretch (Debian Version 9) 32-bit/64-bit toolchains are no longer supported!
 
-* **Buster:** Used and generate code for Raspbian Buster 64-bit OS (a.k.a Debian Version 10) and any equivalent OS only.
-* **Bullseye:** Used and generate code for Raspbian Bullseye 64-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
-* **Bookworm:** Generates programs for Raspberry Pi Bookworm 64-bit OS (a.k.a Debian Version 12) and any equivalent OS only.
+* **Buster:** Used and generate code for Raspberry Pi Buster 64-bit OS (a.k.a Debian Version 10) and any equivalent OS only.
+* **Bullseye:** Used and generate code for Raspberry Pi Bullseye 64-bit OS (a.k.a Debian Version 11) and any equivalent OS only.
+* **Bookworm:** Used and generate code for Raspberry Pi Bookworm 64-bit OS (a.k.a Debian Version 12) and any equivalent OS only.
 
 &nbsp;
 
