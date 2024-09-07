@@ -8,8 +8,6 @@
 
 This project provides the latest, automated, CI maintained, precompiled Raspberry Pi CPU optimized GCC Cross & Native (ARM & ARM64) Compressed Standalone Toolchains & Build-Scripts, that is fastest to setup and saves you tons of time and thereby helps you to get quickly started with software development with Pi.
 
-
-
 | 💡  **Note:** Our Cross-Compiler toolchains also works out-of-the-box on any Linux distro via [WSL2](https://github.com/microsoft/WSL) on Windows 10 Machines. 💯 | 
 | ----------- |
 
@@ -105,7 +103,7 @@ These ARM toolchains can be used on any x86/x86_64 Linux Distributions  for cros
 
 ### C. Bonus Raspberry Pi GCC 64-Bit ARM64 Toolchains:
 
-This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 toolchains can be used to compile programs for any Raspberry Pi 64-Bit OS flavors with 64-bit kernel _(such as [Raspberry Pi OS (64-bit)](https://downloads.raspberrypi.com/raspios_arm64/images/))_
+This project now provides exclusive 64-bit ARM64 (aka AArch64) Raspberry Pi GCC Toolchains. These ARM64 toolchains can be used to compile programs for any Raspberry Pi 64-Bit OS flavors with 64-bit kernel _(such as [Raspberry Pi OS (64-bit)](https://downloads.raspberrypi.com/raspios_arm64/images/))_.
 
 > [!TIP]
 > **Supported Pi Models:** These toolchains can be used with any Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture that supports 64-Bit execution state. _You can find complete all supported Pi's list [here](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode)_.
