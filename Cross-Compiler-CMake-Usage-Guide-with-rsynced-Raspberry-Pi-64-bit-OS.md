@@ -324,7 +324,8 @@ int main() {
 
 Let's create a typical cross-compiling toolchain that has content such as:
 
-**:warning: Remember to replace Cross-Compiler Toolchain absolute path with yours in following CMAKE file.**
+> [!WARNING]
+> Remember to replace Cross-Compiler Toolchain absolute path with yours in following CMAKE file.
 
 ```cmake
 set(CMAKE_VERBOSE_MAKEFILE ON)
