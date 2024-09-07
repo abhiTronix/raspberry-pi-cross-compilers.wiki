@@ -74,7 +74,7 @@ These Raspberry toolchains have the **same standardized headers with no hardcode
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```shellsession
-  tar xf <filename e.g desktop-gcc-10.2.0-pi_x86.tar.gz>
+  tar xf <filename e.g desktop-gcc-14.2.0-pi_x86.tar.gz>
   ```
 
 * **Linking:**
@@ -82,8 +82,8 @@ These Raspberry toolchains have the **same standardized headers with no hardcode
    * **Setup paths as follows:**
    
    ```shellsession
-   PATH=/<extracted folder-name e.g pi-gcc-10.2.0-x86>/bin:$PATH
-   LD_LIBRARY_PATH=/<extracted folder-name e.g pi-gcc-10.2.0-x86>/lib:$LD_LIBRARY_PATH
+   PATH=/<extracted folder-name e.g pi-gcc-14.2.0-x86>/bin:$PATH
+   LD_LIBRARY_PATH=/<extracted folder-name e.g pi-gcc-14.2.0-x86>/lib:$LD_LIBRARY_PATH
    ```
 
 
@@ -94,13 +94,13 @@ These Raspberry toolchains have the **same standardized headers with no hardcode
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
   ```shellsession
-  tar xf <filename e.g desktop-gcc-10.2.0-pi_x86.tar.gz>
+  tar xf <filename e.g desktop-gcc-14.2.0-pi_x86.tar.gz>
   ```
 
 * **Configuring:** Move extracted folder to any location (**for e.g. `/opt`**) by using following command: 
 
   ```shellsession
-  sudo mv <extracted folder-name e.g pi-gcc-10.2.0-x86> /opt
+  sudo mv <extracted folder-name e.g pi-gcc-14.2.0-x86> /opt
   ```
 
 * **Linking:** Properly link Path/Environment Variables permanently with either of the following given methods:
@@ -108,15 +108,15 @@ These Raspberry toolchains have the **same standardized headers with no hardcode
    * **Appending variables to your `.profile`**: (*Recommended*)
 
      ```shellsession
-      echo 'export PATH=/opt/<extracted folder-name e.g pi-gcc-10.2.0-x86>/bin:$PATH' >> .profile  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g pi-gcc-10.2.0-x86>/lib:$LD_LIBRARY_PATH' >> .profile
+      echo 'export PATH=/opt/<extracted folder-name e.g pi-gcc-14.2.0-x86>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g pi-gcc-14.2.0-x86>/lib:$LD_LIBRARY_PATH' >> .profile
       source .profile
      ```
    * **Appending variables to your `.bashrc`:** :warning: Some Linux users reported some trouble with configuring path variables at `.profile` that doesn't seem to work for them. If you encounter a similar problem, try setting/configure by adding paths to your `.bashrc` file instead of as follows:
 
      ```shellsession
-      echo 'export PATH=/opt/<extracted folder-name e.g pi-gcc-10.2.0-x86>/bin:$PATH' >> .bashrc
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g pi-gcc-10.2.0-x86>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      echo 'export PATH=/opt/<extracted folder-name e.g pi-gcc-14.2.0-x86>/bin:$PATH' >> .bashrc
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g pi-gcc-14.2.0-x86>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
      ```
 
@@ -127,17 +127,17 @@ These Raspberry toolchains have the **same standardized headers with no hardcode
 ## D. Advanced Information
 * **Extra Step to use these binaries(temporarily) as your default native GCC Compiler(*instead of default GCC `8.3.0`*) at the time of compilation:** 
    ```shellsession
-   export AR="gcc-ar-10.2.0"
-   export CC="gcc-10.2.0"
-   export CXX="g++-10.2.0"
-   export CPP="cpp-10.2.0"
-   export FC="gfortran-10.2.0"
-   export RANLIB="gcc-ranlib-10.2.0"
+   export AR="gcc-ar-14.2.0"
+   export CC="gcc-14.2.0"
+   export CXX="g++-14.2.0"
+   export CPP="cpp-14.2.0"
+   export FC="gfortran-14.2.0"
+   export RANLIB="gcc-ranlib-14.2.0"
    export LD="$CXX"
    ```
 * **Further, To enable Link-time-optimization (LTO):**
    ```shellsession
-   GCCPATH="/<extracted folder-name e.g pi-gcc-10.2.0-x86>/libexec/gcc/arm-linux-gnueabihf/10.2.0"
+   GCCPATH="/<extracted folder-name e.g pi-gcc-14.2.0-x86>/libexec/gcc/arm-linux-gnueabihf/14.2.0"
    export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
    ```
@@ -155,58 +155,8 @@ These Raspberry toolchains have the **same standardized headers with no hardcode
 [tar]:https://www.gnu.org/software/tar/
 [pigz]:https://zlib.net/pigz/
 
-[cc-buster-830]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/
-[cc-buster-1220]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%2012.2.0/
-[cc-buster-1020]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%2010.2.0/
-[cc-buster-1330]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%2013.3.0/
-[cc-buster-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Buster/GCC%2014.2.0/
-
-[nc-buster-1330]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/Buster/GCC%2013.3.0/
-[nc-buster-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/Buster/GCC%2014.2.0/
-
-[cc-bullseye-1020]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/
-[cc-bullseye-1330]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2013.3.0/
-[cc-bullseye-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2014.2.0/
-[cc-bullseye-1220]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bullseye/GCC%2012.2.0/
-
-[nc-bullseye-1330]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/Bullseye/GCC%2013.3.0/
-[nc-bullseye-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/Bullseye/GCC%2014.2.0/
-
-
-[cc-bookworm-1220]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/
-[cc-bookworm-1330]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2013.3.0/
-[cc-bookworm-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Cross-Compiler%20Toolchains/Bookworm/GCC%2014.2.0/
-
-[nc-bookworm-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/Bookworm/GCC%2014.2.0/
-[nc-bookworm-1330]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/Bookworm/GCC%2013.3.0/
-
 
 [dc-x86-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Exclusive-Experimental%20Toolchains/Desktop/x86/GCC%2014.2.0/
 [dc-x86_64-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Exclusive-Experimental%20Toolchains/Desktop/x86_64/GCC%2014.2.0/
 
 
-[cc-buster64-830]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Buster/GCC%208.3.0/
-[cc-buster64-1020]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Buster/GCC%2010.2.0/
-[cc-buster64-1220]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Buster/GCC%2012.2.0/
-[cc-buster64-1330]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Buster/GCC%2013.3.0/
-[cc-buster64-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Buster/GCC%2014.2.0/
-
-[nc-buster64-1330]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/Buster/GCC%2013.3.0/
-[nc-buster64-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/Buster/GCC%2014.2.0/
-
-
-[cc-bullseye64-1330]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Bullseye/GCC%2013.3.0/
-[cc-bullseye64-1220]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Bullseye/GCC%2012.2.0/
-[cc-bullseye64-1020]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Bullseye/GCC%2010.2.0/
-[cc-bullseye64-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Bullseye/GCC%2014.2.0/
-
-[nc-bullseye64-1330]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/Bullseye/GCC%2013.3.0/
-[nc-bullseye64-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/Bullseye/GCC%2014.2.0/
-
-
-[cc-bookworm64-1220]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Bookworm/GCC%2012.2.0/
-[cc-bookworm64-1330]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Bookworm/GCC%2013.3.0/
-[cc-bookworm64-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Cross-Compiler%20Toolchains/Bookworm/GCC%2014.2.0/
-
-[nc-bookworm64-1330]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/Bookworm/GCC%2013.3.0/
-[nc-bookworm64-1420]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/Bookworm/GCC%2014.2.0/
