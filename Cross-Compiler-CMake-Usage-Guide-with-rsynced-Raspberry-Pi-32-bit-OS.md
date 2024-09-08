@@ -256,7 +256,10 @@ cd ~/cmake-test
 
 Now, we need to sync up our rootfs folder with the system files from the Raspberry Pi. We will be using `rsync` that let us sync _(i.e. copy)_ files from the Raspberry Pi with appropriate permission onto your Host Machine, potentially saving you a lot of time.
 
-To do this, enter the following commands one by one into your terminal _(change `192.168.1.47` with the IP address of your Raspberry Pi present on the same network)_:
+To do this, enter the following commands one by one into your terminal:
+
+> [!WARNING]
+> Change `192.168.1.47` in following commands with the IP-address of your Raspberry Pi present on the same network.
 
 - **Command 1:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/lib rootfs`
 - **Command 2:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/usr/include rootfs/usr`
