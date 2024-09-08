@@ -259,7 +259,8 @@ Now, we need to sync up our rootfs folder with the system files from the Raspber
 To do this, enter the following commands one by one into your terminal:
 
 > [!WARNING]
-> Change `192.168.1.47` in following commands with the IP-address of your Raspberry Pi present on the same network.
+> * Change `192.168.1.47` in following commands with the IP-address of your Raspberry Pi present on the same network.
+> * Change `pi` with default username in your Raspberry Pi.
 
 - **Command 1:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/lib rootfs`
 - **Command 2:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/usr/include rootfs/usr`
