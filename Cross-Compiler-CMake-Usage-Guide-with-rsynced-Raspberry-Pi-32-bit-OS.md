@@ -97,9 +97,7 @@ sudo nano /etc/apt/sources.list
 In the nano text editor, uncomment the following lines by removing the `#` character from following line:
 
 ```sh
-deb http://deb.debian.org/debian bookworm main contrib non-free non-free-firmware
-deb http://security.debian.org/debian-security bookworm-security main contrib non-free non-free-firmware
-deb http://deb.debian.org/debian bookworm-updates main contrib non-free non-free-firmware
+deb-src http://raspbian.raspberrypi.com/raspbian/ bookworm main contrib non-free rpi
 ```
 
 When done, press `CTRL+O` and then `ENTER` to quit.
