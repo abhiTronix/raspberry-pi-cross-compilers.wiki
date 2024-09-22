@@ -266,7 +266,7 @@ To do this, enter the following commands one by one into your terminal:
 - **Command 1:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/lib rootfs`
 - **Command 2:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/usr/include rootfs/usr`
 - **Command 3:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/usr/lib rootfs/usr`
-- **Command 4:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/opt/vc rootfs/opt`
+- **Command 4:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/opt rootfs/opt`
 
 > [!CAUTION]
 > Double check after each of the above commands that all the files have been copied to `~/cmake-test/rootfs` folder. There will be an information message if there were any issues.
