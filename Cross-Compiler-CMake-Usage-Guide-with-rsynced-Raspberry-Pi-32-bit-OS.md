@@ -480,6 +480,9 @@ Let's copy our built cross-compiled binary back to our Raspberry Pi's home direc
 rsync -avz ~/cmake-test/build/cmake_hello_world_test --delete pi@192.168.1.47:~/cmake_hello_world_test
 ```
 
+&nbsp;
+
+&nbsp;
 
 ## Steps for Target Machine (Raspberry Pi)  [Optional]
 
