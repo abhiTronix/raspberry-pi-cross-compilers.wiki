@@ -324,11 +324,11 @@ int main() {
     // that is scoped to the if-else block
     if (int a = 5; a < 8) {
         // This block executes if 'a' is less than 8
-        std::cout << "Local variable a is < 8\n";
+        cout << "Local variable a is < 8\n";
     } else {
         // This block executes if 'a' is greater than or equal to 8
         // Note: In this case, this block will never execute because 'a' is always 5
-        std::cout << "Local variable a is >= 8\n";
+        cout << "Local variable a is >= 8\n";
     }
 
     // Return 0 to indicate successful program execution
