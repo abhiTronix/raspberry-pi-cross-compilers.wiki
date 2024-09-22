@@ -493,7 +493,7 @@ After copying our cross-compiled binary `cmake_hello_world_test`, lets try to ru
 Let's move into the Raspberry Pi's home directory where we copied our cross-compiled binary `cmake_hello_world_test`, and then run it:
 
 ```sh
-# go into home directory
+# move into home directory
 cd ~/
 
 # run the cross compiled binary
