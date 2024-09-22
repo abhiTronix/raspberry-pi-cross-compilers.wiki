@@ -73,7 +73,12 @@ Now the you have your Raspberry Pi up and Running, its time to connect it your n
 
 ### 3. Open Terminal
 
-- **From another Laptop/PC using SSH:** To connect to your Pi from a different computer, copy and paste the following command into the terminal window but replace `192.160.1.47` with the IP address of the Raspberry Pi. Use `Ctrl + Shift + V` to paste in the terminal.
+- **From another Laptop/PC using SSH:** To connect to your Pi from a different computer, copy and paste the following command into the terminal window:
+
+> [!WARNING]
+> * Change `192.168.1.47` in following commands with the IP-address of your Raspberry Pi present on the same network.
+> * Change `pi` with the SSH username for your Raspberry Pi.
+> * After executing this command below use the Raspberry Pi's SSH password.
 
   ```sh
   ssh pi@192.168.1.47 
@@ -261,7 +266,7 @@ To do this, enter the following commands one by one into your terminal:
 > [!WARNING]
 > * Change `192.168.1.47` in following commands with the IP-address of your Raspberry Pi present on the same network.
 > * Change `pi` with the  default SSH username you used for your Raspberry Pi.
-> * After executing each command below use the default SSH password you used for your Raspberry Pi.
+> * After executing each command below use the Raspberry Pi's default SSH password.
 
 - **Command 1:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/lib rootfs`
 - **Command 2:** `rsync -avz --rsync-path="sudo rsync" --delete pi@192.168.1.47:/usr/include rootfs/usr`
@@ -451,7 +456,22 @@ make -j$(nproc)
 > [!NOTE]
 > The `-j$(nproc)` option indicates that the job should be spread into multiple threads and run in parallel on available cores.
 
-and your compiled files will be available at `~/cmake-test/build`.
+and your compiled binary `cmake_hello_world_test` will be available at `~/cmake-test/build`.
+
+### 6. Test/Run our Cross-compiled Binary [Optional]
+
+Let's copy our built cross-compiled binary back to our Raspberry Pi's home directory:
+
+> [!WARNING]
+> * Change `192.168.1.47` in following commands with the IP-address of your Raspberry Pi present on the same network.
+> * Change `pi` with the  default SSH username you used for your Raspberry Pi.
+> * After executing this command below use the Raspberry Pi's SSH password.
+
+```sh
+rsync -avz ~/cmake-test/build/cmake_hello_world_test --delete pi@192.168.1.47:~/cmake_hello_world_test
+```
+
+
 
 
 &nbsp;
