@@ -326,8 +326,8 @@ int main() {
 
 Let's create a typical cross-compiling toolchain that has content such as:
 
-> [!WARNING]
-> Remember to replace Cross-Compiler Toolchain absolute path with yours in following CMAKE file.
+> [!CAUTION]
+> Replace Cross-Compiler Toolchain's absolute path with yours in following CMAKE file before saving it.
 
 ```cmake
 # Enable verbose output for debugging
