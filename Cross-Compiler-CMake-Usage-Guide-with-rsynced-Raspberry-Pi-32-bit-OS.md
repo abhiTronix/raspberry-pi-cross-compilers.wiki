@@ -340,7 +340,7 @@ set(CMAKE_SYSTEM_PROCESSOR arm)
 
 # Set the path to the cross-compilation toolchain
 # WARNING: Change this path to match your toolchain location
-set(tools $ENV{HOME}/cmake-test/tools/cross-pi-gcc-12.2.0-0)
+set(tools $ENV{HOME}/cmake-test/tools/cross-pi-gcc-12.2.0-1)
 
 # Set the path to the target system's root filesystem
 set(rootfs_dir $ENV{HOME}/cmake-test/rootfs)
