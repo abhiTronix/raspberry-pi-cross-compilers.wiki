@@ -312,18 +312,27 @@ Now we need to create suitable files for our CMAKE project.
 Let’s try to compile and run a C++17 code that uses an if block with init-statement (the example is a bit simple, but will show you how to compile C++17 programs):
 
 ```cpp
-#include <iostream>
-#include <string>
+// Include necessary header files
+#include <iostream>  // For input/output operations
+
+// Using the standard namespace (Note: generally not recommended in larger projects)
 using namespace std;
 
 int main() {
-  // if block with init-statement:
-  if (int a = 5; a < 8) {
-    std::cout << "Local variable a is < 8\n";
-  } else {
-    std::cout << "Local variable a is >= 8\n";
-  }
-  return 0;
+    // Demonstrating an if statement with an init-statement (C++17 feature)
+    // The init-statement allows you to declare and initialize a variable
+    // that is scoped to the if-else block
+    if (int a = 5; a < 8) {
+        // This block executes if 'a' is less than 8
+        std::cout << "Local variable a is < 8\n";
+    } else {
+        // This block executes if 'a' is greater than or equal to 8
+        // Note: In this case, this block will never execute because 'a' is always 5
+        std::cout << "Local variable a is >= 8\n";
+    }
+
+    // Return 0 to indicate successful program execution
+    return 0;
 }
 ```
 
@@ -458,7 +467,7 @@ make -j$(nproc)
 
 and your compiled binary `cmake_hello_world_test` will be available at `~/cmake-test/build`.
 
-### 6. Test/Run our Cross-compiled Binary [Optional]
+### 6. Copy our Cross-compiled Binary [Optional]
 
 Let's copy our built cross-compiled binary back to our Raspberry Pi's home directory:
 
@@ -472,7 +481,28 @@ rsync -avz ~/cmake-test/build/cmake_hello_world_test --delete pi@192.168.1.47:~/
 ```
 
 
+## Steps for Target Machine (Raspberry Pi)  [Optional]
 
+After copying our cross-compiled binary `cmake_hello_world_test`, lets try to run it on our Raspberry Pi:
+
+### Run/Test our Cross-compiled Binary [Optional]
+
+Let's move into the Raspberry Pi's home directory where we copied our cross-compiled binary `cmake_hello_world_test`, and then run it:
+
+```sh
+# go into home directory
+cd ~/
+
+# run the cross compiled binary
+./cmake_hello_world_test
+```
+Check output and it should look something as follows:
+
+```sh
+$ ./cmake_hello_world_test
+Local variable a is < 8
+```
+The `Local variable a is < 8` output indicates the cross-compilation and `if` statement with an `init`-statement (C++17 feature) worked correctly.
 
 &nbsp;
 
