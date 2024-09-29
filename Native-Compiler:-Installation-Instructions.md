@@ -32,7 +32,7 @@
 - [C. Build Dummy Hello-World Project](#c-build-dummy-hello-world-project)
   - [0. Setting up the directory structure](#0-setting-up-the-directory-structure)
   - [1. Setup Important Symlinks](#1-setup-important-symlinks)
-  - [2. Extract and Setup the Precompiled Native-Compiler Binary](#2-extract-and-setup-the-precompiled-native-compiler-binary)
+  - [2. Extract and Setup the Precompiled Native-Compiler Toolchain Binary](#2-extract-and-setup-the-precompiled-native-compiler-toolchain-binary)
     - [2.1. Copy Binary URL:](#21-copy-binary-url)
     - [2.2. Download Binary](#22-download-binary)
     - [2.3. Extract Binary:](#23-extract-binary)
@@ -131,7 +131,7 @@ sudo chmod +x SSymlinker
 ./SSymlinker -s /usr/lib/arm-linux-gnueabihf/crti.o -d /usr/lib/crti.o
 ```
 
-### 2. Extract and Setup the Precompiled Native-Compiler Binary
+### 2. Extract and Setup the Precompiled Native-Compiler Toolchain Binary
 
 Let's first change into `tools` directory for downloading our Precompiled Native-compiler with the following command:
 
@@ -142,11 +142,11 @@ cd ~/cmake-test/tools
 > [!CAUTION]
 > Ensure the last command should have changed your current directory to `~/cmake-test/tools` now. If not, run it again.
 
-#### 2.1. Copy Binary URL:
+#### 2.1. Copy Toolchain Binary URL:
 
 Copy URL from one of Precompiled Native-compiler Toolchain version _(for maximum compatibility)_ based on your Raspberry Pi Variant and OS you installed on it from [**Above**](#b-download-binary).
 
-#### 2.2. Download Binary
+#### 2.2. Download Toolchain Binary
 
 After that, paste your copied URL and run the following command to download the Native-compiler:
 
@@ -154,7 +154,7 @@ After that, paste your copied URL and run the following command to download the 
 wget <Copied Binary URL goes here> #for e.g. => wget https://sourceforge.net/projects/raspberry-pi-compilers/files/Raspberry%20Pi%20GCC%20Native-Compiler%20Toolchains/Bookworm/GCC%2014.2.0/Raspberry%20Pi%202%2C%203/native-gcc-14.2.0-pi_2-3.tar.gz
 ```
 
-#### 2.3. Extract Binary:
+#### 2.3. Extract Toolchain Binary:
 
 Once it is downloaded, we can extract it using the following command:
 
