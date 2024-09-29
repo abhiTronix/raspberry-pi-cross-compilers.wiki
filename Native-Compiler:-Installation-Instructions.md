@@ -311,12 +311,13 @@ Finally, Now we can configure our Hello-World CMAKE Project as follows:
 ```sh
 cmake -DCMAKE_TOOLCHAIN_FILE=~/cmake-test/PI.cmake  -DCMAKE_BUILD_TYPE=Debug ..
 ```
+
 > [!IMPORTANT]
 > If you get error like `CMake Error at ...... (file): file failed to open for writing (No such file or directory)`. Then it is a permission issue and can be fixed using command:
-
 > ```sh
 > sudo chown -R 1000:1000 ~/cmake-test
 > ```
+
 
 ### 7. Build Project
 
