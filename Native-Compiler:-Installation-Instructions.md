@@ -31,7 +31,7 @@
 - [B. Download Binary](#b-download-binary)
 - [C. Build Dummy Hello-World Project](#c-build-dummy-hello-world-project)
   - [0. Setting up the directory structure](#0-setting-up-the-directory-structure)
-  - [1. Setup Important Symlinks as follows:](#1-setup-important-symlinks-as-follows)
+  - [1. Setup Important Symlinks](#1-setup-important-symlinks)
   - [2. Extract and Setup the Precompiled Native-Compiler Binary](#2-extract-and-setup-the-precompiled-native-compiler-binary)
     - [2.1. Copy Binary URL:](#21-copy-binary-url)
     - [2.2. Download Binary](#22-download-binary)
@@ -109,7 +109,7 @@ cd ~/cmake-test
 > Ensure the last command should have changed your current directory to `~/cmake-test`. If not, run the last line again to make sure you are inside it, as the next steps assume you're running your commands from this directory.
 
 
-### 1. Setup Important Symlinks as follows:
+### 1. Setup Important Symlinks
 
 Our toolchains requires few additional symbolic links to work properly. Therefore, to create all required symbolic link reliably, we need to download `SSymlinker` bash script as follows:
 
