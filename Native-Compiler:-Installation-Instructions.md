@@ -27,7 +27,7 @@
 
 ### Table of content
 
-- [A. Prerequisites](#a-prerequisites)- [A. Prerequisites](#a-prerequisites)
+- [A. Prerequisites](#a-prerequisites)
 - [B. Download Binary](#b-download-binary)
 - [C. Build Dummy Hello-World Project](#c-build-dummy-hello-world-project)
   - [0. Setting up the directory structure](#0-setting-up-the-directory-structure)
