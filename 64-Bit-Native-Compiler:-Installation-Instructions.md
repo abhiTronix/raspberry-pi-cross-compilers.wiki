@@ -220,7 +220,7 @@ set(CMAKE_SYSTEM_PROCESSOR aarch64)
 
 # Set the path to the compilation toolchain
 # WARNING: Change this path to match your toolchain location
-set(tools $ENV{HOME}/cmake-test/tools/native-pi-gcc-14.2.0-1)
+set(tools $ENV{HOME}/cmake-test/tools/native-pi-gcc-14.2.0-64)
 
 # Set the target architecture
 set(CMAKE_LIBRARY_ARCHITECTURE aarch64-linux-gnu)
