@@ -21,7 +21,7 @@
 
 > [!IMPORTANT]
 > * These instructions are exclusively for GCC version `14.2.0` but will work with any native-compiler version available with this project.
-> * These instructions are Linux-machines specific only.
+> * These instructions are Raspberry Pi 32-Bit OS flavors specific only.
 
 &nbsp;
 
