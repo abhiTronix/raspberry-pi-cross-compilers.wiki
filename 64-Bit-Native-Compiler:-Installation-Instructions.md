@@ -164,6 +164,15 @@ Once it is downloaded, we can extract it using the following command:
 tar xf <filename e.g native-gcc-14.2.0-pi_64.tar.gz>
 ```
 
+#### 2.4. Setup Environment Variable
+
+Since Raspberry Pi OS 64-bit is running a older version of GLIBC binaries for Raspberry OS 64-bit missing `GLIBCXX_3.4.32`, we are required to add the `lib64` folder inside our toolchain to the `LD_LIBRARY_PATH` path using following command:
+
+```sh
+# add lib64 libs to path
+export LD_LIBRARY_PATH=~/cmake-test/tools/<extracted folder-name e.g native-pi-gcc-14.2.0-64>/lib64:$LD_LIBRARY_PATH
+```
+
 ### 3. Create C++ `main.cpp` File
 
 First, let's move back into the cmake-test folder as needed for the next sections:
@@ -304,7 +313,6 @@ cd ~/cmake-test/build
 > [!CAUTION]
 > Ensure you are still in the `~/cmake-test/build` directory.
 
-
 Finally, Now we can configure our Hello-World CMAKE Project as follows:
 
 ```sh
@@ -375,8 +383,8 @@ The `Local variable a is < 8` output indicates the compilation and `if` statemen
 
    * **Appending variables to your `.profile`**: (*Recommended*)
      ```shellsession
-      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/bin:$PATH' >> .profile  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
+      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-64>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/lib64:$LD_LIBRARY_PATH' >> .profile
       echo 'export CC="gcc-14.2.0"' >> .profile
       echo 'export CXX="g++-14.2.0"' >> .profile
       echo 'export CPP="cpp-14.2.0"' >> .profile
@@ -390,7 +398,7 @@ The `Local variable a is < 8` output indicates the compilation and `if` statemen
 
      ```shellsession
       echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/bin:$PATH' >> .bashrc
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-64>/lib64:$LD_LIBRARY_PATH' >> .bashrc
       echo 'export CC="gcc-14.2.0"' >> .bashrc
       echo 'export CXX="g++-14.2.0"' >> .bashrc
       echo 'export CPP="cpp-14.2.0"' >> .bashrc
