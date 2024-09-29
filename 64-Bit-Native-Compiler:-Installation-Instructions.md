@@ -216,14 +216,14 @@ set(CMAKE_VERBOSE_MAKEFILE ON)
 # Set the target system details
 set(CMAKE_SYSTEM_NAME Linux)
 set(CMAKE_SYSTEM_VERSION 1)
-set(CMAKE_SYSTEM_PROCESSOR arm)
+set(CMAKE_SYSTEM_PROCESSOR aarch64)
 
 # Set the path to the compilation toolchain
 # WARNING: Change this path to match your toolchain location
 set(tools $ENV{HOME}/cmake-test/tools/native-pi-gcc-14.2.0-1)
 
 # Set the target architecture
-set(CMAKE_LIBRARY_ARCHITECTURE arm-linux-gnueabihf)
+set(CMAKE_LIBRARY_ARCHITECTURE aarch64-linux-gnu)
 
 # Configure flags for linking and compiling
 set(common_flags "-fPIC -Wl,-rpath-link,/usr/lib/${CMAKE_LIBRARY_ARCHITECTURE} -L/usr/lib/${CMAKE_LIBRARY_ARCHITECTURE}")
@@ -232,7 +232,7 @@ set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} ${common_flags}")
 set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} ${common_flags}")
 
 # Set the prefix for the compiler binaries
-set(BIN_PREFIX ${tools}/bin/arm-linux-gnueabihf)
+set(BIN_PREFIX ${tools}/bin/aarch64-linux-gnu)
 # Set the version for the compiler binaries
 # WARNING: Change this version to match your toolchain
 set(BIN_VERSION "14.2.0")
