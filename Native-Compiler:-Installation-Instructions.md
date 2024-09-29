@@ -370,14 +370,26 @@ The `Local variable a is < 8` output indicates the compilation and `if` statemen
      ```shellsession
       echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/bin:$PATH' >> .profile  
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
+      echo 'export CC="gcc-14.2.0"' >> .profile
+      echo 'export CXX="g++-14.2.0"' >> .profile
+      echo 'export CPP="cpp-14.2.0"' >> .profile
+      echo 'export FC="gfortran-14.2.0"' >> .profile
+      echo 'export AR="gcc-ar-14.2.0"' >> .profile
+      echo 'export RANLIB="gcc-ranlib-14.2.0"' >> .profile
       source .profile
      ```
      
    * **Appending variables to your `.bashrc`:** :warning: Some Linux users reported some trouble with configuring path variables at `.profile` that doesn't seem to work for them. If you encounter a similar problem, try setting/configure by adding paths to your `.bashrc` file instead of as follows:
 
      ```shellsession
-      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/bin:$PATH' >> .bashrc
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
+      echo 'export CC="gcc-14.2.0"' >> .profile
+      echo 'export CXX="g++-14.2.0"' >> .profile
+      echo 'export CPP="cpp-14.2.0"' >> .profile
+      echo 'export FC="gfortran-14.2.0"' >> .profile
+      echo 'export AR="gcc-ar-14.2.0"' >> .profile
+      echo 'export RANLIB="gcc-ranlib-14.2.0"' >> .profile
       source .bashrc
      ```
 * **Handling Symlinks:** Our toolchains requires few additional symbolic links to work properly. Therefore, to create all required symbolic link reliably, we need to download `SSymlinker` bash script as follows:
@@ -408,7 +420,7 @@ To fully implement LTO in your build process, you would typically add these flag
 > [!CAUTION]
 > Replace Toolchain's absolute path with yours in following CMAKE file before saving it.
 
- ```shellsession
+ ```cmake
   GCCPATH="/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/libexec/gcc/arm-linux-gnueabihf/14.2.0"
   ARFLAGS += "--plugin $GCCPATH/liblto_plugin.so"
   RANLIBFLAGS += "--plugin $GCCPATH/liblto_plugin.so"
