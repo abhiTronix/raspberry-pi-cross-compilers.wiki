@@ -19,23 +19,32 @@
 
 &nbsp;
 
-> [!NOTE]
-> **Supported Pi Models:** These toolchains can be used with any Raspberry Pi Models/Versions with `ARMV8-A` CPU Architecture that supports 64-Bit execution state. You can find complete all supported Pi's list [here](https://github.com/abhiTronix/raspberry-pi-cross-compilers/wiki/Supported-Raspberry-Pi-Models-with-ARMV8A-Architecture#armv8-a-64-bit-mode).
-
 > [!IMPORTANT]
-> * _These instructions are exclusively for GCC version `14.2.0` but will work with any native-compiler version available with this project._
-> * _These instructions are Linux-machines specific only._
+> * These instructions are exclusively for GCC version `14.2.0` but will work with any native-compiler version available with this project.
+> * These instructions are Raspberry Pi 64-Bit OS flavors with 64-bit kernel specific only.
 
 &nbsp;
 
 ### Table of content
+- [A. Prerequisites](#a-prerequisites)
+- [B. Download Binary](#b-download-binary)
+- [C. Build Dummy Hello-World Project](#c-build-dummy-hello-world-project)
+  - [0. Setting up the directory structure](#0-setting-up-the-directory-structure)
+  - [1. Setup Important Symlinks](#1-setup-important-symlinks)
+  - [2. Download, Extract, and Setup the Precompiled Native-Compiler Toolchain Binary](#2-download-extract-and-setup-the-precompiled-native-compiler-toolchain-binary)
+    - [2.1. Copy Toolchain Binary URL](#21-copy-toolchain-binary-url)
+    - [2.2. Download Toolchain Binary](#22-download-toolchain-binary)
+    - [2.3. Extract Toolchain Binary](#23-extract-toolchain-binary)
+  - [3. Create C++ `main.cpp` File](#3-create-c-maincpp-file)
+  - [4. Create `PI.cmake` CMAKE File](#4-create-picmake-cmake-file)
+  - [5. Create `CMakeLists.txt` File](#5-create-cmakeliststxt-file)
+  - [6. Configure CMAKE Project](#6-configure-cmake-project)
+  - [7. Build Project](#7-build-project)
+  - [8. Run/Test our Cross-compiled Binary](#8-runtest-our-cross-compiled-binary)
+- [C. Advanced Information](#c-advanced-information)
+  - [C1: Permanent Installation of Native Binaries](#c1-permanent-installation-of-native-binaries)
+  - [C2: Enable Link-time-optimization (LTO)](#c2-enable-link-time-optimization-lto)
 
-* [A. Prerequisites](#a-prerequisites)
-* [B. Download Binary](#b-download-binary)
-* [C. Extracting and Linking Binary](#c-extracting-and-linking-binary)
-  * [C1. Temporary Installation](#c1-temporary-installation-use-these-binaries-directly-recommended)
-  * [C2. Permanent Installation](#c2--permanent-installation)
-* [D. Advanced Information](#d-advanced-information)
 
 &nbsp;
 
@@ -44,10 +53,12 @@
 ## A. Prerequisites
 
 * **Update your environment:** 
+
   ```shellsession
   sudo apt update && sudo apt dist-upgrade
   ```
-* **Install Important Packages(_including default gcc_):**
+
+* **Install Important Packages _(including default gcc)_:**
 
   ```shellsession
   sudo apt-get install build-essential gawk gcc g++ gfortran git texinfo bison  wget bzip2 libncurses-dev libssl-dev openssl zlib1g-dev
@@ -58,7 +69,8 @@
 &nbsp;
 
 ## B. Download Binary
-Our pre-compiled [TAR][tar]-[PIGZ][pigz] compressed and OS-targeted GCC Toolchain binaries can easily be downloaded from the project's [SourceForge Repository](https://sourceforge.net/p/raspberry-pi-cross-compilers/) or by clicking the links provided in the following table:
+
+Our pre-compiled [TAR][tar]-[PIGZ][pigz] compressed and OS-targeted GCC Toolchain binaries can easily be downloaded from the project's [SourceForge Repository](https://sourceforge.net/p/raspberry-pi-compilers/) or by clicking the links provided in the following table:
 
 <a href="https://sourceforge.net/p/raspberry-pi-cross-compilers/"><img alt="Download Raspberry Pi GCC Toolchains" src="https://sourceforge.net/sflogo.php?type=17&group_id=3021982" width=200></a>
 
@@ -75,57 +87,268 @@ Our pre-compiled [TAR][tar]-[PIGZ][pigz] compressed and OS-targeted GCC Toolchai
 | **Raspberry Pi GCC 64-Bit Native-Compiler Toolchains (Bullseye)** | Bullseye **64-bit OS** (Debian Version 11) only | Bullseye **64-bit OS** (Debian Version 11) only | Stable/Production | [13.3.0][nc-bullseye64-1330], [14.2.0][nc-bullseye64-1420] |
 | **Raspberry Pi GCC 64-Bit Native-Compiler Toolchains (Bookworm)** | Bookworm **64-bit OS** (Debian Version 12) only | Bookworm **64-bit OS** (Debian Version 12) only | Stable/Production | [13.3.0][nc-bookworm64-1330], [14.2.0][nc-bookworm64-1420] |
 
+&nbsp;
+
+&nbsp;
+
+## C. Build Dummy Hello-World Project
+
+This sections documents the complete steps to compile a working Software Binaries _(Hello-World CMAKE example in this case)_ with CMAKE using only the Raspberry Pi 64-bit GCC Native-Compiler Toolchains available within our project.
+
+### 0. Setting up the directory structure
+
+You can use these following commands to create "cmake-test" to use as workspace for the project:
+
+```sh
+sudo mkdir ~/cmake-test
+sudo mkdir ~/cmake-test/tools
+sudo mkdir ~/cmake-test/build
+sudo chown -R 1000:1000 ~/cmake-test
+cd ~/cmake-test
+```
+
+> [!NOTE]
+> Ensure the last command should have changed your current directory to `~/cmake-test`. If not, run the last line again to make sure you are inside it, as the next steps assume you're running your commands from this directory.
+
+
+### 1. Setup Important Symlinks
+
+Our toolchains requires few additional symbolic links to work properly. Therefore, to create all required symbolic link reliably, we need to download `SSymlinker` bash script as follows:
+
+```sh
+wget https://raw.githubusercontent.com/abhiTronix/raspberry-pi-cross-compilers/refs/heads/master/utils/SSymlinker
+```
+
+Once it is downloaded, you just need to make it executable, and then run it for each path manually using the following commands:
+
+```sh
+sudo chmod +x SSymlinker
+./SSymlinker -s /usr/include/aarch64-linux-gnu/asm -d /usr/include
+./SSymlinker -s /usr/include/aarch64-linux-gnu/gnu -d /usr/include
+./SSymlinker -s /usr/include/aarch64-linux-gnu/bits -d /usr/include
+./SSymlinker -s /usr/include/aarch64-linux-gnu/sys -d /usr/include
+./SSymlinker -s /usr/include/aarch64-linux-gnu/openssl -d /usr/include
+./SSymlinker -s /usr/lib/aarch64-linux-gnu/crtn.o -d /usr/lib/crtn.o
+./SSymlinker -s /usr/lib/aarch64-linux-gnu/crt1.o -d /usr/lib/crt1.o
+./SSymlinker -s /usr/lib/aarch64-linux-gnu/crti.o -d /usr/lib/crti.o
+```
+
+### 2. Download, Extract, and Setup the Precompiled Native-Compiler Toolchain Binary
+
+Let's first change into `tools` directory for downloading our Precompiled Native-compiler with the following command:
+
+```sh
+cd ~/cmake-test/tools
+```
+
+> [!CAUTION]
+> Ensure the last command should have changed your current directory to `~/cmake-test/tools` now. If not, run it again.
+
+#### 2.1. Copy Toolchain Binary URL
+
+Copy URL from one of Precompiled Native-compiler Toolchain version based on your Raspberry Pi Variant and OS you installed on it from [**Above**](#b-download-binary).
+
+#### 2.2. Download Toolchain Binary
+
+After that, paste your copied URL and run the following command to download the Native-compiler:
+
+```sh
+wget <Copied Binary URL goes here> #for e.g. => wget https://sourceforge.net/projects/raspberry-pi-compilers/files/Bonus%20Raspberry%20Pi%20GCC%2064-Bit%20Toolchains/Raspberry%20Pi%20GCC%2064-Bit%20Native-Compiler%20Toolchains/Bookworm/GCC%2014.2.0/native-gcc-14.2.0-pi_64.tar.gz
+```
+
+#### 2.3. Extract Toolchain Binary
+
+Once it is downloaded, we can extract it using the following command:
+
+```sh
+tar xf <filename e.g native-gcc-14.2.0-pi_64.tar.gz>
+```
+
+### 3. Create C++ `main.cpp` File
+
+Let's try to compile and run a C++17 code that uses an if block with init-statement (the example is a bit simple, but will show you how to compile C++17 programs):
+
+> [!NOTE]
+> This C++ program demonstrates the use of an if statement with an init-statement, a C++17 feature that allows declaring a variable within the if condition, limiting its scope to the if-else block.
+
+```cpp
+// Include necessary header files
+#include <iostream>  // For input/output operations
+
+// Using the standard namespace (Note: generally not recommended in larger projects)
+using namespace std;
+
+int main() {
+    // Demonstrating an if statement with an init-statement (C++17 feature)
+    // The init-statement allows you to declare and initialize a variable
+    // that is scoped to the if-else block
+    if (int a = 5; a < 8) {
+        // This block executes if 'a' is less than 8
+        cout << "Local variable a is < 8\n";
+    } else {
+        // This block executes if 'a' is greater than or equal to 8
+        // Note: In this case, this block will never execute because 'a' is always 5
+        cout << "Local variable a is >= 8\n";
+    }
+
+    // Return 0 to indicate successful program execution
+    return 0;
+}
+```
+
+### 4. Create `PI.cmake` CMAKE File
+
+Let's create a typical cmake compiling toolchain that has content such as:
+
+> [!CAUTION]
+> Replace Toolchain's absolute path with yours in following CMAKE file before saving it.
+
+```cmake
+# Enable verbose output for debugging
+set(CMAKE_VERBOSE_MAKEFILE ON)
+
+# Set the target system details
+set(CMAKE_SYSTEM_NAME Linux)
+set(CMAKE_SYSTEM_VERSION 1)
+set(CMAKE_SYSTEM_PROCESSOR aarch64)
+
+# Set the path to the compilation toolchain
+# WARNING: Change this path to match your toolchain location
+set(tools $ENV{HOME}/cmake-test/tools/native-pi-gcc-14.2.0-64)
+
+# Set the target architecture
+set(CMAKE_LIBRARY_ARCHITECTURE aarch64-linux-gnu)
+
+# Configure flags for linking and compiling
+set(common_flags "-fPIC -Wl,-rpath-link,/usr/lib/${CMAKE_LIBRARY_ARCHITECTURE} -L/usr/lib/${CMAKE_LIBRARY_ARCHITECTURE}")
+set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} ${common_flags}")
+set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} ${common_flags}")
+set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} ${common_flags}")
+
+# Set the prefix for the compiler binaries
+set(BIN_PREFIX ${tools}/bin/aarch64-linux-gnu)
+
+# Configure the compiler tools
+set(CMAKE_C_COMPILER ${BIN_PREFIX}-gcc)
+set(CMAKE_CXX_COMPILER ${BIN_PREFIX}-g++)
+set(CMAKE_Fortran_COMPILER ${BIN_PREFIX}-gfortran)
+
+# Configure additional compiler tools
+set(CMAKE_LINKER ${BIN_PREFIX}-ld CACHE STRING "Set the compiler tool LD" FORCE)
+set(CMAKE_AR ${BIN_PREFIX}-ar CACHE STRING "Set the compiler tool AR" FORCE)
+set(CMAKE_NM ${BIN_PREFIX}-nm CACHE STRING "Set the compiler tool NM" FORCE)
+set(CMAKE_OBJCOPY ${BIN_PREFIX}-objcopy CACHE STRING "Set the compiler tool OBJCOPY" FORCE)
+set(CMAKE_OBJDUMP ${BIN_PREFIX}-objdump CACHE STRING "Set the compiler tool OBJDUMP" FORCE)
+set(CMAKE_RANLIB ${BIN_PREFIX}-ranlib CACHE STRING "Set the compiler tool RANLIB" FORCE)
+set(CMAKE_STRIP ${BIN_PREFIX}-strip CACHE STRING "Set the compiler tool STRIP" FORCE)
+
+# Configure the behavior for finding programs, libraries, and include files
+set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
+set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE ONLY)
+```
+
+### 5. Create `CMakeLists.txt` File
+
+Finally create a suitable project name _(for e.g. `cmake_hello_world_test`)_ in  `CMakeLists.txt` file:
+
+```txt
+# Specify the minimum version of CMake required
+cmake_minimum_required(VERSION 3.10)
+
+# Define the project name
+project(cmake_hello_world_test)
+
+# Enable verbose output during the build process
+# This is useful for debugging build issues
+set(CMAKE_VERBOSE_MAKEFILE ON)
+
+# Set the C++ standard to C++17
+# This ensures that C++17 features are available for the project
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+# Define the executable target
+# This creates an executable named 'cmake_hello_world_test' from the 'main.cpp' source file
+add_executable(cmake_hello_world_test main.cpp)
+
+# Optional: Add include directories if needed
+# include_directories(include)
+
+# Optional: Link libraries if needed
+# target_link_libraries(cmake_hello_world_test some_library)
+
+# Optional: Set compile options if needed
+# target_compile_options(cmake_hello_world_test PRIVATE -Wall -Wextra)
+```
+
+### 6. Configure CMAKE Project
+
+Let's move into the build directory for further steps, as we don't want to build within that source directory as its crowded, so we will access it from within this this directory:
+
+```sh
+cd ~/cmake-test/build
+```
+
+> [!CAUTION]
+> Ensure you are still in the `~/cmake-test/build` directory.
+
+
+Finally, Now we can configure our Hello-World CMAKE Project as follows:
+
+```sh
+cmake -DCMAKE_TOOLCHAIN_FILE=~/cmake-test/PI.cmake  -DCMAKE_BUILD_TYPE=Debug ..
+```
+> [!IMPORTANT]
+> If you get error like `CMake Error at ...... (file): file failed to open for writing (No such file or directory)`. Then it is a permission issue and can be fixed using command:
+
+> ```sh
+> sudo chown -R 1000:1000 ~/cmake-test
+> ```
+
+### 7. Build Project
+
+Our build has been configured now, and it is time to actually build the source files, and run the following command:
+
+```sh
+make -j$(nproc)
+```
+
+> [!NOTE]
+> The `-j$(nproc)` option indicates that the job should be spread into multiple threads and run in parallel on available cores.
+
+and your compiled binary `cmake_hello_world_test` will be available at `~/cmake-test/build`.
+
+### 8. Run/Test our Cross-compiled Binary
+
+Let's move into the Raspberry Pi's home directory where we copied our compiled binary `cmake_hello_world_test`, and then run it:
+
+```sh
+# move into build directory
+~/cmake-test/build
+
+# run the compiled binary
+./cmake_hello_world_test
+```
+
+Check output and it should look something as follows:
+
+```sh
+$ ./cmake_hello_world_test
+Local variable a is < 8
+```
+
+The `Local variable a is < 8` output indicates the compilation and `if` statement with an `init`-statement (C++17 feature) worked correctly.
 
 &nbsp;
 
 &nbsp;
 
-## C. Extracting and Linking Binary
+## C. Advanced Information
 
-These Raspberry toolchains have the **same standardized headers with no hardcoded paths**, thereby can be directly used for immediate application OR can be installed permanently for on a daily basis usage:
-
-### C1. Temporary Installation: Use these binaries directly _(Recommended)_
-
-
-* **Extraction:** Extract using **`tar`** terminal command as follows:
-
-  ```shellsession
-  tar xf <filename e.g native-gcc-14.2.0-pi_64.tar.gz>
-  ```
-
-* **Linking:**
-
-   * **Setup paths as follows:**
-   
-     ```shellsession
-     PATH=/<extracted folder-name e.g native-pi-gcc-14.2.0-64>/bin:$PATH
-     LD_LIBRARY_PATH=/<extracted folder-name e.g native-pi-gcc-14.2.0-64>/lib:$LD_LIBRARY_PATH
-     ```
-
-   * **Setup Important Symlinks as follows:**
-       Our toolchains requires few additional symbolic links to work properly. Therefore, to create all required symbolic link reliably, we need to download `SSymlinker` bash script as follows:
-
-      ```shellsession
-      wget https://raw.githubusercontent.com/abhiTronix/raspberry-pi-cross-compilers/master/utils/SSymlinker
-      ```
-
-      Once it is downloaded, you just need to make it executable, and then run it for each path manually using the following commands:
-
-      ```shellsession
-      sudo chmod +x SSymlinker
-      ./SSymlinker -s /usr/include/aarch64-linux-gnu/asm -d /usr/include
-      ./SSymlinker -s /usr/include/aarch64-linux-gnu/gnu -d /usr/include
-      ./SSymlinker -s /usr/include/aarch64-linux-gnu/bits -d /usr/include
-      ./SSymlinker -s /usr/include/aarch64-linux-gnu/sys -d /usr/include
-      ./SSymlinker -s /usr/include/aarch64-linux-gnu/openssl -d /usr/include
-      ./SSymlinker -s /usr/lib/aarch64-linux-gnu/crtn.o -d /usr/lib/crtn.o
-      ./SSymlinker -s /usr/lib/aarch64-linux-gnu/crt1.o -d /usr/lib/crt1.o
-      ./SSymlinker -s /usr/lib/aarch64-linux-gnu/crti.o -d /usr/lib/crti.o
-      ```
-
-&nbsp;
-
-### C2.  Permanent Installation:
+### C1: Permanent Installation of Native Binaries
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
@@ -142,58 +365,71 @@ These Raspberry toolchains have the **same standardized headers with no hardcode
 * **Linking:** Properly link Path/Environment Variables permanently with either of the following given methods:
 
    * **Appending variables to your `.profile`**: (*Recommended*)
-
      ```shellsession
-      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-64>/bin:$PATH' >> .profile  
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-64>/lib:$LD_LIBRARY_PATH' >> .profile
+      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/bin:$PATH' >> .profile  
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH' >> .profile
+      echo 'export CC="gcc-14.2.0"' >> .profile
+      echo 'export CXX="g++-14.2.0"' >> .profile
+      echo 'export CPP="cpp-14.2.0"' >> .profile
+      echo 'export FC="gfortran-14.2.0"' >> .profile
+      echo 'export AR="gcc-ar-14.2.0"' >> .profile
+      echo 'export RANLIB="gcc-ranlib-14.2.0"' >> .profile
       source .profile
      ```
+     
    * **Appending variables to your `.bashrc`:** :warning: Some Linux users reported some trouble with configuring path variables at `.profile` that doesn't seem to work for them. If you encounter a similar problem, try setting/configure by adding paths to your `.bashrc` file instead of as follows:
 
      ```shellsession
-      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-64>/bin:$PATH' >> .bashrc
-      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-64>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      echo 'export PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/bin:$PATH' >> .bashrc
+      echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
+      echo 'export CC="gcc-14.2.0"' >> .bashrc
+      echo 'export CXX="g++-14.2.0"' >> .bashrc
+      echo 'export CPP="cpp-14.2.0"' >> .bashrc
+      echo 'export FC="gfortran-14.2.0"' >> .bashrc
+      echo 'export AR="gcc-ar-14.2.0"' >> .bashrc
+      echo 'export RANLIB="gcc-ranlib-14.2.0"' >> .bashrc
       source .bashrc
      ```
+     
+* **Handling Symlinks:** Our toolchains requires few additional symbolic links to work properly. Therefore, to create all required symbolic link reliably, we need to download `SSymlinker` bash script as follows:
 
-* **Setup Important Symlinks as follows:**
-  ```shellsession
-    
-   sudo ln -sf /usr/include/aarch64-linux-gnu/asm/* /usr/include/asm
-   sudo ln -sf /usr/include/aarch64-linux-gnu/gnu/* /usr/include/gnu
-   sudo ln -sf /usr/include/aarch64-linux-gnu/bits/* /usr/include/bits
-   sudo ln -sf /usr/include/aarch64-linux-gnu/sys/* /usr/include/sys
-   sudo ln -sf /usr/include/aarch64-linux-gnu/openssl/* /usr/include/openssl
-   sudo ln -sf /usr/lib/aarch64-linux-gnu/crtn.o /usr/lib/crtn.o
-   sudo ln -sf /usr/lib/aarch64-linux-gnu/crt1.o /usr/lib/crt1.o
-   sudo ln -sf /usr/lib/aarch64-linux-gnu/crti.o /usr/lib/crti.o
-  ```
+    ```sh
+    wget https://raw.githubusercontent.com/abhiTronix/raspberry-pi-cross-compilers/refs/heads/master/utils/SSymlinker
+    ```
 
-&nbsp;
+    Once it is downloaded, you just need to make it executable, and then run it for each path manually using the following commands:
 
-&nbsp;
+    ```sh
+    sudo chmod +x SSymlinker
+    ./SSymlinker -s /usr/include/aarch64-linux-gnu/asm -d /usr/include
+    ./SSymlinker -s /usr/include/aarch64-linux-gnu/gnu -d /usr/include
+    ./SSymlinker -s /usr/include/aarch64-linux-gnu/bits -d /usr/include
+    ./SSymlinker -s /usr/include/aarch64-linux-gnu/sys -d /usr/include
+    ./SSymlinker -s /usr/include/aarch64-linux-gnu/openssl -d /usr/include
+    ./SSymlinker -s /usr/lib/aarch64-linux-gnu/crtn.o -d /usr/lib/crtn.o
+    ./SSymlinker -s /usr/lib/aarch64-linux-gnu/crt1.o -d /usr/lib/crt1.o
+    ./SSymlinker -s /usr/lib/aarch64-linux-gnu/crti.o -d /usr/lib/crti.o
+    ```
 
-## D. Advanced Information
 
-* **Extra Step to use these binaries(temporarily) as your default native GCC Compiler(*instead of default GCC `12.2.0`*) at the time of compilation:** *(_For more info. refer [#16](https://github.com/abhiTronix/raspberry-pi-cross-compilers/issues/16), thanks [@krcroft](https://github.com/krcroft)_)*
-   ```shellsession
-   export AR="gcc-ar-14.2.0"
-   export CC="gcc-14.2.0"
-   export CXX="g++-14.2.0"
-   export CPP="cpp-14.2.0"
-   export FC="gfortran-14.2.0"
-   export RANLIB="gcc-ranlib-14.2.0"
-   export LD="$CXX"
-   ```
-* **Further, To enable Link-time-optimization (LTO):**
-   ```shellsession
-   GCCPATH="/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/libexec/gcc/aarch64-linux-gnu/14.2.0"
-   export ARFLAGS="--plugin $GCCPATH/liblto_plugin.so"
-   export RANLIBFLAGS="--plugin $GCCPATH/liblto_plugin.so"
-   ```
+### C2: Enable Link-time-optimization (LTO)
+
+To fully implement LTO in your build process, you would typically add these flags to your build configuration or Makefile:
+
+> [!CAUTION]
+> Replace Toolchain's absolute path with yours in following CMAKE file before saving it.
+
+ ```cmake
+  GCCPATH="/<extracted folder-name e.g native-pi-gcc-14.2.0-64>/libexec/gcc/aarch64-linux-gnu/14.2.0"
+  ARFLAGS += "--plugin $GCCPATH/liblto_plugin.so"
+  RANLIBFLAGS += "--plugin $GCCPATH/liblto_plugin.so"
+  CFLAGS += "-flto=$(nproc) -fno-fat-lto-objects"
+  CXXFLAGS += "-flto=$(nproc) -fno-fat-lto-objects"
+  LDFLAGS += "-flto=$(nproc) -fno-fat-lto-objects"
+ ```
 
 > [!NOTE]
-> LTO also needs g++ to be the linker, and it can be enabled at compile-time by setting `-flto=$(nproc)` and `-fno-fat-lto-objects` flags in CFLAGS, CXXFLAGS, and LDFLAGS respectively.
+> The `ARFLAGS` and `RANLIBFLAGS` are exported with the path to the LTO plugin, allowing the archiver and ranlib to work with LTO objects.
 
 [downloads]:https://sourceforge.net/projects/raspberry-pi-cross-compilers/files
 [license]:https://github.com/abhiTronix/raspberry-pi-cross-compilers/blob/master/LICENSE
