@@ -383,7 +383,7 @@ The `Local variable a is < 8` output indicates the compilation and `if` statemen
 * **Handling Symlinks:** Our toolchains requires few additional symbolic links to work properly. Therefore, to create all required symbolic link reliably, we need to download `SSymlinker` bash script as follows:
 
     ```sh
-    wget https://raw.githubusercontent.com/abhiTronix/raspberry-pi-compilers/master/utils/SSymlinker
+    wget https://raw.githubusercontent.com/abhiTronix/raspberry-pi-cross-compilers/refs/heads/master/utils/SSymlinker
     ```
 
     Once it is downloaded, you just need to make it executable, and then run it for each path manually using the following commands:
