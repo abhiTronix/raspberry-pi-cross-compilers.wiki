@@ -208,7 +208,7 @@ int main() {
 Let's create a typical cmake compiling toolchain that has content such as:
 
 > [!CAUTION]
-> Replace Toolchain's absolute path with yours in following CMAKE file before saving it.
+> Replace Toolchain's absolute path and version with yours in following CMAKE file before saving it.
 
 ```cmake
 # Enable verbose output for debugging
@@ -234,20 +234,23 @@ set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} ${common_flags}")
 
 # Set the prefix for the compiler binaries
 set(BIN_PREFIX ${tools}/bin/arm-linux-gnueabihf)
+# Set the version for the compiler binaries
+# WARNING: Change this version to match your toolchain
+set(BIN_VERSION "14.2.0")
 
 # Configure the compiler tools
-set(CMAKE_C_COMPILER ${BIN_PREFIX}-gcc)
-set(CMAKE_CXX_COMPILER ${BIN_PREFIX}-g++)
-set(CMAKE_Fortran_COMPILER ${BIN_PREFIX}-gfortran)
+set(CMAKE_C_COMPILER ${BIN_PREFIX}-gcc-${BIN_VERSION})
+set(CMAKE_CXX_COMPILER ${BIN_PREFIX}-g++-${BIN_VERSION})
+set(CMAKE_Fortran_COMPILER ${BIN_PREFIX}-gfortran-${BIN_VERSION})
 
 # Configure additional compiler tools
-set(CMAKE_LINKER ${BIN_PREFIX}-ld CACHE STRING "Set the compiler tool LD" FORCE)
-set(CMAKE_AR ${BIN_PREFIX}-ar CACHE STRING "Set the compiler tool AR" FORCE)
-set(CMAKE_NM ${BIN_PREFIX}-nm CACHE STRING "Set the compiler tool NM" FORCE)
-set(CMAKE_OBJCOPY ${BIN_PREFIX}-objcopy CACHE STRING "Set the compiler tool OBJCOPY" FORCE)
-set(CMAKE_OBJDUMP ${BIN_PREFIX}-objdump CACHE STRING "Set the compiler tool OBJDUMP" FORCE)
-set(CMAKE_RANLIB ${BIN_PREFIX}-ranlib CACHE STRING "Set the compiler tool RANLIB" FORCE)
-set(CMAKE_STRIP ${BIN_PREFIX}-strip CACHE STRING "Set the compiler tool STRIP" FORCE)
+set(CMAKE_LINKER ${BIN_PREFIX}-ld-${BIN_VERSION} CACHE STRING "Set the compiler tool LD" FORCE)
+set(CMAKE_AR ${BIN_PREFIX}-ar-${BIN_VERSION} CACHE STRING "Set the compiler tool AR" FORCE)
+set(CMAKE_NM ${BIN_PREFIX}-nm-${BIN_VERSION} CACHE STRING "Set the compiler tool NM" FORCE)
+set(CMAKE_OBJCOPY ${BIN_PREFIX}-objcopy-${BIN_VERSION} CACHE STRING "Set the compiler tool OBJCOPY" FORCE)
+set(CMAKE_OBJDUMP ${BIN_PREFIX}-objdump-${BIN_VERSION} CACHE STRING "Set the compiler tool OBJDUMP" FORCE)
+set(CMAKE_RANLIB ${BIN_PREFIX}-ranlib-${BIN_VERSION} CACHE STRING "Set the compiler tool RANLIB" FORCE)
+set(CMAKE_STRIP ${BIN_PREFIX}-strip-${BIN_VERSION} CACHE STRING "Set the compiler tool STRIP" FORCE)
 
 # Configure the behavior for finding programs, libraries, and include files
 set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
