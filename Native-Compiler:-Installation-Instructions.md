@@ -43,8 +43,8 @@
   - [7. Build Project](#7-build-project)
   - [8. Run/Test our Cross-compiled Binary](#8-runtest-our-cross-compiled-binary)
 - [C. Advanced Information](#c-advanced-information)
-  - [Permanent Installation of Native Binaries](#permanent-installation-of-native-binaries)
-
+  - [C1: Permanent Installation of Native Binaries](#c1-permanent-installation-of-native-binaries)
+  - [C2: Enable Link-time-optimization (LTO)](#c2-enable-link-time-optimization-lto)
 
 
 &nbsp;
@@ -347,7 +347,7 @@ The `Local variable a is < 8` output indicates the compilation and `if` statemen
 
 ## C. Advanced Information
 
-### Permanent Installation of Native Binaries
+### C1: Permanent Installation of Native Binaries
 
 * **Extraction:** Extract using **`tar`** terminal command as follows:
 
@@ -378,20 +378,42 @@ The `Local variable a is < 8` output indicates the compilation and `if` statemen
       echo 'export LD_LIBRARY_PATH=/opt/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH' >> .bashrc
       source .bashrc
      ```
+* **Handling Symlinks:** Our toolchains requires few additional symbolic links to work properly. Therefore, to create all required symbolic link reliably, we need to download `SSymlinker` bash script as follows:
 
-* **Enable Link-time-optimization (LTO):** To fully implement LTO in your build process, you would typically add these flags to your build configuration or Makefile:
+    ```sh
+    wget https://raw.githubusercontent.com/abhiTronix/raspberry-pi-compilers/master/utils/SSymlinker
+    ```
+
+    Once it is downloaded, you just need to make it executable, and then run it for each path manually using the following commands:
+
+    ```sh
+    sudo chmod +x SSymlinker
+    ./SSymlinker -s /usr/include/arm-linux-gnueabihf/asm -d /usr/include
+    ./SSymlinker -s /usr/include/arm-linux-gnueabihf/gnu -d /usr/include
+    ./SSymlinker -s /usr/include/arm-linux-gnueabihf/bits -d /usr/include
+    ./SSymlinker -s /usr/include/arm-linux-gnueabihf/sys -d /usr/include
+    ./SSymlinker -s /usr/include/arm-linux-gnueabihf/openssl -d /usr/include
+    ./SSymlinker -s /usr/lib/arm-linux-gnueabihf/crtn.o -d /usr/lib/crtn.o
+    ./SSymlinker -s /usr/lib/arm-linux-gnueabihf/crt1.o -d /usr/lib/crt1.o
+    ./SSymlinker -s /usr/lib/arm-linux-gnueabihf/crti.o -d /usr/lib/crti.o
+    ```
+
+
+### C2: Enable Link-time-optimization (LTO)
+
+To fully implement LTO in your build process, you would typically add these flags to your build configuration or Makefile:
 
 > [!CAUTION]
 > Replace Toolchain's absolute path with yours in following CMAKE file before saving it.
 
-   ```shellsession
-    GCCPATH="/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/libexec/gcc/arm-linux-gnueabihf/14.2.0"
-    ARFLAGS += "--plugin $GCCPATH/liblto_plugin.so"
-    RANLIBFLAGS += "--plugin $GCCPATH/liblto_plugin.so"
-    CFLAGS += "-flto=$(nproc) -fno-fat-lto-objects"
-    CXXFLAGS += "-flto=$(nproc) -fno-fat-lto-objects"
-    LDFLAGS += "-flto=$(nproc) -fno-fat-lto-objects"
-   ```
+ ```shellsession
+  GCCPATH="/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/libexec/gcc/arm-linux-gnueabihf/14.2.0"
+  ARFLAGS += "--plugin $GCCPATH/liblto_plugin.so"
+  RANLIBFLAGS += "--plugin $GCCPATH/liblto_plugin.so"
+  CFLAGS += "-flto=$(nproc) -fno-fat-lto-objects"
+  CXXFLAGS += "-flto=$(nproc) -fno-fat-lto-objects"
+  LDFLAGS += "-flto=$(nproc) -fno-fat-lto-objects"
+ ```
 
 > [!NOTE]
 > The `ARFLAGS` and `RANLIBFLAGS` are exported with the path to the LTO plugin, allowing the archiver and ranlib to work with LTO objects.
