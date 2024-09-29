@@ -94,6 +94,8 @@ Our pre-compiled [TAR][tar]-[PIGZ][pigz] compressed and OS-targeted GCC Toolchai
 
 ## C. Build Dummy Hello-World Project
 
+This sections documents the complete steps to compile a working Software Binaries _(Hello-World CMAKE example in this case)_ with CMAKE using only the Raspberry Pi 32-bit GCC Native-Compiler Toolchains available within our project.
+
 ### 0. Setting up the directory structure
 
 You can use these following commands to create "cmake-test" to use as workspace for the project:
