@@ -146,7 +146,7 @@ cd ~/cmake-test/tools
 
 #### 2.1. Copy Toolchain Binary URL
 
-Copy URL from one of Precompiled Native-compiler Toolchain version based on your Raspberry Pi Variant and OS you installed on it from [**Above**](#b-download-binary).
+Copy URL from one of Precompiled Native-compiler Toolchain version based on your Raspberry Pi 64-Bit OS version you installed on it from [**Above**](#b-download-binary).
 
 #### 2.2. Download Toolchain Binary
 
