@@ -172,7 +172,7 @@ First, let's move back into the cmake-test folder as needed for the next section
 cd ~/cmake-test
 ```
 
-Now, Let's try to compile and run a C++17 code that uses an if block with init-statement (the example is a bit simple, but will show you how to compile C++17 programs):
+Now for this example project, Let's try to compile and run the following `C++17` code that uses an if block with init-statement (the example is a bit simple, but will show you how to compile C++17 programs):
 
 > [!NOTE]
 > This C++ program demonstrates the use of an if statement with an init-statement, a C++17 feature that allows declaring a variable within the if condition, limiting its scope to the if-else block.
