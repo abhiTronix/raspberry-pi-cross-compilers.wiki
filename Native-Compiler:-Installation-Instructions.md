@@ -62,7 +62,7 @@
 * **Install Important Packages _(including default gcc)_:**
 
   ```shellsession
-  sudo apt-get install build-essential gawk gcc g++ gfortran git texinfo bison  wget bzip2 libncurses-dev libssl-dev openssl zlib1g-dev
+  sudo apt-get install build-essential cmake gawk gcc g++ gfortran git texinfo bison  wget bzip2 libncurses-dev libssl-dev openssl zlib1g-dev
   ```
 
 &nbsp;
