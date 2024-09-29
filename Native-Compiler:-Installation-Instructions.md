@@ -32,18 +32,19 @@
 - [C. Build Dummy Hello-World Project](#c-build-dummy-hello-world-project)
   - [0. Setting up the directory structure](#0-setting-up-the-directory-structure)
   - [1. Setup Important Symlinks](#1-setup-important-symlinks)
-  - [2. Extract and Setup the Precompiled Native-Compiler Toolchain Binary](#2-extract-and-setup-the-precompiled-native-compiler-toolchain-binary)
-    - [2.1. Copy Binary Toolchain URL](#21-copy-binary-toolchain-url)
+  - [2. Download, Extract, and Setup the Precompiled Native-Compiler Toolchain Binary](#2-download-extract-and-setup-the-precompiled-native-compiler-toolchain-binary)
+    - [2.1. Copy Toolchain Binary URL](#21-copy-toolchain-binary-url)
     - [2.2. Download Toolchain Binary](#22-download-toolchain-binary)
     - [2.3. Extract Toolchain Binary](#23-extract-toolchain-binary)
-  - [3. Create C++ `main.cpp` file:](#3-create-c-maincpp-file)
+  - [3. Create C++ `main.cpp` File](#3-create-c-maincpp-file)
   - [4. Create `PI.cmake` CMAKE File](#4-create-picmake-cmake-file)
-  - [4. Create `CMakeLists.txt` File](#4-create-cmakeliststxt-file)
-  - [5. Configure CMAKE Project](#5-configure-cmake-project)
-  - [6. Build Project](#6-build-project)
-  - [7. Run/Test our Cross-compiled Binary](#7-runtest-our-cross-compiled-binary)
+  - [5. Create `CMakeLists.txt` File](#5-create-cmakeliststxt-file)
+  - [6. Configure CMAKE Project](#6-configure-cmake-project)
+  - [7. Build Project](#7-build-project)
+  - [8. Run/Test our Cross-compiled Binary](#8-runtest-our-cross-compiled-binary)
 - [C. Advanced Information](#c-advanced-information)
   - [Permanent Installation of Native Binaries](#permanent-installation-of-native-binaries)
+
 
 
 &nbsp;
@@ -131,7 +132,7 @@ sudo chmod +x SSymlinker
 ./SSymlinker -s /usr/lib/arm-linux-gnueabihf/crti.o -d /usr/lib/crti.o
 ```
 
-### 2. Extract and Setup the Precompiled Native-Compiler Toolchain Binary
+### 2. Download, Extract, and Setup the Precompiled Native-Compiler Toolchain Binary
 
 Let's first change into `tools` directory for downloading our Precompiled Native-compiler with the following command:
 
@@ -144,7 +145,7 @@ cd ~/cmake-test/tools
 
 #### 2.1. Copy Toolchain Binary URL
 
-Copy URL from one of Precompiled Native-compiler Toolchain version _(for maximum compatibility)_ based on your Raspberry Pi Variant and OS you installed on it from [**Above**](#b-download-binary).
+Copy URL from one of Precompiled Native-compiler Toolchain version based on your Raspberry Pi Variant and OS you installed on it from [**Above**](#b-download-binary).
 
 #### 2.2. Download Toolchain Binary
 
@@ -196,7 +197,7 @@ int main() {
 
 ### 4. Create `PI.cmake` CMAKE File
 
-Let's create a typical compiling toolchain that has content such as:
+Let's create a typical cmake compiling toolchain that has content such as:
 
 > [!CAUTION]
 > Replace Toolchain's absolute path with yours in following CMAKE file before saving it.
@@ -247,7 +248,7 @@ set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
 set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE ONLY)
 ```
 
-### 4. Create `CMakeLists.txt` File
+### 5. Create `CMakeLists.txt` File
 
 Finally create a suitable project name _(for e.g. `cmake_hello_world_test`)_ in  `CMakeLists.txt` file:
 
@@ -282,7 +283,7 @@ add_executable(cmake_hello_world_test main.cpp)
 # target_compile_options(cmake_hello_world_test PRIVATE -Wall -Wextra)
 ```
 
-### 5. Configure CMAKE Project
+### 6. Configure CMAKE Project
 
 Let's move into the build directory for further steps, as we don't want to build within that source directory as its crowded, so we will access it from within this this directory:
 
@@ -306,7 +307,7 @@ cmake -DCMAKE_TOOLCHAIN_FILE=~/cmake-test/PI.cmake  -DCMAKE_BUILD_TYPE=Debug ..
 > sudo chown -R 1000:1000 ~/cmake-test
 > ```
 
-### 6. Build Project
+### 7. Build Project
 
 Our build has been configured now, and it is time to actually build the source files, and run the following command:
 
@@ -319,7 +320,7 @@ make -j$(nproc)
 
 and your compiled binary `cmake_hello_world_test` will be available at `~/cmake-test/build`.
 
-### 7. Run/Test our Cross-compiled Binary
+### 8. Run/Test our Cross-compiled Binary
 
 Let's move into the Raspberry Pi's home directory where we copied our compiled binary `cmake_hello_world_test`, and then run it:
 
