@@ -168,6 +168,9 @@ tar xf <filename e.g native-gcc-14.2.0-pi_64.tar.gz>
 
 #### 2.4. Setup Environment Variable
 
+> [!WARNING]
+> Make sure to run this command before running compiled binary.
+
 Since Raspberry Pi OS 64-bit is running a older version of GLIBC binaries for Raspberry OS 64-bit missing `GLIBCXX_3.4.32`, we are required to add the `lib64` folder inside our toolchain to the `LD_LIBRARY_PATH` path using following command:
 
 ```sh
