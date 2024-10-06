@@ -173,7 +173,7 @@ tar xf <filename e.g native-gcc-14.2.0-pi_2-3.tar.gz>
 Since Raspberry Pi OS 32-bit is running a older version of GLIBC binaries for Raspberry OS 32-bit missing `GLIBCXX_3.4.32`, we are required to add the `lib` folder inside our toolchain to the `LD_LIBRARY_PATH` path using following command:
 
 ```sh
-# add lib libs to path
+# add libs to path
 export LD_LIBRARY_PATH=~/cmake-test/tools/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH
 ```
 
