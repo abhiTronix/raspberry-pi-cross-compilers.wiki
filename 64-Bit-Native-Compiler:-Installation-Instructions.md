@@ -26,9 +26,9 @@
 &nbsp;
 
 ### Table of content
-- [A. Prerequisites](#a-prerequisites)
+- [A. Prerequisites for Raspberry Pi](#a-prerequisites-for-raspberry-pi)
 - [B. Download Binary](#b-download-binary)
-- [C. Build Dummy Hello-World Project](#c-build-dummy-hello-world-project)
+- [C. Build Dummy Hello-World Project on Raspberry Pi](#c-build-dummy-hello-world-project-on-raspberry-pi)
   - [0. Setting up the directory structure](#0-setting-up-the-directory-structure)
   - [1. Setup Important Symlinks](#1-setup-important-symlinks)
   - [2. Download, Extract, and Setup the Precompiled Native-Compiler Toolchain Binary](#2-download-extract-and-setup-the-precompiled-native-compiler-toolchain-binary)
@@ -52,7 +52,7 @@
 
 &nbsp;
 
-## A. Prerequisites
+## A. Prerequisites for Raspberry Pi
 
 * **Update your environment:** 
 
@@ -93,7 +93,7 @@ Our pre-compiled [TAR][tar]-[PIGZ][pigz] compressed and OS-targeted GCC Toolchai
 
 &nbsp;
 
-## C. Build Dummy Hello-World Project
+## C. Build Dummy Hello-World Project on Raspberry Pi
 
 This sections documents the complete steps to compile a working Software Binaries _(Hello-World CMAKE example in this case)_ with CMAKE using only the Raspberry Pi 64-bit GCC Native-Compiler Toolchains available within our project.
 
