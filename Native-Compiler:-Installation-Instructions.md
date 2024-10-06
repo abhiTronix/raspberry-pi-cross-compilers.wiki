@@ -165,6 +165,18 @@ Once it is downloaded, we can extract it using the following command:
 tar xf <filename e.g native-gcc-14.2.0-pi_2-3.tar.gz>
 ```
 
+#### 2.4. Setup Environment Variable
+
+> [!WARNING]
+> Make sure to run this command before running compiled binary.
+
+Since Raspberry Pi OS 32-bit is running a older version of GLIBC binaries for Raspberry OS 32-bit missing `GLIBCXX_3.4.32`, we are required to add the `lib` folder inside our toolchain to the `LD_LIBRARY_PATH` path using following command:
+
+```sh
+# add lib libs to path
+export LD_LIBRARY_PATH=~/cmake-test/tools/<extracted folder-name e.g native-pi-gcc-14.2.0-64>/lib:$LD_LIBRARY_PATH
+```
+
 ### 3. Create C++ `main.cpp` File
 
 First, let's move back into the cmake-test folder as needed for the next sections:
