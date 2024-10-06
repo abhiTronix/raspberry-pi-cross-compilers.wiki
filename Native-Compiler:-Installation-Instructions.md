@@ -51,7 +51,7 @@
 
 &nbsp;
 
-## A. Prerequisites
+## A. Prerequisites for Raspberry Pi
 
 * **Update your environment:** 
 
@@ -92,7 +92,7 @@ Our pre-compiled [TAR][tar]-[PIGZ][pigz] compressed and OS-targeted GCC Toolchai
 
 &nbsp;
 
-## C. Build Dummy Hello-World Project
+## C. Build Dummy Hello-World Project on Raspberry Pi
 
 This sections documents the complete steps to compile a working Software Binaries _(Hello-World CMAKE example in this case)_ with CMAKE using only the Raspberry Pi 32-bit GCC Native-Compiler Toolchains available within our project.
 
