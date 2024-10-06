@@ -174,7 +174,7 @@ Since Raspberry Pi OS 32-bit is running a older version of GLIBC binaries for Ra
 
 ```sh
 # add lib libs to path
-export LD_LIBRARY_PATH=~/cmake-test/tools/<extracted folder-name e.g native-pi-gcc-14.2.0-64>/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=~/cmake-test/tools/<extracted folder-name e.g native-pi-gcc-14.2.0-1>/lib:$LD_LIBRARY_PATH
 ```
 
 ### 3. Create C++ `main.cpp` File
