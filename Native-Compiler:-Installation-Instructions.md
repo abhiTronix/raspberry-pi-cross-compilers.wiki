@@ -27,9 +27,9 @@
 
 ### Table of content
 
-- [A. Prerequisites](#a-prerequisites)
+- [A. Prerequisites for Raspberry Pi](#a-prerequisites-for-raspberry-pi)
 - [B. Download Binary](#b-download-binary)
-- [C. Build Dummy Hello-World Project](#c-build-dummy-hello-world-project)
+- [C. Build Dummy Hello-World Project on Raspberry Pi](#c-build-dummy-hello-world-project-on-raspberry-pi)
   - [0. Setting up the directory structure](#0-setting-up-the-directory-structure)
   - [1. Setup Important Symlinks](#1-setup-important-symlinks)
   - [2. Download, Extract, and Setup the Precompiled Native-Compiler Toolchain Binary](#2-download-extract-and-setup-the-precompiled-native-compiler-toolchain-binary)
