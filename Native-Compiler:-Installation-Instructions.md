@@ -36,6 +36,7 @@
     - [2.1. Copy Toolchain Binary URL](#21-copy-toolchain-binary-url)
     - [2.2. Download Toolchain Binary](#22-download-toolchain-binary)
     - [2.3. Extract Toolchain Binary](#23-extract-toolchain-binary)
+    - [2.4. Setup Environment Variable](#24-setup-environment-variable)
   - [3. Create C++ `main.cpp` File](#3-create-c-maincpp-file)
   - [4. Create `PI.cmake` CMAKE File](#4-create-picmake-cmake-file)
   - [5. Create `CMakeLists.txt` File](#5-create-cmakeliststxt-file)
